@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-29T07:18:01.235757Z",
-  "windowStart": "2026-11-28T07:18:01.235757Z",
-  "windowEnd": "2026-11-29T07:18:01.235757Z",
+  "checkedAt": "2026-11-30T08:08:17.120071Z",
+  "windowStart": "2026-11-29T08:08:17.120071Z",
+  "windowEnd": "2026-11-30T08:08:17.120071Z",
   "mode": "source_metadata",
   "checks": [
     {
@@ -72,6 +72,76 @@
   "events": [],
   "archive": [
     {
+      "id": "0fc648d2e7799c838e42",
+      "url": "https://arxiv.org/abs/2611.37956v1",
+      "title": "4EVER: Efficient and Exact Rendering for Volumetric Video with 4D Ellipsoids",
+      "excerpt": "Dynamic scene reconstruction methods based on 4D Gaussians suffer from popping, aliasing, and flickering because they inherit the rasterizer approximations of 3D Gaussian Splatting (3DGS). They project primitives instead of integrating them along the ray, blend them in a per-view",
+      "publishedAt": "2026-11-27T18:59:54Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Marcus Magnor",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-11-27T18:59:54Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "Dynamic scene reconstruction methods based on 4D Gaussians suffer from popping, aliasing, and flickering because they inherit the rasterizer approximations of 3D Gaussian Splatting (3DGS). They project primitives instead of integrating them along the ray, blend them in a per-view",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "Dynamic scene reconstruction methods based on 4D Gaussians suffer from popping, aliasing, and flickering because they inherit the rasterizer approximations of 3D Gaussian Splatting (3DGS). They project primitives instead of integrating them along the ray, blend them in a per-view"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2611.37956v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+    },
+    {
+      "id": "30cdc118418e64f51c6f",
+      "url": "https://arxiv.org/abs/2611.37349v1",
+      "title": "Kiln: Asynchronous Flow for Artist Mesh Generation, Editing, and Refinement",
+      "excerpt": "Recent advances in artist-style mesh generation have demonstrated the potential of diffusion models built on continuous mesh representations. Despite this progress, preserving topological integrity while enabling local editing and explicit complexity control remains challenging: ",
+      "publishedAt": "2026-11-27T12:23:21Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Rui Xu",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-11-27T12:23:21Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "Recent advances in artist-style mesh generation have demonstrated the potential of diffusion models built on continuous mesh representations. Despite this progress, preserving topological integrity while enabling local editing and explicit complexity control remains challenging: ",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "Recent advances in artist-style mesh generation have demonstrated the potential of diffusion models built on continuous mesh representations. Despite this progress, preserving topological integrity while enabling local editing and explicit complexity control remains challenging: "
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2611.37349v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+    },
+    {
       "id": "971548d5cc2cd44645cd",
       "url": "https://godotengine.org/article/release-candidate-godot-4-8-rc-1/",
       "title": "Release candidate: Godot 4.8 RC 1",
@@ -104,7 +174,112 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+    },
+    {
+      "id": "a9d5b8cab710357cca9c",
+      "url": "https://arxiv.org/abs/2611.37246v1",
+      "title": "ICAD: Search-based Algorithm for CAD Reconstruction",
+      "excerpt": "We propose a search-based approach to CAD reverse engineering that recovers a CAD program from a triangle mesh. Our method outperform state-of-the-art accuracy being generally faster than existing approaches, and running on a standard desktop CPU. The pipeline is multi-stage: Fir",
+      "publishedAt": "2026-11-27T10:55:53Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Vladimir Frolov",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-11-27T10:55:53Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "We propose a search-based approach to CAD reverse engineering that recovers a CAD program from a triangle mesh. Our method outperform state-of-the-art accuracy being generally faster than existing approaches, and running on a standard desktop CPU. The pipeline is multi-stage: Fir",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "We propose a search-based approach to CAD reverse engineering that recovers a CAD program from a triangle mesh. Our method outperform state-of-the-art accuracy being generally faster than existing approaches, and running on a standard desktop CPU. The pipeline is multi-stage: Fir"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2611.37246v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+    },
+    {
+      "id": "3eb2861abd2302889c39",
+      "url": "https://arxiv.org/abs/2611.36186v1",
+      "title": "Edit2MeshGS: Bridging 3D Scene Editing and Mesh Reconstruction with 2D Gaussian Splatting",
+      "excerpt": "3D scene editing transforms source scenes into target scenes according to instructions. However, existing Gaussian Splatting-based scene editing methods degrade scene geometry and leave source structures behind, failing to achieve both high-fidelity editing and reliable mesh reco",
+      "publishedAt": "2026-11-26T14:45:44Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Qi Wang",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-11-26T14:45:44Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "3D scene editing transforms source scenes into target scenes according to instructions. However, existing Gaussian Splatting-based scene editing methods degrade scene geometry and leave source structures behind, failing to achieve both high-fidelity editing and reliable mesh reco",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "3D scene editing transforms source scenes into target scenes according to instructions. However, existing Gaussian Splatting-based scene editing methods degrade scene geometry and leave source structures behind, failing to achieve both high-fidelity editing and reliable mesh reco"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2611.36186v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+    },
+    {
+      "id": "52c12f12f73c4216fb69",
+      "url": "https://arxiv.org/abs/2611.35307v1",
+      "title": "MeRM: Large Mesh Reconstruction Model via Neural Geometry Tokens",
+      "excerpt": "High-fidelity surface reconstruction from sparse RGB images remains a significant challenge, where classical optimization-based approaches typically fail to resolve geometric ambiguity under insufficient epipolar constraints. While recent feed-forward methods have achieved remark",
+      "publishedAt": "2026-11-25T23:13:44Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Baoquan Chen",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-11-25T23:13:44Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "High-fidelity surface reconstruction from sparse RGB images remains a significant challenge, where classical optimization-based approaches typically fail to resolve geometric ambiguity under insufficient epipolar constraints. While recent feed-forward methods have achieved remark",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "High-fidelity surface reconstruction from sparse RGB images remains a significant challenge, where classical optimization-based approaches typically fail to resolve geometric ambiguity under insufficient epipolar constraints. While recent feed-forward methods have achieved remark"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2611.35307v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "cf508ec44a9f6f839928",
@@ -139,7 +314,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "715d4496e7a9fb2106cf",
@@ -174,7 +349,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "20e0e58ed6fbc7485f3f",
@@ -209,7 +384,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "56b6d4fa5266be89f9a9",
@@ -244,7 +419,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "b43b81d4eb3243bfbb83",
@@ -279,7 +454,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "1bcdbb859ef4c9bd8b5a",
@@ -314,7 +489,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "8b8255d77d43d8e1beb9",
@@ -349,11 +524,11 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
-      "id": "e8240c3957709465057d",
-      "url": "https://arxiv.org/abs/2611.32202v1",
+      "id": "05989627dc20d7cfaa25",
+      "url": "https://arxiv.org/abs/2611.32202v2",
       "title": "SplatTok: Data-Driven Compression of 3D Gaussian Splats with Scene-Level Tokens",
       "excerpt": "3D Gaussian splats enable real-time rendering but require substantial storage. Existing compression methods either encode the primitives of a given splat or optimize a compact representation independently for each scene. Yet a Gaussian splat is only one realization of a scene: di",
       "publishedAt": "2026-11-24T08:49:32Z",
@@ -378,13 +553,13 @@
       "sources": [
         [
           "arXiv 3D 研究",
-          "https://arxiv.org/abs/2611.32202v1"
+          "https://arxiv.org/abs/2611.32202v2"
         ]
       ],
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "259f54a4c91ac6eb94e3",
@@ -419,7 +594,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "ac4f526b70fc4d344bc6",
@@ -454,7 +629,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "33b134e2d9dac73771dd",
@@ -489,7 +664,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "aafa8db3109e0dd08749",
@@ -524,7 +699,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "a0f10241e1161c1ea2d5",
@@ -559,7 +734,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "add2c35d2c2d5749a55d",
@@ -594,7 +769,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "18575fd38303d3778410",
@@ -629,7 +804,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "71bddc92dbfad465e141",
@@ -664,147 +839,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
-    },
-    {
-      "id": "55ff0d9110dde38b90ab",
-      "url": "https://arxiv.org/abs/2611.30102v1",
-      "title": "LMnOP: Pruning 3D Gaussian Splatting via Leave-Many-Out Importance",
-      "excerpt": "3D Gaussian Splatting renders photorealistic views in real time. However, a single scene often needs millions of Gaussians, so these models are costly to store and render. Pruning reduces this cost by keeping a subset of the Gaussians. A common score is the leave-one-out importan",
-      "publishedAt": "2026-11-23T05:59:03Z",
-      "sourceId": "arxiv-3d",
-      "sourceName": "arXiv 3D 研究",
-      "lane": "news",
-      "category": "学术研究",
-      "author": "Hyoseok Hwang",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-11-23T05:59:03Z",
-      "status": "来源更新",
-      "type": "原始来源动态",
-      "summary": "3D Gaussian Splatting renders photorealistic views in real time. However, a single scene often needs millions of Gaussians, so these models are costly to store and render. Pruning reduces this cost by keeping a subset of the Gaussians. A common score is the leave-one-out importan",
-      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
-      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
-      "evidence": [
-        [
-          "来源摘要 · 非全文核验",
-          "3D Gaussian Splatting renders photorealistic views in real time. However, a single scene often needs millions of Gaussians, so these models are costly to store and render. Pruning reduces this cost by keeping a subset of the Gaussians. A common score is the leave-one-out importan"
-        ]
-      ],
-      "sources": [
-        [
-          "arXiv 3D 研究",
-          "https://arxiv.org/abs/2611.30102v1"
-        ]
-      ],
-      "tags": [
-        "学术研究"
-      ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
-    },
-    {
-      "id": "28cfe9b2d6ba604de724",
-      "url": "https://arxiv.org/abs/2611.28793v1",
-      "title": "STAC++: Plug-and-Play Adaptive Spatio-Temporal Aware Cache Compression for Streaming 3D Reconstruction",
-      "excerpt": "Streaming 3D reconstruction must preserve geometry under limited memory, yet STAC's fixed-resolution spatial key-value (KV) cache grows as scenes expand. We propose STAC++, a plug-and-play, training-free framework that compresses and reuses spatial memory for long-term reconstruc",
-      "publishedAt": "2026-11-21T13:12:41Z",
-      "sourceId": "arxiv-3d",
-      "sourceName": "arXiv 3D 研究",
-      "lane": "news",
-      "category": "学术研究",
-      "author": "Dong Wang",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-11-21T13:12:41Z",
-      "status": "来源更新",
-      "type": "原始来源动态",
-      "summary": "Streaming 3D reconstruction must preserve geometry under limited memory, yet STAC's fixed-resolution spatial key-value (KV) cache grows as scenes expand. We propose STAC++, a plug-and-play, training-free framework that compresses and reuses spatial memory for long-term reconstruc",
-      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
-      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
-      "evidence": [
-        [
-          "来源摘要 · 非全文核验",
-          "Streaming 3D reconstruction must preserve geometry under limited memory, yet STAC's fixed-resolution spatial key-value (KV) cache grows as scenes expand. We propose STAC++, a plug-and-play, training-free framework that compresses and reuses spatial memory for long-term reconstruc"
-        ]
-      ],
-      "sources": [
-        [
-          "arXiv 3D 研究",
-          "https://arxiv.org/abs/2611.28793v1"
-        ]
-      ],
-      "tags": [
-        "学术研究"
-      ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
-    },
-    {
-      "id": "f6ed00d793d13f1471a3",
-      "url": "https://arxiv.org/abs/2611.27719v1",
-      "title": "VeilGS: Solving Darkness as a Veil of 2D Basis Maps over Retinex 3DGS",
-      "excerpt": "In a dark capture, the darkness is not uniform. How much light reaches a surface depends on where it lies relative to the few light sources, and the camera compresses what remains with a tone curve. Most low-light 3D reconstruction methods either apply one curve to every pixel of",
-      "publishedAt": "2026-11-20T15:23:12Z",
-      "sourceId": "arxiv-3d",
-      "sourceName": "arXiv 3D 研究",
-      "lane": "news",
-      "category": "学术研究",
-      "author": "Jun Chen",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-11-20T15:23:12Z",
-      "status": "来源更新",
-      "type": "原始来源动态",
-      "summary": "In a dark capture, the darkness is not uniform. How much light reaches a surface depends on where it lies relative to the few light sources, and the camera compresses what remains with a tone curve. Most low-light 3D reconstruction methods either apply one curve to every pixel of",
-      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
-      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
-      "evidence": [
-        [
-          "来源摘要 · 非全文核验",
-          "In a dark capture, the darkness is not uniform. How much light reaches a surface depends on where it lies relative to the few light sources, and the camera compresses what remains with a tone curve. Most low-light 3D reconstruction methods either apply one curve to every pixel of"
-        ]
-      ],
-      "sources": [
-        [
-          "arXiv 3D 研究",
-          "https://arxiv.org/abs/2611.27719v1"
-        ]
-      ],
-      "tags": [
-        "学术研究"
-      ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
-    },
-    {
-      "id": "f0ff676c4f6a72845ef3",
-      "url": "https://arxiv.org/abs/2611.27525v1",
-      "title": "PennyGS: Full Resolution 3DGS Training in Minutes on Consumer GPUs",
-      "excerpt": "3D Gaussian Splatting is increasingly fed by high-resolution captures from commodity devices, yet training still happens at reduced resolution with research-grade GPUs. We present PennyGS, a method to achieve full-resolution (4K) training of 3DGS on consumer GPUs by improving the",
-      "publishedAt": "2026-11-20T12:18:49Z",
-      "sourceId": "arxiv-3d",
-      "sourceName": "arXiv 3D 研究",
-      "lane": "news",
-      "category": "学术研究",
-      "author": "Wei Tsang Ooi",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-11-20T12:18:49Z",
-      "status": "来源更新",
-      "type": "原始来源动态",
-      "summary": "3D Gaussian Splatting is increasingly fed by high-resolution captures from commodity devices, yet training still happens at reduced resolution with research-grade GPUs. We present PennyGS, a method to achieve full-resolution (4K) training of 3DGS on consumer GPUs by improving the",
-      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
-      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
-      "evidence": [
-        [
-          "来源摘要 · 非全文核验",
-          "3D Gaussian Splatting is increasingly fed by high-resolution captures from commodity devices, yet training still happens at reduced resolution with research-grade GPUs. We present PennyGS, a method to achieve full-resolution (4K) training of 3DGS on consumer GPUs by improving the"
-        ]
-      ],
-      "sources": [
-        [
-          "arXiv 3D 研究",
-          "https://arxiv.org/abs/2611.27525v1"
-        ]
-      ],
-      "tags": [
-        "学术研究"
-      ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "0640542d70a9a4c8bede",
@@ -839,42 +874,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
-    },
-    {
-      "id": "ff17a75b4d006b194019",
-      "url": "https://arxiv.org/abs/2611.26431v1",
-      "title": "FFGaussType: Feed-Forward Conversion of Glyph and SVG Geometry into Compact Gaussian Assets",
-      "excerpt": "Immersive 3D content allows text and graphical elements, such as subtitles, annotations, and icons, to be placed inside a scene rather than displayed as flat overlays. Placed this way, they respect occlusion and perspective and take on user-assigned materials and lighting while p",
-      "publishedAt": "2026-11-19T17:08:21Z",
-      "sourceId": "arxiv-3d",
-      "sourceName": "arXiv 3D 研究",
-      "lane": "news",
-      "category": "学术研究",
-      "author": "Guan-ming Su",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-11-19T17:08:21Z",
-      "status": "来源更新",
-      "type": "原始来源动态",
-      "summary": "Immersive 3D content allows text and graphical elements, such as subtitles, annotations, and icons, to be placed inside a scene rather than displayed as flat overlays. Placed this way, they respect occlusion and perspective and take on user-assigned materials and lighting while p",
-      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
-      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
-      "evidence": [
-        [
-          "来源摘要 · 非全文核验",
-          "Immersive 3D content allows text and graphical elements, such as subtitles, annotations, and icons, to be placed inside a scene rather than displayed as flat overlays. Placed this way, they respect occlusion and perspective and take on user-assigned materials and lighting while p"
-        ]
-      ],
-      "sources": [
-        [
-          "arXiv 3D 研究",
-          "https://arxiv.org/abs/2611.26431v1"
-        ]
-      ],
-      "tags": [
-        "学术研究"
-      ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "e4cc21e268351b667316",
@@ -909,7 +909,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "599edbe928ccf6a6a9b7",
@@ -944,7 +944,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "5d0e14d126bffedfb4a5",
@@ -979,7 +979,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "a0856d64957a231e0f4f",
@@ -1014,7 +1014,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "022a64022e04ab357d60",
@@ -1049,7 +1049,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "e9c1cd83437be519aaa5",
@@ -1084,7 +1084,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "1b36cad5b271ebc3cd9f",
@@ -1119,7 +1119,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "ff6b07a876c655ba7dad",
@@ -1154,7 +1154,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "095d50b65d0f12d25d1d",
@@ -1189,7 +1189,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "900e199369b6bee06ccd",
@@ -1224,7 +1224,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "de8c72df8d1a2394b1b2",
@@ -1259,7 +1259,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "17f447cb198f64a8b9cc",
@@ -1294,7 +1294,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "e0ef7f2a192ef382c6ca",
@@ -1329,7 +1329,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "3ab4f526e58b4006dc0b",
@@ -1364,7 +1364,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "d0aa8ede854db3782fcd",
@@ -1399,7 +1399,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "d1495cb63397f095fd01",
@@ -1434,7 +1434,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "5a15c2fde973ca63e3a7",
@@ -1469,7 +1469,7 @@
       "tags": [
         "行业动态"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "7df707fe98d071a3e66a",
@@ -1504,7 +1504,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "6da27f2edfc4695cdaa9",
@@ -1539,7 +1539,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "a1f3db65653cf6585472",
@@ -1574,7 +1574,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "cf768cf510709068584b",
@@ -1609,7 +1609,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "376e189241fb6aef1b79",
@@ -1644,7 +1644,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "8a085ef017581985d0e1",
@@ -1679,7 +1679,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "246ba51c6aaac42ae7f2",
@@ -1714,7 +1714,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "06efcedcb2a9131cd463",
@@ -1784,7 +1784,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "a17b4f755f455444c2f4",
@@ -1819,7 +1819,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "105f64196834384c6a04",
@@ -1854,7 +1854,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "a7c1e5fcf9af05021743",
@@ -1924,7 +1924,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "cca8d225a3520ac4af7c",
@@ -2064,7 +2064,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "347a8c40e3843b25bd72",
@@ -2869,7 +2869,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "1fb98e79b8bb63e33ac0",
@@ -3044,7 +3044,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "20b38d1afef290b604a0",
@@ -3079,7 +3079,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "e4486c8d915c1568bf3a",
@@ -3184,7 +3184,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "6bc34921968f198708e5",
@@ -3359,7 +3359,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "a62d06c67d0e081e82c0",
@@ -3499,7 +3499,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "4fd1cfc7f027905a5f0d",
@@ -3534,7 +3534,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "6b7a6627d8d3f965b455",
@@ -3569,7 +3569,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "ec0ee9eea2fe028cc001",
@@ -3639,7 +3639,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "5b552c73bf5a9f75f2ce",
@@ -3709,7 +3709,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "cf578747dbf24dd9634c",
@@ -3744,7 +3744,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "b7ce352ba9ff4eb0f09d",
@@ -3849,7 +3849,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "c85f6dffe439bc798784",
@@ -3884,7 +3884,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "b288b4a17cb64e3e9174",
@@ -3954,7 +3954,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "1cad412c536faf22fd59",
@@ -4059,7 +4059,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "7e2238449fe00d72b061",
@@ -4414,6 +4414,20 @@
   ],
   "caseCandidates": [
     {
+      "id": "ca0677fed91b8a721932",
+      "url": "https://www.youtube.com/watch?v=gj8PZYjmsGA",
+      "title": "Destroy & Explode ANYTHING in Blender! | KHAOS 2026",
+      "excerpt": "Already own KHAOS? THE ENTIRE 2026 UPDATE IS FREE Here: https://superhivemarket.com/products/khaos-ultimate-explosion-simulator?search_id=47536688 KHAOS 2026 for Blender is HERE! Our Biggest Update Ever! Create insane explosions, realistic smoke simulations, rigid body destructio",
+      "publishedAt": "2026-11-30T01:54:54Z",
+      "sourceId": "lightarchitect",
+      "sourceName": "LightArchitect 原视频",
+      "lane": "cases",
+      "category": "实拍与特效",
+      "author": "LightArchitect",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+    },
+    {
       "id": "bc3d957c647eb26422bc",
       "url": "https://www.youtube.com/watch?v=sPoV7FeC0GQ",
       "title": "Trellis 2 in ComfyUI: Best Settings for HIGH-QUALITY 3D Models (Local & FREE)",
@@ -4425,7 +4439,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "0f69ecb355dda22f9e6c",
@@ -4439,7 +4453,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "61c3a5b0a61c7eb44373",
@@ -4453,7 +4467,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "54df96e23c9a1d1fcd4f",
@@ -4467,7 +4481,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "80f6a584e0073c8bef3b",
@@ -4481,7 +4495,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-11-29T07:18:01.235757Z"
+      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
     },
     {
       "id": "143d0040a196fe573687",
