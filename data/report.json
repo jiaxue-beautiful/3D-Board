@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-30T08:08:17.120071Z",
-  "windowStart": "2026-11-29T08:08:17.120071Z",
-  "windowEnd": "2026-11-30T08:08:17.120071Z",
+  "checkedAt": "2026-12-01T15:58:37.386334Z",
+  "windowStart": "2026-11-30T15:58:37.386334Z",
+  "windowEnd": "2026-12-01T15:58:37.386334Z",
   "mode": "source_metadata",
   "checks": [
     {
@@ -30,22 +30,25 @@
       "id": "three",
       "name": "Three.js Releases",
       "lane": "news",
-      "ok": true,
-      "count": 10
+      "ok": false,
+      "count": 0,
+      "error": "来源请求失败（HTTP 403）；未绕过访问限制"
     },
     {
       "id": "openusd",
       "name": "OpenUSD Releases",
       "lane": "news",
-      "ok": true,
-      "count": 10
+      "ok": false,
+      "count": 0,
+      "error": "来源请求失败（HTTP 403）；未绕过访问限制"
     },
     {
       "id": "trellis",
       "name": "TRELLIS Releases",
       "lane": "news",
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "count": 0,
+      "error": "来源请求失败（HTTP 403）；未绕过访问限制"
     },
     {
       "id": "arxiv-3d",
@@ -69,8 +72,359 @@
       "count": 15
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "id": "eda95de1c991a05a4226",
+      "url": "https://arxiv.org/abs/2611.41893v1",
+      "title": "FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows",
+      "excerpt": "Gaussian Splatting has become a widely adopted 3D scene representation, combining high visual fidelity with fast rendering. Although the local appearance of primitives is relatively straightforward to optimize, allocating a finite set of primitives across an entire scene is a cha",
+      "publishedAt": "2026-11-30T18:55:21Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Daniel Cohen-Or",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-11-30T18:55:21Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "Gaussian Splatting has become a widely adopted 3D scene representation, combining high visual fidelity with fast rendering. Although the local appearance of primitives is relatively straightforward to optimize, allocating a finite set of primitives across an entire scene is a cha",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "Gaussian Splatting has become a widely adopted 3D scene representation, combining high visual fidelity with fast rendering. Although the local appearance of primitives is relatively straightforward to optimize, allocating a finite set of primitives across an entire scene is a cha"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2611.41893v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
+    }
+  ],
   "archive": [
+    {
+      "id": "eda95de1c991a05a4226",
+      "url": "https://arxiv.org/abs/2611.41893v1",
+      "title": "FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows",
+      "excerpt": "Gaussian Splatting has become a widely adopted 3D scene representation, combining high visual fidelity with fast rendering. Although the local appearance of primitives is relatively straightforward to optimize, allocating a finite set of primitives across an entire scene is a cha",
+      "publishedAt": "2026-11-30T18:55:21Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Daniel Cohen-Or",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-11-30T18:55:21Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "Gaussian Splatting has become a widely adopted 3D scene representation, combining high visual fidelity with fast rendering. Although the local appearance of primitives is relatively straightforward to optimize, allocating a finite set of primitives across an entire scene is a cha",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "Gaussian Splatting has become a widely adopted 3D scene representation, combining high visual fidelity with fast rendering. Although the local appearance of primitives is relatively straightforward to optimize, allocating a finite set of primitives across an entire scene is a cha"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2611.41893v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
+    },
+    {
+      "id": "ba677a55e45193f83526",
+      "url": "https://arxiv.org/abs/2611.40830v1",
+      "title": "Proteus: A Scalable Data Engine for Template-Aligned Clothed Humans",
+      "excerpt": "Template-aligned clothed human geometry shares the topology and skeletal rig of a parametric body model, establishing dense surface correspondence across identities and making assets directly animatable. This unified representation is well suited for learning clothed human recons",
+      "publishedAt": "2026-11-30T09:59:07Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Christian Theobalt",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-11-30T09:59:07Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "Template-aligned clothed human geometry shares the topology and skeletal rig of a parametric body model, establishing dense surface correspondence across identities and making assets directly animatable. This unified representation is well suited for learning clothed human recons",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "Template-aligned clothed human geometry shares the topology and skeletal rig of a parametric body model, establishing dense surface correspondence across identities and making assets directly animatable. This unified representation is well suited for learning clothed human recons"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2611.40830v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
+    },
+    {
+      "id": "bcc01f6bc5ab26ae3a4c",
+      "url": "https://arxiv.org/abs/2611.40463v1",
+      "title": "VMEdit: Zero-Shot Video Motion Editing via Proxy-to-Real Transfer",
+      "excerpt": "Instruction-based video motion editing provides an intuitive way to apply precise, language-guided modifications to human actions in a video while preserving the original appearance, scene, and unaffected motion. However, this task remains challenging due to the scarcity of paire",
+      "publishedAt": "2026-11-30T05:19:07Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Alan Zhao",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-11-30T05:19:07Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "Instruction-based video motion editing provides an intuitive way to apply precise, language-guided modifications to human actions in a video while preserving the original appearance, scene, and unaffected motion. However, this task remains challenging due to the scarcity of paire",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "Instruction-based video motion editing provides an intuitive way to apply precise, language-guided modifications to human actions in a video while preserving the original appearance, scene, and unaffected motion. However, this task remains challenging due to the scarcity of paire"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2611.40463v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
+    },
+    {
+      "id": "dad0f89967c01d95cc17",
+      "url": "https://arxiv.org/abs/2611.40342v1",
+      "title": "Fast 3D Gaussian Ray Tracing for Wide-Angle Reconstruction",
+      "excerpt": "3D Gaussian Splatting's rasterization enables fast, high-quality novel-view synthesis, but is poorly suited to wide-angle lenses. While Gaussian ray tracing natively supports arbitrary camera models, early methods were slower, leading prior work to adapt rasterization instead. In",
+      "publishedAt": "2026-11-30T03:32:07Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Jean-François Lalonde",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-11-30T03:32:07Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "3D Gaussian Splatting's rasterization enables fast, high-quality novel-view synthesis, but is poorly suited to wide-angle lenses. While Gaussian ray tracing natively supports arbitrary camera models, early methods were slower, leading prior work to adapt rasterization instead. In",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "3D Gaussian Splatting's rasterization enables fast, high-quality novel-view synthesis, but is poorly suited to wide-angle lenses. While Gaussian ray tracing natively supports arbitrary camera models, early methods were slower, leading prior work to adapt rasterization instead. In"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2611.40342v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
+    },
+    {
+      "id": "ecd5d8fc194ad7f3ce2b",
+      "url": "https://arxiv.org/abs/2611.39576v1",
+      "title": "Scribe3D: Turning VR Sketch Coordinates into Registered and Editable 3D Part Programs without Training or 2D Detours",
+      "excerpt": "A VR sketch is drawn in 3D and placed where its object should be, yet training-free routes from a VR sketch to a 3D model pass through 2D, rendering the sketch to images and lifting the result back, and lose both depth and placement. We show that a minimal representation suffices",
+      "publishedAt": "2026-11-29T11:48:53Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Qiao Jin",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-11-29T11:48:53Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "A VR sketch is drawn in 3D and placed where its object should be, yet training-free routes from a VR sketch to a 3D model pass through 2D, rendering the sketch to images and lifting the result back, and lose both depth and placement. We show that a minimal representation suffices",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "A VR sketch is drawn in 3D and placed where its object should be, yet training-free routes from a VR sketch to a 3D model pass through 2D, rendering the sketch to images and lifting the result back, and lose both depth and placement. We show that a minimal representation suffices"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2611.39576v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
+    },
+    {
+      "id": "369d7d0482c2a36f7839",
+      "url": "https://arxiv.org/abs/2611.39513v1",
+      "title": "Learning Control-Oriented World Models for Fluid-Solid Interaction",
+      "excerpt": "Learning control policies for coupled fluid-solid systems is important for a wide range of applications, but remains computationally expensive. Model-free reinforcement learning requires extensive simulator interactions, while differentiable simulation requires solver-specific de",
+      "publishedAt": "2026-11-29T10:13:02Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Bo Ren",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-11-29T10:13:02Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "Learning control policies for coupled fluid-solid systems is important for a wide range of applications, but remains computationally expensive. Model-free reinforcement learning requires extensive simulator interactions, while differentiable simulation requires solver-specific de",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "Learning control policies for coupled fluid-solid systems is important for a wide range of applications, but remains computationally expensive. Model-free reinforcement learning requires extensive simulator interactions, while differentiable simulation requires solver-specific de"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2611.39513v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
+    },
+    {
+      "id": "fcaa206c216755a01a8d",
+      "url": "https://arxiv.org/abs/2611.39390v1",
+      "title": "SoulLink: Capability-Aware Continuous Affective Animation for 2D and 3D Avatars",
+      "excerpt": "Real-time avatars express affect through heterogeneous controls that can be coupled, unavailable or shared with concurrent behaviors. SoulLink realizes continuous affect on existing Live2D and VRM rigs using a model-specific cue map and constrained temporal allocation. A quadrati",
+      "publishedAt": "2026-11-29T06:24:44Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Peilin Jin",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-11-29T06:24:44Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "Real-time avatars express affect through heterogeneous controls that can be coupled, unavailable or shared with concurrent behaviors. SoulLink realizes continuous affect on existing Live2D and VRM rigs using a model-specific cue map and constrained temporal allocation. A quadrati",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "Real-time avatars express affect through heterogeneous controls that can be coupled, unavailable or shared with concurrent behaviors. SoulLink realizes continuous affect on existing Live2D and VRM rigs using a model-specific cue map and constrained temporal allocation. A quadrati"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2611.39390v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
+    },
+    {
+      "id": "89c2916dd2359584a4df",
+      "url": "https://arxiv.org/abs/2611.39165v1",
+      "title": "SimpleTet - A Simple Tetrahedral Mesh Representation for Novel View Synthesis",
+      "excerpt": "Compared to 3D Gaussians, tetrahedral meshes enable potentially simpler and, due to exact visibility rendering, more efficient rendering pipelines. In the context of novel view synthesis, optimizing representations based on tetrahedral meshes is more complicated compared to optim",
+      "publishedAt": "2026-11-28T23:37:53Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Torsten Sattler",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-11-28T23:37:53Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "Compared to 3D Gaussians, tetrahedral meshes enable potentially simpler and, due to exact visibility rendering, more efficient rendering pipelines. In the context of novel view synthesis, optimizing representations based on tetrahedral meshes is more complicated compared to optim",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "Compared to 3D Gaussians, tetrahedral meshes enable potentially simpler and, due to exact visibility rendering, more efficient rendering pipelines. In the context of novel view synthesis, optimizing representations based on tetrahedral meshes is more complicated compared to optim"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2611.39165v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
+    },
+    {
+      "id": "5ab6ac579ae252502146",
+      "url": "https://arxiv.org/abs/2611.38391v1",
+      "title": "SHrank: A Memory-Efficient Optimizer for Spherical Harmonics in 3D Gaussian Splatting",
+      "excerpt": "We propose a memory-efficient optimizer for training 3D Gaussian Splatting that preserves the underlying scene representation and reconstruction quality. We target the memory overhead of Adam when optimizing Spherical Harmonics, which account for a substantial fraction of trainin",
+      "publishedAt": "2026-11-28T00:29:46Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Frédo Durand",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-11-28T00:29:46Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "We propose a memory-efficient optimizer for training 3D Gaussian Splatting that preserves the underlying scene representation and reconstruction quality. We target the memory overhead of Adam when optimizing Spherical Harmonics, which account for a substantial fraction of trainin",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "We propose a memory-efficient optimizer for training 3D Gaussian Splatting that preserves the underlying scene representation and reconstruction quality. We target the memory overhead of Adam when optimizing Spherical Harmonics, which account for a substantial fraction of trainin"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2611.38391v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
+    },
     {
       "id": "0fc648d2e7799c838e42",
       "url": "https://arxiv.org/abs/2611.37956v1",
@@ -104,7 +458,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "30cdc118418e64f51c6f",
@@ -139,7 +493,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "971548d5cc2cd44645cd",
@@ -174,7 +528,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "a9d5b8cab710357cca9c",
@@ -209,7 +563,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "3eb2861abd2302889c39",
@@ -244,7 +598,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "52c12f12f73c4216fb69",
@@ -279,7 +633,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "cf508ec44a9f6f839928",
@@ -314,7 +668,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "715d4496e7a9fb2106cf",
@@ -349,7 +703,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "20e0e58ed6fbc7485f3f",
@@ -384,7 +738,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "56b6d4fa5266be89f9a9",
@@ -419,7 +773,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "b43b81d4eb3243bfbb83",
@@ -454,7 +808,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "1bcdbb859ef4c9bd8b5a",
@@ -489,7 +843,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "8b8255d77d43d8e1beb9",
@@ -524,322 +878,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
-    },
-    {
-      "id": "05989627dc20d7cfaa25",
-      "url": "https://arxiv.org/abs/2611.32202v2",
-      "title": "SplatTok: Data-Driven Compression of 3D Gaussian Splats with Scene-Level Tokens",
-      "excerpt": "3D Gaussian splats enable real-time rendering but require substantial storage. Existing compression methods either encode the primitives of a given splat or optimize a compact representation independently for each scene. Yet a Gaussian splat is only one realization of a scene: di",
-      "publishedAt": "2026-11-24T08:49:32Z",
-      "sourceId": "arxiv-3d",
-      "sourceName": "arXiv 3D 研究",
-      "lane": "news",
-      "category": "学术研究",
-      "author": "Alan C. Bovik",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-11-24T08:49:32Z",
-      "status": "来源更新",
-      "type": "原始来源动态",
-      "summary": "3D Gaussian splats enable real-time rendering but require substantial storage. Existing compression methods either encode the primitives of a given splat or optimize a compact representation independently for each scene. Yet a Gaussian splat is only one realization of a scene: di",
-      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
-      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
-      "evidence": [
-        [
-          "来源摘要 · 非全文核验",
-          "3D Gaussian splats enable real-time rendering but require substantial storage. Existing compression methods either encode the primitives of a given splat or optimize a compact representation independently for each scene. Yet a Gaussian splat is only one realization of a scene: di"
-        ]
-      ],
-      "sources": [
-        [
-          "arXiv 3D 研究",
-          "https://arxiv.org/abs/2611.32202v2"
-        ]
-      ],
-      "tags": [
-        "学术研究"
-      ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
-    },
-    {
-      "id": "259f54a4c91ac6eb94e3",
-      "url": "https://arxiv.org/abs/2611.32099v1",
-      "title": "PreferenceScene: Personalized Indoor Scene Synthesis from Feedback",
-      "excerpt": "Text-to-scene methods turn a short instruction into a furnished 3D room, but the room that a particular person wants rarely comes across fully in words: many preferences surface only when the person sees a concrete room and can point to what they like and dislike in it. We theref",
-      "publishedAt": "2026-11-24T07:19:27Z",
-      "sourceId": "arxiv-3d",
-      "sourceName": "arXiv 3D 研究",
-      "lane": "news",
-      "category": "学术研究",
-      "author": "HyeongYeop Kang",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-11-24T07:19:27Z",
-      "status": "来源更新",
-      "type": "原始来源动态",
-      "summary": "Text-to-scene methods turn a short instruction into a furnished 3D room, but the room that a particular person wants rarely comes across fully in words: many preferences surface only when the person sees a concrete room and can point to what they like and dislike in it. We theref",
-      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
-      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
-      "evidence": [
-        [
-          "来源摘要 · 非全文核验",
-          "Text-to-scene methods turn a short instruction into a furnished 3D room, but the room that a particular person wants rarely comes across fully in words: many preferences surface only when the person sees a concrete room and can point to what they like and dislike in it. We theref"
-        ]
-      ],
-      "sources": [
-        [
-          "arXiv 3D 研究",
-          "https://arxiv.org/abs/2611.32099v1"
-        ]
-      ],
-      "tags": [
-        "学术研究"
-      ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
-    },
-    {
-      "id": "ac4f526b70fc4d344bc6",
-      "url": "https://arxiv.org/abs/2611.31918v1",
-      "title": "HiGS: A Hierarchical Architecture for Fast Differentiable 3D Gaussian Splatting",
-      "excerpt": "3D Gaussian Splatting (3DGS) makes one screen tile the cell of partitioning, the cell of rasterization, and the unit of parallel work. Partitioning favors large tiles and rasterization small ones, and with one unit per tile the densest tiles set the frame time. We present Hierarc",
-      "publishedAt": "2026-11-24T04:23:36Z",
-      "sourceId": "arxiv-3d",
-      "sourceName": "arXiv 3D 研究",
-      "lane": "news",
-      "category": "学术研究",
-      "author": "François Trudel",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-11-24T04:23:36Z",
-      "status": "来源更新",
-      "type": "原始来源动态",
-      "summary": "3D Gaussian Splatting (3DGS) makes one screen tile the cell of partitioning, the cell of rasterization, and the unit of parallel work. Partitioning favors large tiles and rasterization small ones, and with one unit per tile the densest tiles set the frame time. We present Hierarc",
-      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
-      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
-      "evidence": [
-        [
-          "来源摘要 · 非全文核验",
-          "3D Gaussian Splatting (3DGS) makes one screen tile the cell of partitioning, the cell of rasterization, and the unit of parallel work. Partitioning favors large tiles and rasterization small ones, and with one unit per tile the densest tiles set the frame time. We present Hierarc"
-        ]
-      ],
-      "sources": [
-        [
-          "arXiv 3D 研究",
-          "https://arxiv.org/abs/2611.31918v1"
-        ]
-      ],
-      "tags": [
-        "学术研究"
-      ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
-    },
-    {
-      "id": "33b134e2d9dac73771dd",
-      "url": "https://arxiv.org/abs/2611.31435v1",
-      "title": "Tornado4D: Physics-Guided 4D Gaussian Reconstruction of a Laboratory Tornado from Sparse One-Sided Videos",
-      "excerpt": "Characterizing how tornadoes evolve over space and time is critically important for understanding and preparing for these highly destructive weather events. Towards this end, we develop algorithms capable of forming time-resolved 3D reconstructions of laboratory smoke tornadoes f",
-      "publishedAt": "2026-11-23T19:16:36Z",
-      "sourceId": "arxiv-3d",
-      "sourceName": "arXiv 3D 研究",
-      "lane": "news",
-      "category": "学术研究",
-      "author": "Christopher Metzler",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-11-23T19:16:36Z",
-      "status": "来源更新",
-      "type": "原始来源动态",
-      "summary": "Characterizing how tornadoes evolve over space and time is critically important for understanding and preparing for these highly destructive weather events. Towards this end, we develop algorithms capable of forming time-resolved 3D reconstructions of laboratory smoke tornadoes f",
-      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
-      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
-      "evidence": [
-        [
-          "来源摘要 · 非全文核验",
-          "Characterizing how tornadoes evolve over space and time is critically important for understanding and preparing for these highly destructive weather events. Towards this end, we develop algorithms capable of forming time-resolved 3D reconstructions of laboratory smoke tornadoes f"
-        ]
-      ],
-      "sources": [
-        [
-          "arXiv 3D 研究",
-          "https://arxiv.org/abs/2611.31435v1"
-        ]
-      ],
-      "tags": [
-        "学术研究"
-      ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
-    },
-    {
-      "id": "aafa8db3109e0dd08749",
-      "url": "https://arxiv.org/abs/2611.31140v1",
-      "title": "HoloSplat: Real-Time Token Streaming for Feed-Forward Human Reconstruction",
-      "excerpt": "Live free-viewpoint video streaming of humans enables immersive telepresence and interactive XR applications. However, this requires reconstructing each frame in real time, transmitting the data within strict bandwidth budgets, and decoding it on lightweight client GPUs. Existing",
-      "publishedAt": "2026-11-23T18:11:00Z",
-      "sourceId": "arxiv-3d",
-      "sourceName": "arXiv 3D 研究",
-      "lane": "news",
-      "category": "学术研究",
-      "author": "Xin Lou",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-11-23T18:11:00Z",
-      "status": "来源更新",
-      "type": "原始来源动态",
-      "summary": "Live free-viewpoint video streaming of humans enables immersive telepresence and interactive XR applications. However, this requires reconstructing each frame in real time, transmitting the data within strict bandwidth budgets, and decoding it on lightweight client GPUs. Existing",
-      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
-      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
-      "evidence": [
-        [
-          "来源摘要 · 非全文核验",
-          "Live free-viewpoint video streaming of humans enables immersive telepresence and interactive XR applications. However, this requires reconstructing each frame in real time, transmitting the data within strict bandwidth budgets, and decoding it on lightweight client GPUs. Existing"
-        ]
-      ],
-      "sources": [
-        [
-          "arXiv 3D 研究",
-          "https://arxiv.org/abs/2611.31140v1"
-        ]
-      ],
-      "tags": [
-        "学术研究"
-      ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
-    },
-    {
-      "id": "a0f10241e1161c1ea2d5",
-      "url": "https://arxiv.org/abs/2611.31128v1",
-      "title": "CrownFusion: 3D Dental Crown Generation Using Geometry Images and Latent Diffusion",
-      "excerpt": "We introduce CrownFusion, a latent diffusion model to generate 3D dental crown designs from geometry images, a 2D-grid encoding of surface coordinates. Departing from traditional approaches that use point clouds, our \"CrownImage\" representation not only unlocks the full power of ",
-      "publishedAt": "2026-11-23T18:00:20Z",
-      "sourceId": "arxiv-3d",
-      "sourceName": "arXiv 3D 研究",
-      "lane": "news",
-      "category": "学术研究",
-      "author": "Peter Lempel Søndergaard",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-11-23T18:00:20Z",
-      "status": "来源更新",
-      "type": "原始来源动态",
-      "summary": "We introduce CrownFusion, a latent diffusion model to generate 3D dental crown designs from geometry images, a 2D-grid encoding of surface coordinates. Departing from traditional approaches that use point clouds, our \"CrownImage\" representation not only unlocks the full power of ",
-      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
-      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
-      "evidence": [
-        [
-          "来源摘要 · 非全文核验",
-          "We introduce CrownFusion, a latent diffusion model to generate 3D dental crown designs from geometry images, a 2D-grid encoding of surface coordinates. Departing from traditional approaches that use point clouds, our \"CrownImage\" representation not only unlocks the full power of "
-        ]
-      ],
-      "sources": [
-        [
-          "arXiv 3D 研究",
-          "https://arxiv.org/abs/2611.31128v1"
-        ]
-      ],
-      "tags": [
-        "学术研究"
-      ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
-    },
-    {
-      "id": "add2c35d2c2d5749a55d",
-      "url": "https://arxiv.org/abs/2611.31018v1",
-      "title": "DiffSimp: Differentiable Mesh Simplification for Gradient-Based Low-Poly Modeling",
-      "excerpt": "Differentiable mesh extraction enables gradient-based optimization of detailed 3D geometry across diverse tasks. However, compact meshes are commonly obtained through post-processing simplification, leaving simplification-induced errors outside upstream optimization. We introduce",
-      "publishedAt": "2026-11-23T17:01:03Z",
-      "sourceId": "arxiv-3d",
-      "sourceName": "arXiv 3D 研究",
-      "lane": "news",
-      "category": "学术研究",
-      "author": "Seonghun Oh",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-11-23T17:01:03Z",
-      "status": "来源更新",
-      "type": "原始来源动态",
-      "summary": "Differentiable mesh extraction enables gradient-based optimization of detailed 3D geometry across diverse tasks. However, compact meshes are commonly obtained through post-processing simplification, leaving simplification-induced errors outside upstream optimization. We introduce",
-      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
-      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
-      "evidence": [
-        [
-          "来源摘要 · 非全文核验",
-          "Differentiable mesh extraction enables gradient-based optimization of detailed 3D geometry across diverse tasks. However, compact meshes are commonly obtained through post-processing simplification, leaving simplification-induced errors outside upstream optimization. We introduce"
-        ]
-      ],
-      "sources": [
-        [
-          "arXiv 3D 研究",
-          "https://arxiv.org/abs/2611.31018v1"
-        ]
-      ],
-      "tags": [
-        "学术研究"
-      ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
-    },
-    {
-      "id": "18575fd38303d3778410",
-      "url": "https://arxiv.org/abs/2611.30607v1",
-      "title": "Tri-DNO: Trilateral Diffusion Noise Optimization for 3D Human Object Interaction",
-      "excerpt": "Generating realistic 3D human object interactions (HOI) is essential for applications, such as augmented or virtual reality (AR/VR) or character animation of interactive entertainment. A particular challenge lies in the faithful generation of hand grasps in human object interacti",
-      "publishedAt": "2026-11-23T12:44:02Z",
-      "sourceId": "arxiv-3d",
-      "sourceName": "arXiv 3D 研究",
-      "lane": "news",
-      "category": "学术研究",
-      "author": "Peter Eisert",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-11-23T12:44:02Z",
-      "status": "来源更新",
-      "type": "原始来源动态",
-      "summary": "Generating realistic 3D human object interactions (HOI) is essential for applications, such as augmented or virtual reality (AR/VR) or character animation of interactive entertainment. A particular challenge lies in the faithful generation of hand grasps in human object interacti",
-      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
-      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
-      "evidence": [
-        [
-          "来源摘要 · 非全文核验",
-          "Generating realistic 3D human object interactions (HOI) is essential for applications, such as augmented or virtual reality (AR/VR) or character animation of interactive entertainment. A particular challenge lies in the faithful generation of hand grasps in human object interacti"
-        ]
-      ],
-      "sources": [
-        [
-          "arXiv 3D 研究",
-          "https://arxiv.org/abs/2611.30607v1"
-        ]
-      ],
-      "tags": [
-        "学术研究"
-      ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
-    },
-    {
-      "id": "71bddc92dbfad465e141",
-      "url": "https://arxiv.org/abs/2611.30219v1",
-      "title": "RoomTokens: Masked Diffusion over Structured Tokens for Indoor Scene Synthesis",
-      "excerpt": "Generating 3D indoor scenes requires a representation that captures object semantics, instance identity, height structure, and orientation while respecting room geometry. Methods that model scenes as sequences of object vectors learn spatial constraints implicitly, leaving collis",
-      "publishedAt": "2026-11-23T07:51:14Z",
-      "sourceId": "arxiv-3d",
-      "sourceName": "arXiv 3D 研究",
-      "lane": "news",
-      "category": "学术研究",
-      "author": "Angel X. Chang",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-11-23T07:51:14Z",
-      "status": "来源更新",
-      "type": "原始来源动态",
-      "summary": "Generating 3D indoor scenes requires a representation that captures object semantics, instance identity, height structure, and orientation while respecting room geometry. Methods that model scenes as sequences of object vectors learn spatial constraints implicitly, leaving collis",
-      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
-      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
-      "evidence": [
-        [
-          "来源摘要 · 非全文核验",
-          "Generating 3D indoor scenes requires a representation that captures object semantics, instance identity, height structure, and orientation while respecting room geometry. Methods that model scenes as sequences of object vectors learn spatial constraints implicitly, leaving collis"
-        ]
-      ],
-      "sources": [
-        [
-          "arXiv 3D 研究",
-          "https://arxiv.org/abs/2611.30219v1"
-        ]
-      ],
-      "tags": [
-        "学术研究"
-      ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "0640542d70a9a4c8bede",
@@ -874,7 +913,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "e4cc21e268351b667316",
@@ -909,7 +948,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "599edbe928ccf6a6a9b7",
@@ -944,7 +983,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "5d0e14d126bffedfb4a5",
@@ -979,7 +1018,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "a0856d64957a231e0f4f",
@@ -1014,7 +1053,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "022a64022e04ab357d60",
@@ -1049,7 +1088,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "e9c1cd83437be519aaa5",
@@ -1084,7 +1123,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "1b36cad5b271ebc3cd9f",
@@ -1119,7 +1158,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "ff6b07a876c655ba7dad",
@@ -1154,7 +1193,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "095d50b65d0f12d25d1d",
@@ -1189,7 +1228,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "900e199369b6bee06ccd",
@@ -1224,42 +1263,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
-    },
-    {
-      "id": "de8c72df8d1a2394b1b2",
-      "url": "https://github.com/mrdoob/three.js/releases/tag/r187",
-      "title": "r187",
-      "excerpt": "https://github.com/mrdoob/three.js/wiki/Migration-Guide#186--187 https://github.com/mrdoob/three.js/milestone/100?closed=1 - Global - Remove code deprecated in r177. #34517 (@linbingquan, @Mugen87) - AnimationUtils - Fix cubic spline additive reference sampling. #34860 (@gjija) -",
-      "publishedAt": "2026-10-30T08:03:18Z",
-      "sourceId": "three",
-      "sourceName": "Three.js Releases",
-      "lane": "news",
-      "category": "引擎与交互",
-      "author": "Three.js Releases",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-10-30T08:03:18Z",
-      "status": "来源更新",
-      "type": "原始来源动态",
-      "summary": "https://github.com/mrdoob/three.js/wiki/Migration-Guide#186--187 https://github.com/mrdoob/three.js/milestone/100?closed=1 - Global - Remove code deprecated in r177. #34517 (@linbingquan, @Mugen87) - AnimationUtils - Fix cubic spline additive reference sampling. #34860 (@gjija) -",
-      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
-      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
-      "evidence": [
-        [
-          "来源摘要 · 非全文核验",
-          "https://github.com/mrdoob/three.js/wiki/Migration-Guide#186--187 https://github.com/mrdoob/three.js/milestone/100?closed=1 - Global - Remove code deprecated in r177. #34517 (@linbingquan, @Mugen87) - AnimationUtils - Fix cubic spline additive reference sampling. #34860 (@gjija) -"
-        ]
-      ],
-      "sources": [
-        [
-          "Three.js Releases",
-          "https://github.com/mrdoob/three.js/releases/tag/r187"
-        ]
-      ],
-      "tags": [
-        "引擎与交互"
-      ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "17f447cb198f64a8b9cc",
@@ -1294,7 +1298,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "e0ef7f2a192ef382c6ca",
@@ -1329,7 +1333,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "3ab4f526e58b4006dc0b",
@@ -1364,7 +1368,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "d0aa8ede854db3782fcd",
@@ -1399,7 +1403,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "d1495cb63397f095fd01",
@@ -1434,42 +1438,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
-    },
-    {
-      "id": "5a15c2fde973ca63e3a7",
-      "url": "https://github.com/PixarAnimationStudios/OpenUSD/releases/tag/v26.11.1",
-      "title": "Version 26.11.1",
-      "excerpt": "Version 26.11.1",
-      "publishedAt": "2026-10-21T23:36:32Z",
-      "sourceId": "openusd",
-      "sourceName": "OpenUSD Releases",
-      "lane": "news",
-      "category": "行业动态",
-      "author": "OpenUSD Releases",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-10-21T23:36:32Z",
-      "status": "来源更新",
-      "type": "原始来源动态",
-      "summary": "Version 26.11.1",
-      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
-      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
-      "evidence": [
-        [
-          "来源摘要 · 非全文核验",
-          "Version 26.11.1"
-        ]
-      ],
-      "sources": [
-        [
-          "OpenUSD Releases",
-          "https://github.com/PixarAnimationStudios/OpenUSD/releases/tag/v26.11.1"
-        ]
-      ],
-      "tags": [
-        "行业动态"
-      ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "7df707fe98d071a3e66a",
@@ -1504,7 +1473,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "6da27f2edfc4695cdaa9",
@@ -1539,7 +1508,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "a1f3db65653cf6585472",
@@ -1574,7 +1543,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "cf768cf510709068584b",
@@ -1609,7 +1578,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "376e189241fb6aef1b79",
@@ -1644,7 +1613,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "8a085ef017581985d0e1",
@@ -1679,7 +1648,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "246ba51c6aaac42ae7f2",
@@ -1714,42 +1683,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
-    },
-    {
-      "id": "06efcedcb2a9131cd463",
-      "url": "https://github.com/mrdoob/three.js/releases/tag/r186",
-      "title": "r186",
-      "excerpt": "https://github.com/mrdoob/three.js/wiki/Migration-Guide#185--186 https://github.com/mrdoob/three.js/milestone/99?closed=1 - Global - Remove deprecated code. #33886 (@linbingquan) - Improve retroreflection nomenclature. #34079 (@WestLangley) - AnimationObjectGroup - Fix stale inde",
-      "publishedAt": "2026-09-24T14:35:44Z",
-      "sourceId": "three",
-      "sourceName": "Three.js Releases",
-      "lane": "news",
-      "category": "引擎与交互",
-      "author": "Three.js Releases",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-09-24T14:35:44Z",
-      "status": "来源更新",
-      "type": "原始来源动态",
-      "summary": "https://github.com/mrdoob/three.js/wiki/Migration-Guide#185--186 https://github.com/mrdoob/three.js/milestone/99?closed=1 - Global - Remove deprecated code. #33886 (@linbingquan) - Improve retroreflection nomenclature. #34079 (@WestLangley) - AnimationObjectGroup - Fix stale inde",
-      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
-      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
-      "evidence": [
-        [
-          "来源摘要 · 非全文核验",
-          "https://github.com/mrdoob/three.js/wiki/Migration-Guide#185--186 https://github.com/mrdoob/three.js/milestone/99?closed=1 - Global - Remove deprecated code. #33886 (@linbingquan) - Improve retroreflection nomenclature. #34079 (@WestLangley) - AnimationObjectGroup - Fix stale inde"
-        ]
-      ],
-      "sources": [
-        [
-          "Three.js Releases",
-          "https://github.com/mrdoob/three.js/releases/tag/r186"
-        ]
-      ],
-      "tags": [
-        "引擎与交互"
-      ],
-      "firstSeenAt": "2026-09-10T12:53:15.811892Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "b45dc46bb558ab30631d",
@@ -1784,7 +1718,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "a17b4f755f455444c2f4",
@@ -1819,7 +1753,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "105f64196834384c6a04",
@@ -1854,7 +1788,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "a7c1e5fcf9af05021743",
@@ -1924,7 +1858,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "cca8d225a3520ac4af7c",
@@ -2064,7 +1998,42 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
+    },
+    {
+      "id": "06efcedcb2a9131cd463",
+      "url": "https://github.com/mrdoob/three.js/releases/tag/r186",
+      "title": "r186",
+      "excerpt": "https://github.com/mrdoob/three.js/wiki/Migration-Guide#185--186 https://github.com/mrdoob/three.js/milestone/99?closed=1 - Global - Add linting for tsl/. #34488 (@ycw) - Clean up. #34499 (@Mugen87) - AnimationObjectGroup - Fix stale index bookkeeping in uncache() and unsubscribe",
+      "publishedAt": "2026-09-08T19:16:16Z",
+      "sourceId": "three",
+      "sourceName": "Three.js Releases",
+      "lane": "news",
+      "category": "引擎与交互",
+      "author": "Three.js Releases",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-09-08T19:16:16Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "https://github.com/mrdoob/three.js/wiki/Migration-Guide#185--186 https://github.com/mrdoob/three.js/milestone/99?closed=1 - Global - Add linting for tsl/. #34488 (@ycw) - Clean up. #34499 (@Mugen87) - AnimationObjectGroup - Fix stale index bookkeeping in uncache() and unsubscribe",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "https://github.com/mrdoob/three.js/wiki/Migration-Guide#185--186 https://github.com/mrdoob/three.js/milestone/99?closed=1 - Global - Add linting for tsl/. #34488 (@ycw) - Clean up. #34499 (@Mugen87) - AnimationObjectGroup - Fix stale index bookkeeping in uncache() and unsubscribe"
+        ]
+      ],
+      "sources": [
+        [
+          "Three.js Releases",
+          "https://github.com/mrdoob/three.js/releases/tag/r186"
+        ]
+      ],
+      "tags": [
+        "引擎与交互"
+      ],
+      "firstSeenAt": "2026-09-10T12:53:15.811892Z"
     },
     {
       "id": "347a8c40e3843b25bd72",
@@ -2869,7 +2838,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "1fb98e79b8bb63e33ac0",
@@ -3044,7 +3013,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "20b38d1afef290b604a0",
@@ -3079,7 +3048,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "e4486c8d915c1568bf3a",
@@ -3184,7 +3153,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "6bc34921968f198708e5",
@@ -3359,7 +3328,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "a62d06c67d0e081e82c0",
@@ -3499,7 +3468,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "4fd1cfc7f027905a5f0d",
@@ -3534,7 +3503,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "6b7a6627d8d3f965b455",
@@ -3569,7 +3538,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "ec0ee9eea2fe028cc001",
@@ -3639,7 +3608,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "5b552c73bf5a9f75f2ce",
@@ -3709,7 +3678,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "cf578747dbf24dd9634c",
@@ -3744,7 +3713,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "b7ce352ba9ff4eb0f09d",
@@ -3849,7 +3818,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "c85f6dffe439bc798784",
@@ -3884,7 +3853,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "b288b4a17cb64e3e9174",
@@ -3954,7 +3923,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "1cad412c536faf22fd59",
@@ -4059,7 +4028,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "7e2238449fe00d72b061",
@@ -4414,6 +4383,34 @@
   ],
   "caseCandidates": [
     {
+      "id": "2014a37792b4be0c162f",
+      "url": "https://www.youtube.com/watch?v=M23Ef_LbBPU",
+      "title": "Epic Vehicle Destruction in Blender 3D | KHAOS Detonator X Walkthrough",
+      "excerpt": "Already own KHAOS? THE ENTIRE 2026 UPDATE IS FREE Here: https://superhivemarket.com/products/khaos-ultimate-explosion-simulator?search_id=47536688 Hey everyone! In this video I do a little scene walkthrough and breakdown on how I made this we destroyed and exploded a Jeep in Blen",
+      "publishedAt": "2026-12-01T09:09:42Z",
+      "sourceId": "lightarchitect",
+      "sourceName": "LightArchitect 原视频",
+      "lane": "cases",
+      "category": "实拍与特效",
+      "author": "LightArchitect",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
+    },
+    {
+      "id": "0416bda7995e7eac04d0",
+      "url": "https://www.youtube.com/shorts/uwUx6PJLqvs",
+      "title": "Destroy ANYTHING in Blender: New Khaos Detonator X Add-on! #b3d #blender3d #3dartist",
+      "excerpt": "KHAOS Detonator X is the ULTIMATE explosion and destruction toolkit for Blender. Built to bring together everything needed to create large-scale destruction and cinematic effects in one workflow. Features include: - GPU-powered fluid simulations** for creating detailed explosions",
+      "publishedAt": "2026-11-30T20:31:46Z",
+      "sourceId": "lightarchitect",
+      "sourceName": "LightArchitect 原视频",
+      "lane": "cases",
+      "category": "实拍与特效",
+      "author": "LightArchitect",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
+    },
+    {
       "id": "ca0677fed91b8a721932",
       "url": "https://www.youtube.com/watch?v=gj8PZYjmsGA",
       "title": "Destroy & Explode ANYTHING in Blender! | KHAOS 2026",
@@ -4425,7 +4422,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "bc3d957c647eb26422bc",
@@ -4439,7 +4436,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "0f69ecb355dda22f9e6c",
@@ -4453,7 +4450,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "61c3a5b0a61c7eb44373",
@@ -4467,7 +4464,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "54df96e23c9a1d1fcd4f",
@@ -4481,7 +4478,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "80f6a584e0073c8bef3b",
@@ -4495,7 +4492,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-11-30T08:08:17.120071Z"
+      "firstSeenAt": "2026-12-01T15:58:37.386334Z"
     },
     {
       "id": "143d0040a196fe573687",
