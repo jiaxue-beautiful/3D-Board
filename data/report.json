@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-02T21:35:46.627204Z",
-  "windowStart": "2026-12-01T21:35:46.627204Z",
-  "windowEnd": "2026-12-02T21:35:46.627204Z",
+  "checkedAt": "2026-12-04T01:01:25.093226Z",
+  "windowStart": "2026-12-03T01:01:25.093226Z",
+  "windowEnd": "2026-12-04T01:01:25.093226Z",
   "mode": "source_metadata",
   "checks": [
     {
@@ -72,6 +72,111 @@
   "events": [],
   "archive": [
     {
+      "id": "a442d71043822777ef52",
+      "url": "https://arxiv.org/abs/2612.04156v1",
+      "title": "SimSure: Towards Behavior Guarantees for Interactive 3D Assets",
+      "excerpt": "Large 3D datasets have transformed 3D vision and graphics, making it possible to train models that produce assets with high visual fidelity. However, visually convincing assets can fail under simulated interaction: a cabinet may tip over when its door is pulled, or its door may s",
+      "publishedAt": "2026-12-02T16:51:41Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Angela Dai",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-02T16:51:41Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "Large 3D datasets have transformed 3D vision and graphics, making it possible to train models that produce assets with high visual fidelity. However, visually convincing assets can fail under simulated interaction: a cabinet may tip over when its door is pulled, or its door may s",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "Large 3D datasets have transformed 3D vision and graphics, making it possible to train models that produce assets with high visual fidelity. However, visually convincing assets can fail under simulated interaction: a cabinet may tip over when its door is pulled, or its door may s"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2612.04156v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+    },
+    {
+      "id": "85e8da3dbe482085a650",
+      "url": "https://arxiv.org/abs/2612.02976v1",
+      "title": "Large, Protruding 3D Image Presentation Using Multiple Non-Aligned Monitors With Perceptual Transparency Yielding Mixed Reality Presence",
+      "excerpt": "Conventionally, to present large three-dimensional (3D) images from multiple monitors, the monitors of the same type have been aligned, and it has been believed that 3D images are presented only behind the monitors, as the bezels obstruct the images. We propose BrickDisplay, a di",
+      "publishedAt": "2026-12-02T01:32:45Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Taiki Fukiage",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-02T01:32:45Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "Conventionally, to present large three-dimensional (3D) images from multiple monitors, the monitors of the same type have been aligned, and it has been believed that 3D images are presented only behind the monitors, as the bezels obstruct the images. We propose BrickDisplay, a di",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "Conventionally, to present large three-dimensional (3D) images from multiple monitors, the monitors of the same type have been aligned, and it has been believed that 3D images are presented only behind the monitors, as the bezels obstruct the images. We propose BrickDisplay, a di"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2612.02976v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+    },
+    {
+      "id": "af2c186374bcbc14f600",
+      "url": "https://arxiv.org/abs/2612.02831v1",
+      "title": "3D reconstruction and phenotyping of plants in field conditions using drone-based and 360-degree panoramic imaging",
+      "excerpt": "Neural 3D reconstruction methods are usually compared by the quality of their rendered images rather than by the quality of the reconstructed geometry, from which plant traits are measured. Plant studies of neural reconstruction have also mostly been conducted indoors. We therefo",
+      "publishedAt": "2026-12-01T22:04:37Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Adarsh Krishnamurthy",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-01T22:04:37Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "Neural 3D reconstruction methods are usually compared by the quality of their rendered images rather than by the quality of the reconstructed geometry, from which plant traits are measured. Plant studies of neural reconstruction have also mostly been conducted indoors. We therefo",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "Neural 3D reconstruction methods are usually compared by the quality of their rendered images rather than by the quality of the reconstructed geometry, from which plant traits are measured. Plant studies of neural reconstruction have also mostly been conducted indoors. We therefo"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2612.02831v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+    },
+    {
       "id": "05c1446a294f5c9cc878",
       "url": "https://godotengine.org/article/godot-apple-vision-pro/",
       "title": "Godot for Apple Vision Pro",
@@ -104,7 +209,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "a31158437ab8449d6434",
@@ -139,7 +244,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "4c56f0a9921b16506bea",
@@ -174,7 +279,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "f63b7d30725e38f416b7",
@@ -209,7 +314,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "eda95de1c991a05a4226",
@@ -244,7 +349,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "ba677a55e45193f83526",
@@ -279,7 +384,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "bcc01f6bc5ab26ae3a4c",
@@ -314,7 +419,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "dad0f89967c01d95cc17",
@@ -349,7 +454,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "ecd5d8fc194ad7f3ce2b",
@@ -384,7 +489,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "369d7d0482c2a36f7839",
@@ -419,7 +524,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "fcaa206c216755a01a8d",
@@ -454,7 +559,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "89c2916dd2359584a4df",
@@ -489,7 +594,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "5ab6ac579ae252502146",
@@ -524,7 +629,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "0fc648d2e7799c838e42",
@@ -559,7 +664,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "30cdc118418e64f51c6f",
@@ -594,7 +699,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "971548d5cc2cd44645cd",
@@ -629,7 +734,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "a9d5b8cab710357cca9c",
@@ -664,7 +769,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "3eb2861abd2302889c39",
@@ -699,7 +804,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "52c12f12f73c4216fb69",
@@ -734,112 +839,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
-    },
-    {
-      "id": "cf508ec44a9f6f839928",
-      "url": "https://arxiv.org/abs/2611.34894v1",
-      "title": "What a Drop Reveals: Sim-to-Real Material Estimation for Deformable Objects from Video",
-      "excerpt": "How an object deforms when it hits the ground reveals what it is made of. From a single real video of a drop, we estimate a deformable object's density-normalized stiffness $E/ρ$, and its yield stress $σ_Y/ρ$ when the impact causes plastic deformation, with a feed-forward predict",
-      "publishedAt": "2026-11-25T18:47:56Z",
-      "sourceId": "arxiv-3d",
-      "sourceName": "arXiv 3D 研究",
-      "lane": "news",
-      "category": "学术研究",
-      "author": "Brandon Y. Feng",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-11-25T18:47:56Z",
-      "status": "来源更新",
-      "type": "原始来源动态",
-      "summary": "How an object deforms when it hits the ground reveals what it is made of. From a single real video of a drop, we estimate a deformable object's density-normalized stiffness $E/ρ$, and its yield stress $σ_Y/ρ$ when the impact causes plastic deformation, with a feed-forward predict",
-      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
-      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
-      "evidence": [
-        [
-          "来源摘要 · 非全文核验",
-          "How an object deforms when it hits the ground reveals what it is made of. From a single real video of a drop, we estimate a deformable object's density-normalized stiffness $E/ρ$, and its yield stress $σ_Y/ρ$ when the impact causes plastic deformation, with a feed-forward predict"
-        ]
-      ],
-      "sources": [
-        [
-          "arXiv 3D 研究",
-          "https://arxiv.org/abs/2611.34894v1"
-        ]
-      ],
-      "tags": [
-        "学术研究"
-      ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
-    },
-    {
-      "id": "715d4496e7a9fb2106cf",
-      "url": "https://arxiv.org/abs/2611.34284v1",
-      "title": "ReMeDi: Single-Image PBR Material Estimation via Reparameterization between Metal and Dielectric Hypotheses",
-      "excerpt": "Physically based rendering (PBR) material estimation facilitates relighting, material editing, and 3D content creation. As the reflectance of a surface heavily depends on whether it is a metal or a dielectric, producing any map that determines albedo involves a decision on metaln",
-      "publishedAt": "2026-11-25T12:37:52Z",
-      "sourceId": "arxiv-3d",
-      "sourceName": "arXiv 3D 研究",
-      "lane": "news",
-      "category": "学术研究",
-      "author": "Chunchao Guo",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-11-25T12:37:52Z",
-      "status": "来源更新",
-      "type": "原始来源动态",
-      "summary": "Physically based rendering (PBR) material estimation facilitates relighting, material editing, and 3D content creation. As the reflectance of a surface heavily depends on whether it is a metal or a dielectric, producing any map that determines albedo involves a decision on metaln",
-      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
-      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
-      "evidence": [
-        [
-          "来源摘要 · 非全文核验",
-          "Physically based rendering (PBR) material estimation facilitates relighting, material editing, and 3D content creation. As the reflectance of a surface heavily depends on whether it is a metal or a dielectric, producing any map that determines albedo involves a decision on metaln"
-        ]
-      ],
-      "sources": [
-        [
-          "arXiv 3D 研究",
-          "https://arxiv.org/abs/2611.34284v1"
-        ]
-      ],
-      "tags": [
-        "学术研究"
-      ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
-    },
-    {
-      "id": "20e0e58ed6fbc7485f3f",
-      "url": "https://arxiv.org/abs/2611.34128v1",
-      "title": "FoundSurface: Feedforward Ray-Based 3D Scene Surface Reconstruction from Unposed Images",
-      "excerpt": "Accurate 3D surface reconstruction from unposed images remains a fundamental challenge in computer vision. Recent feed-forward pointmap methods eliminate the need for camera poses but inherently produce discrete, sparse representations. In this paper, we present a generalizable p",
-      "publishedAt": "2026-11-25T10:30:24Z",
-      "sourceId": "arxiv-3d",
-      "sourceName": "arXiv 3D 研究",
-      "lane": "news",
-      "category": "学术研究",
-      "author": "Bo Yang",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-11-25T10:30:24Z",
-      "status": "来源更新",
-      "type": "原始来源动态",
-      "summary": "Accurate 3D surface reconstruction from unposed images remains a fundamental challenge in computer vision. Recent feed-forward pointmap methods eliminate the need for camera poses but inherently produce discrete, sparse representations. In this paper, we present a generalizable p",
-      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
-      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
-      "evidence": [
-        [
-          "来源摘要 · 非全文核验",
-          "Accurate 3D surface reconstruction from unposed images remains a fundamental challenge in computer vision. Recent feed-forward pointmap methods eliminate the need for camera poses but inherently produce discrete, sparse representations. In this paper, we present a generalizable p"
-        ]
-      ],
-      "sources": [
-        [
-          "arXiv 3D 研究",
-          "https://arxiv.org/abs/2611.34128v1"
-        ]
-      ],
-      "tags": [
-        "学术研究"
-      ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "1bcdbb859ef4c9bd8b5a",
@@ -874,7 +874,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "0640542d70a9a4c8bede",
@@ -909,7 +909,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "e4cc21e268351b667316",
@@ -944,7 +944,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "599edbe928ccf6a6a9b7",
@@ -979,7 +979,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "5d0e14d126bffedfb4a5",
@@ -1014,7 +1014,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "a0856d64957a231e0f4f",
@@ -1049,7 +1049,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "022a64022e04ab357d60",
@@ -1084,7 +1084,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "e9c1cd83437be519aaa5",
@@ -1119,7 +1119,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "1b36cad5b271ebc3cd9f",
@@ -1154,7 +1154,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "ff6b07a876c655ba7dad",
@@ -1189,7 +1189,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "095d50b65d0f12d25d1d",
@@ -1224,7 +1224,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "900e199369b6bee06ccd",
@@ -1259,7 +1259,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "de8c72df8d1a2394b1b2",
@@ -1294,7 +1294,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "17f447cb198f64a8b9cc",
@@ -1329,7 +1329,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "e0ef7f2a192ef382c6ca",
@@ -1364,7 +1364,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "3ab4f526e58b4006dc0b",
@@ -1399,7 +1399,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "d0aa8ede854db3782fcd",
@@ -1434,7 +1434,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "d1495cb63397f095fd01",
@@ -1469,7 +1469,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "5a15c2fde973ca63e3a7",
@@ -1504,7 +1504,7 @@
       "tags": [
         "行业动态"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "7df707fe98d071a3e66a",
@@ -1539,7 +1539,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "6da27f2edfc4695cdaa9",
@@ -1574,7 +1574,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "a1f3db65653cf6585472",
@@ -1609,7 +1609,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "cf768cf510709068584b",
@@ -1644,7 +1644,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "376e189241fb6aef1b79",
@@ -1679,7 +1679,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "8a085ef017581985d0e1",
@@ -1714,7 +1714,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "246ba51c6aaac42ae7f2",
@@ -1749,7 +1749,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "06efcedcb2a9131cd463",
@@ -1819,7 +1819,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "a17b4f755f455444c2f4",
@@ -1854,7 +1854,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "a7c1e5fcf9af05021743",
@@ -1924,7 +1924,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "cca8d225a3520ac4af7c",
@@ -2064,7 +2064,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "347a8c40e3843b25bd72",
@@ -2869,7 +2869,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "1fb98e79b8bb63e33ac0",
@@ -3044,7 +3044,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "20b38d1afef290b604a0",
@@ -3079,7 +3079,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "e4486c8d915c1568bf3a",
@@ -3184,7 +3184,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "6bc34921968f198708e5",
@@ -3359,7 +3359,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "a62d06c67d0e081e82c0",
@@ -3499,7 +3499,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "4fd1cfc7f027905a5f0d",
@@ -3534,7 +3534,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "6b7a6627d8d3f965b455",
@@ -3569,7 +3569,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "ec0ee9eea2fe028cc001",
@@ -3639,7 +3639,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "5b552c73bf5a9f75f2ce",
@@ -3709,7 +3709,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "cf578747dbf24dd9634c",
@@ -3744,7 +3744,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "b7ce352ba9ff4eb0f09d",
@@ -3849,7 +3849,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "c85f6dffe439bc798784",
@@ -3884,7 +3884,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "b288b4a17cb64e3e9174",
@@ -3954,7 +3954,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "1cad412c536faf22fd59",
@@ -4059,7 +4059,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "7e2238449fe00d72b061",
@@ -4425,7 +4425,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "35a49bf975594cba5090",
@@ -4439,7 +4439,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "2014a37792b4be0c162f",
@@ -4453,7 +4453,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "0416bda7995e7eac04d0",
@@ -4467,7 +4467,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "ca0677fed91b8a721932",
@@ -4481,7 +4481,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "bc3d957c647eb26422bc",
@@ -4495,7 +4495,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "0f69ecb355dda22f9e6c",
@@ -4509,7 +4509,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "61c3a5b0a61c7eb44373",
@@ -4523,7 +4523,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "54df96e23c9a1d1fcd4f",
@@ -4537,7 +4537,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "80f6a584e0073c8bef3b",
@@ -4551,7 +4551,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-02T21:35:46.627204Z"
+      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
     },
     {
       "id": "143d0040a196fe573687",
