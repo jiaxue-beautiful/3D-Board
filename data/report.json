@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-04T01:01:25.093226Z",
-  "windowStart": "2026-12-03T01:01:25.093226Z",
-  "windowEnd": "2026-12-04T01:01:25.093226Z",
+  "checkedAt": "2026-12-05T07:37:23.518437Z",
+  "windowStart": "2026-12-04T07:37:23.518437Z",
+  "windowEnd": "2026-12-05T07:37:23.518437Z",
   "mode": "source_metadata",
   "checks": [
     {
@@ -69,8 +69,359 @@
       "count": 15
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "id": "fa148a47ec38a5e6a30a",
+      "url": "https://godotengine.org/article/release-candidate-godot-4-8-rc-2/",
+      "title": "Release candidate: Godot 4.8 RC 2",
+      "excerpt": "Last Friday saw the release of Godot 4.8’s first Release Candidate build. As a reminder: RC builds are when we believe the engine has stabilized and is ready for release, so it’s the last chance to report critical regressions before the stable version drops. In that time, we were",
+      "publishedAt": "2026-12-04T12:00:00Z",
+      "sourceId": "godot",
+      "sourceName": "Godot 官方新闻",
+      "lane": "news",
+      "category": "引擎与交互",
+      "author": "Thaddeus Crews",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-04T12:00:00Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "Last Friday saw the release of Godot 4.8’s first Release Candidate build. As a reminder: RC builds are when we believe the engine has stabilized and is ready for release, so it’s the last chance to report critical regressions before the stable version drops. In that time, we were",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "Last Friday saw the release of Godot 4.8’s first Release Candidate build. As a reminder: RC builds are when we believe the engine has stabilized and is ready for release, so it’s the last chance to report critical regressions before the stable version drops. In that time, we were"
+        ]
+      ],
+      "sources": [
+        [
+          "Godot 官方新闻",
+          "https://godotengine.org/article/release-candidate-godot-4-8-rc-2/"
+        ]
+      ],
+      "tags": [
+        "引擎与交互"
+      ],
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
+    },
+    {
+      "id": "ea7e416a6c83ff5e1357",
+      "url": "https://godotengine.org/article/godot-foundation-receives-donation-of-console-porting-technology-from-w4-games/",
+      "title": "Godot Foundation Receives donation of console porting technology from W4 Games",
+      "excerpt": "The Godot Foundation and W4 Games are pleased to announce that W4 Games has donated its commercial console porting technology to the Foundation. This major contribution will allow the Godot Foundation to make console porting tools available free of charge to authorized developers",
+      "publishedAt": "2026-12-04T10:00:00Z",
+      "sourceId": "godot",
+      "sourceName": "Godot 官方新闻",
+      "lane": "news",
+      "category": "引擎与交互",
+      "author": "Godot Foundation",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-04T10:00:00Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "The Godot Foundation and W4 Games are pleased to announce that W4 Games has donated its commercial console porting technology to the Foundation. This major contribution will allow the Godot Foundation to make console porting tools available free of charge to authorized developers",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "The Godot Foundation and W4 Games are pleased to announce that W4 Games has donated its commercial console porting technology to the Foundation. This major contribution will allow the Godot Foundation to make console porting tools available free of charge to authorized developers"
+        ]
+      ],
+      "sources": [
+        [
+          "Godot 官方新闻",
+          "https://godotengine.org/article/godot-foundation-receives-donation-of-console-porting-technology-from-w4-games/"
+        ]
+      ],
+      "tags": [
+        "引擎与交互"
+      ],
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
+    }
+  ],
   "archive": [
+    {
+      "id": "fa148a47ec38a5e6a30a",
+      "url": "https://godotengine.org/article/release-candidate-godot-4-8-rc-2/",
+      "title": "Release candidate: Godot 4.8 RC 2",
+      "excerpt": "Last Friday saw the release of Godot 4.8’s first Release Candidate build. As a reminder: RC builds are when we believe the engine has stabilized and is ready for release, so it’s the last chance to report critical regressions before the stable version drops. In that time, we were",
+      "publishedAt": "2026-12-04T12:00:00Z",
+      "sourceId": "godot",
+      "sourceName": "Godot 官方新闻",
+      "lane": "news",
+      "category": "引擎与交互",
+      "author": "Thaddeus Crews",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-04T12:00:00Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "Last Friday saw the release of Godot 4.8’s first Release Candidate build. As a reminder: RC builds are when we believe the engine has stabilized and is ready for release, so it’s the last chance to report critical regressions before the stable version drops. In that time, we were",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "Last Friday saw the release of Godot 4.8’s first Release Candidate build. As a reminder: RC builds are when we believe the engine has stabilized and is ready for release, so it’s the last chance to report critical regressions before the stable version drops. In that time, we were"
+        ]
+      ],
+      "sources": [
+        [
+          "Godot 官方新闻",
+          "https://godotengine.org/article/release-candidate-godot-4-8-rc-2/"
+        ]
+      ],
+      "tags": [
+        "引擎与交互"
+      ],
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
+    },
+    {
+      "id": "ea7e416a6c83ff5e1357",
+      "url": "https://godotengine.org/article/godot-foundation-receives-donation-of-console-porting-technology-from-w4-games/",
+      "title": "Godot Foundation Receives donation of console porting technology from W4 Games",
+      "excerpt": "The Godot Foundation and W4 Games are pleased to announce that W4 Games has donated its commercial console porting technology to the Foundation. This major contribution will allow the Godot Foundation to make console porting tools available free of charge to authorized developers",
+      "publishedAt": "2026-12-04T10:00:00Z",
+      "sourceId": "godot",
+      "sourceName": "Godot 官方新闻",
+      "lane": "news",
+      "category": "引擎与交互",
+      "author": "Godot Foundation",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-04T10:00:00Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "The Godot Foundation and W4 Games are pleased to announce that W4 Games has donated its commercial console porting technology to the Foundation. This major contribution will allow the Godot Foundation to make console porting tools available free of charge to authorized developers",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "The Godot Foundation and W4 Games are pleased to announce that W4 Games has donated its commercial console porting technology to the Foundation. This major contribution will allow the Godot Foundation to make console porting tools available free of charge to authorized developers"
+        ]
+      ],
+      "sources": [
+        [
+          "Godot 官方新闻",
+          "https://godotengine.org/article/godot-foundation-receives-donation-of-console-porting-technology-from-w4-games/"
+        ]
+      ],
+      "tags": [
+        "引擎与交互"
+      ],
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
+    },
+    {
+      "id": "016da3002ccb3da1f06f",
+      "url": "https://arxiv.org/abs/2612.06233v1",
+      "title": "CADRoom3D: One Image, Shared Geometry, Structured Rooms",
+      "excerpt": "CADRoom3D recovers CAD objects and room structure from a single image in a feed-forward manner. The result is a compact 3D representation of the scene in the image. Using shared scene-wide geometric features, CADRoom3D performs object-normalized pose regression and produces CAD r",
+      "publishedAt": "2026-12-03T18:34:32Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Benjamin Busam",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-03T18:34:32Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "CADRoom3D recovers CAD objects and room structure from a single image in a feed-forward manner. The result is a compact 3D representation of the scene in the image. Using shared scene-wide geometric features, CADRoom3D performs object-normalized pose regression and produces CAD r",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "CADRoom3D recovers CAD objects and room structure from a single image in a feed-forward manner. The result is a compact 3D representation of the scene in the image. Using shared scene-wide geometric features, CADRoom3D performs object-normalized pose regression and produces CAD r"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2612.06233v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
+    },
+    {
+      "id": "4eecc662c4b3437638f9",
+      "url": "https://arxiv.org/abs/2612.06207v1",
+      "title": "Diffusion-Based View Synthesis Revisited",
+      "excerpt": "Pretrained video diffusion models offer strong priors for novel view synthesis (NVS), yet existing adaptations either depend on explicit 3D geometry or apply invasive conditioning that alters the backbone's native representations. In this work, we revisit how video diffusion mode",
+      "publishedAt": "2026-12-03T18:18:46Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Zhiwen Fan",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-03T18:18:46Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "Pretrained video diffusion models offer strong priors for novel view synthesis (NVS), yet existing adaptations either depend on explicit 3D geometry or apply invasive conditioning that alters the backbone's native representations. In this work, we revisit how video diffusion mode",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "Pretrained video diffusion models offer strong priors for novel view synthesis (NVS), yet existing adaptations either depend on explicit 3D geometry or apply invasive conditioning that alters the backbone's native representations. In this work, we revisit how video diffusion mode"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2612.06207v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
+    },
+    {
+      "id": "63c6202190f11789a18b",
+      "url": "https://arxiv.org/abs/2612.05606v1",
+      "title": "TopoRefine: Geometry-Guided Topology Refinement for Native 3D Generation",
+      "excerpt": "Recent advances in 3D generation have enabled the direct mesh generation with explicit vertices and faces, but their outputs may still lack fine details or contain unintended surface gaps. These defects can stem from misplaced or insufficient local vertices and may persist despit",
+      "publishedAt": "2026-12-03T12:49:43Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Yichao Yan",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-03T12:49:43Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "Recent advances in 3D generation have enabled the direct mesh generation with explicit vertices and faces, but their outputs may still lack fine details or contain unintended surface gaps. These defects can stem from misplaced or insufficient local vertices and may persist despit",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "Recent advances in 3D generation have enabled the direct mesh generation with explicit vertices and faces, but their outputs may still lack fine details or contain unintended surface gaps. These defects can stem from misplaced or insufficient local vertices and may persist despit"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2612.05606v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
+    },
+    {
+      "id": "1fc66480372be0d12f9f",
+      "url": "https://arxiv.org/abs/2612.05199v1",
+      "title": "SARe++: Appearance-Aware 3D Fragment Reassembly with Online Diffusion Reinforcement",
+      "excerpt": "Real-world fragment reassembly often requires both surface appearance and assembly-level structural feedback. However, existing generative methods remain largely geometry-centric, leaving texture cues under-exploited. They also suffer from a mismatch between training and evaluati",
+      "publishedAt": "2026-12-03T08:08:56Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Yawei Luo",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-03T08:08:56Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "Real-world fragment reassembly often requires both surface appearance and assembly-level structural feedback. However, existing generative methods remain largely geometry-centric, leaving texture cues under-exploited. They also suffer from a mismatch between training and evaluati",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "Real-world fragment reassembly often requires both surface appearance and assembly-level structural feedback. However, existing generative methods remain largely geometry-centric, leaving texture cues under-exploited. They also suffer from a mismatch between training and evaluati"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2612.05199v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
+    },
+    {
+      "id": "20dabc54abfa6f388d69",
+      "url": "https://arxiv.org/abs/2612.04915v1",
+      "title": "Wayfarer: Expanding Explorable 3D Worlds via Consistency-Driven Image Generation",
+      "excerpt": "We present Wayfarer, a training-free method that builds and expands 3D Gaussian Splatting (3DGS) worlds from an image or text prompt, supporting all-direction viewing and exploration far from the starting position. Maintaining consistency over such expansion is challenging: video",
+      "publishedAt": "2026-12-03T03:37:11Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Xingchao Yang",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-03T03:37:11Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "We present Wayfarer, a training-free method that builds and expands 3D Gaussian Splatting (3DGS) worlds from an image or text prompt, supporting all-direction viewing and exploration far from the starting position. Maintaining consistency over such expansion is challenging: video",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "We present Wayfarer, a training-free method that builds and expands 3D Gaussian Splatting (3DGS) worlds from an image or text prompt, supporting all-direction viewing and exploration far from the starting position. Maintaining consistency over such expansion is challenging: video"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2612.04915v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
+    },
+    {
+      "id": "7bb46d255129d9f0367d",
+      "url": "https://arxiv.org/abs/2612.04759v1",
+      "title": "Nostos: Towards Place Permanence in Interactive World Generation",
+      "excerpt": "When a user explores an interactive video world and returns to an earlier viewpoint, the surrounding scene should still be there even as characters and vehicles move on. Current streaming world models lack this place permanence: even with a full lifelong key-value (KV) cache, pas",
+      "publishedAt": "2026-12-03T00:20:18Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Guoxi Huang",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-03T00:20:18Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "When a user explores an interactive video world and returns to an earlier viewpoint, the surrounding scene should still be there even as characters and vehicles move on. Current streaming world models lack this place permanence: even with a full lifelong key-value (KV) cache, pas",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "When a user explores an interactive video world and returns to an earlier viewpoint, the surrounding scene should still be there even as characters and vehicles move on. Current streaming world models lack this place permanence: even with a full lifelong key-value (KV) cache, pas"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2612.04759v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
+    },
     {
       "id": "a442d71043822777ef52",
       "url": "https://arxiv.org/abs/2612.04156v1",
@@ -104,7 +455,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "85e8da3dbe482085a650",
@@ -139,7 +490,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "af2c186374bcbc14f600",
@@ -174,7 +525,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "05c1446a294f5c9cc878",
@@ -209,7 +560,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "a31158437ab8449d6434",
@@ -244,7 +595,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "4c56f0a9921b16506bea",
@@ -279,7 +630,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "f63b7d30725e38f416b7",
@@ -314,7 +665,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "eda95de1c991a05a4226",
@@ -349,7 +700,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "ba677a55e45193f83526",
@@ -384,7 +735,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "bcc01f6bc5ab26ae3a4c",
@@ -419,7 +770,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "dad0f89967c01d95cc17",
@@ -454,7 +805,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "ecd5d8fc194ad7f3ce2b",
@@ -489,7 +840,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "369d7d0482c2a36f7839",
@@ -524,7 +875,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "fcaa206c216755a01a8d",
@@ -559,7 +910,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "89c2916dd2359584a4df",
@@ -594,112 +945,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
-    },
-    {
-      "id": "5ab6ac579ae252502146",
-      "url": "https://arxiv.org/abs/2611.38391v1",
-      "title": "SHrank: A Memory-Efficient Optimizer for Spherical Harmonics in 3D Gaussian Splatting",
-      "excerpt": "We propose a memory-efficient optimizer for training 3D Gaussian Splatting that preserves the underlying scene representation and reconstruction quality. We target the memory overhead of Adam when optimizing Spherical Harmonics, which account for a substantial fraction of trainin",
-      "publishedAt": "2026-11-28T00:29:46Z",
-      "sourceId": "arxiv-3d",
-      "sourceName": "arXiv 3D 研究",
-      "lane": "news",
-      "category": "学术研究",
-      "author": "Frédo Durand",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-11-28T00:29:46Z",
-      "status": "来源更新",
-      "type": "原始来源动态",
-      "summary": "We propose a memory-efficient optimizer for training 3D Gaussian Splatting that preserves the underlying scene representation and reconstruction quality. We target the memory overhead of Adam when optimizing Spherical Harmonics, which account for a substantial fraction of trainin",
-      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
-      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
-      "evidence": [
-        [
-          "来源摘要 · 非全文核验",
-          "We propose a memory-efficient optimizer for training 3D Gaussian Splatting that preserves the underlying scene representation and reconstruction quality. We target the memory overhead of Adam when optimizing Spherical Harmonics, which account for a substantial fraction of trainin"
-        ]
-      ],
-      "sources": [
-        [
-          "arXiv 3D 研究",
-          "https://arxiv.org/abs/2611.38391v1"
-        ]
-      ],
-      "tags": [
-        "学术研究"
-      ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
-    },
-    {
-      "id": "0fc648d2e7799c838e42",
-      "url": "https://arxiv.org/abs/2611.37956v1",
-      "title": "4EVER: Efficient and Exact Rendering for Volumetric Video with 4D Ellipsoids",
-      "excerpt": "Dynamic scene reconstruction methods based on 4D Gaussians suffer from popping, aliasing, and flickering because they inherit the rasterizer approximations of 3D Gaussian Splatting (3DGS). They project primitives instead of integrating them along the ray, blend them in a per-view",
-      "publishedAt": "2026-11-27T18:59:54Z",
-      "sourceId": "arxiv-3d",
-      "sourceName": "arXiv 3D 研究",
-      "lane": "news",
-      "category": "学术研究",
-      "author": "Marcus Magnor",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-11-27T18:59:54Z",
-      "status": "来源更新",
-      "type": "原始来源动态",
-      "summary": "Dynamic scene reconstruction methods based on 4D Gaussians suffer from popping, aliasing, and flickering because they inherit the rasterizer approximations of 3D Gaussian Splatting (3DGS). They project primitives instead of integrating them along the ray, blend them in a per-view",
-      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
-      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
-      "evidence": [
-        [
-          "来源摘要 · 非全文核验",
-          "Dynamic scene reconstruction methods based on 4D Gaussians suffer from popping, aliasing, and flickering because they inherit the rasterizer approximations of 3D Gaussian Splatting (3DGS). They project primitives instead of integrating them along the ray, blend them in a per-view"
-        ]
-      ],
-      "sources": [
-        [
-          "arXiv 3D 研究",
-          "https://arxiv.org/abs/2611.37956v1"
-        ]
-      ],
-      "tags": [
-        "学术研究"
-      ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
-    },
-    {
-      "id": "30cdc118418e64f51c6f",
-      "url": "https://arxiv.org/abs/2611.37349v1",
-      "title": "Kiln: Asynchronous Flow for Artist Mesh Generation, Editing, and Refinement",
-      "excerpt": "Recent advances in artist-style mesh generation have demonstrated the potential of diffusion models built on continuous mesh representations. Despite this progress, preserving topological integrity while enabling local editing and explicit complexity control remains challenging: ",
-      "publishedAt": "2026-11-27T12:23:21Z",
-      "sourceId": "arxiv-3d",
-      "sourceName": "arXiv 3D 研究",
-      "lane": "news",
-      "category": "学术研究",
-      "author": "Rui Xu",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-11-27T12:23:21Z",
-      "status": "来源更新",
-      "type": "原始来源动态",
-      "summary": "Recent advances in artist-style mesh generation have demonstrated the potential of diffusion models built on continuous mesh representations. Despite this progress, preserving topological integrity while enabling local editing and explicit complexity control remains challenging: ",
-      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
-      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
-      "evidence": [
-        [
-          "来源摘要 · 非全文核验",
-          "Recent advances in artist-style mesh generation have demonstrated the potential of diffusion models built on continuous mesh representations. Despite this progress, preserving topological integrity while enabling local editing and explicit complexity control remains challenging: "
-        ]
-      ],
-      "sources": [
-        [
-          "arXiv 3D 研究",
-          "https://arxiv.org/abs/2611.37349v1"
-        ]
-      ],
-      "tags": [
-        "学术研究"
-      ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "971548d5cc2cd44645cd",
@@ -734,112 +980,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
-    },
-    {
-      "id": "a9d5b8cab710357cca9c",
-      "url": "https://arxiv.org/abs/2611.37246v1",
-      "title": "ICAD: Search-based Algorithm for CAD Reconstruction",
-      "excerpt": "We propose a search-based approach to CAD reverse engineering that recovers a CAD program from a triangle mesh. Our method outperform state-of-the-art accuracy being generally faster than existing approaches, and running on a standard desktop CPU. The pipeline is multi-stage: Fir",
-      "publishedAt": "2026-11-27T10:55:53Z",
-      "sourceId": "arxiv-3d",
-      "sourceName": "arXiv 3D 研究",
-      "lane": "news",
-      "category": "学术研究",
-      "author": "Vladimir Frolov",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-11-27T10:55:53Z",
-      "status": "来源更新",
-      "type": "原始来源动态",
-      "summary": "We propose a search-based approach to CAD reverse engineering that recovers a CAD program from a triangle mesh. Our method outperform state-of-the-art accuracy being generally faster than existing approaches, and running on a standard desktop CPU. The pipeline is multi-stage: Fir",
-      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
-      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
-      "evidence": [
-        [
-          "来源摘要 · 非全文核验",
-          "We propose a search-based approach to CAD reverse engineering that recovers a CAD program from a triangle mesh. Our method outperform state-of-the-art accuracy being generally faster than existing approaches, and running on a standard desktop CPU. The pipeline is multi-stage: Fir"
-        ]
-      ],
-      "sources": [
-        [
-          "arXiv 3D 研究",
-          "https://arxiv.org/abs/2611.37246v1"
-        ]
-      ],
-      "tags": [
-        "学术研究"
-      ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
-    },
-    {
-      "id": "3eb2861abd2302889c39",
-      "url": "https://arxiv.org/abs/2611.36186v1",
-      "title": "Edit2MeshGS: Bridging 3D Scene Editing and Mesh Reconstruction with 2D Gaussian Splatting",
-      "excerpt": "3D scene editing transforms source scenes into target scenes according to instructions. However, existing Gaussian Splatting-based scene editing methods degrade scene geometry and leave source structures behind, failing to achieve both high-fidelity editing and reliable mesh reco",
-      "publishedAt": "2026-11-26T14:45:44Z",
-      "sourceId": "arxiv-3d",
-      "sourceName": "arXiv 3D 研究",
-      "lane": "news",
-      "category": "学术研究",
-      "author": "Qi Wang",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-11-26T14:45:44Z",
-      "status": "来源更新",
-      "type": "原始来源动态",
-      "summary": "3D scene editing transforms source scenes into target scenes according to instructions. However, existing Gaussian Splatting-based scene editing methods degrade scene geometry and leave source structures behind, failing to achieve both high-fidelity editing and reliable mesh reco",
-      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
-      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
-      "evidence": [
-        [
-          "来源摘要 · 非全文核验",
-          "3D scene editing transforms source scenes into target scenes according to instructions. However, existing Gaussian Splatting-based scene editing methods degrade scene geometry and leave source structures behind, failing to achieve both high-fidelity editing and reliable mesh reco"
-        ]
-      ],
-      "sources": [
-        [
-          "arXiv 3D 研究",
-          "https://arxiv.org/abs/2611.36186v1"
-        ]
-      ],
-      "tags": [
-        "学术研究"
-      ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
-    },
-    {
-      "id": "52c12f12f73c4216fb69",
-      "url": "https://arxiv.org/abs/2611.35307v1",
-      "title": "MeRM: Large Mesh Reconstruction Model via Neural Geometry Tokens",
-      "excerpt": "High-fidelity surface reconstruction from sparse RGB images remains a significant challenge, where classical optimization-based approaches typically fail to resolve geometric ambiguity under insufficient epipolar constraints. While recent feed-forward methods have achieved remark",
-      "publishedAt": "2026-11-25T23:13:44Z",
-      "sourceId": "arxiv-3d",
-      "sourceName": "arXiv 3D 研究",
-      "lane": "news",
-      "category": "学术研究",
-      "author": "Baoquan Chen",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-11-25T23:13:44Z",
-      "status": "来源更新",
-      "type": "原始来源动态",
-      "summary": "High-fidelity surface reconstruction from sparse RGB images remains a significant challenge, where classical optimization-based approaches typically fail to resolve geometric ambiguity under insufficient epipolar constraints. While recent feed-forward methods have achieved remark",
-      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
-      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
-      "evidence": [
-        [
-          "来源摘要 · 非全文核验",
-          "High-fidelity surface reconstruction from sparse RGB images remains a significant challenge, where classical optimization-based approaches typically fail to resolve geometric ambiguity under insufficient epipolar constraints. While recent feed-forward methods have achieved remark"
-        ]
-      ],
-      "sources": [
-        [
-          "arXiv 3D 研究",
-          "https://arxiv.org/abs/2611.35307v1"
-        ]
-      ],
-      "tags": [
-        "学术研究"
-      ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "1bcdbb859ef4c9bd8b5a",
@@ -874,7 +1015,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "0640542d70a9a4c8bede",
@@ -909,7 +1050,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "e4cc21e268351b667316",
@@ -944,7 +1085,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "599edbe928ccf6a6a9b7",
@@ -979,7 +1120,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "5d0e14d126bffedfb4a5",
@@ -1014,7 +1155,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "a0856d64957a231e0f4f",
@@ -1049,7 +1190,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "022a64022e04ab357d60",
@@ -1084,7 +1225,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "e9c1cd83437be519aaa5",
@@ -1119,7 +1260,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "1b36cad5b271ebc3cd9f",
@@ -1154,7 +1295,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "ff6b07a876c655ba7dad",
@@ -1189,7 +1330,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "095d50b65d0f12d25d1d",
@@ -1224,7 +1365,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "900e199369b6bee06ccd",
@@ -1259,7 +1400,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "de8c72df8d1a2394b1b2",
@@ -1294,7 +1435,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "17f447cb198f64a8b9cc",
@@ -1329,7 +1470,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "e0ef7f2a192ef382c6ca",
@@ -1364,7 +1505,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "3ab4f526e58b4006dc0b",
@@ -1399,7 +1540,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "d0aa8ede854db3782fcd",
@@ -1434,7 +1575,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "d1495cb63397f095fd01",
@@ -1469,7 +1610,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "5a15c2fde973ca63e3a7",
@@ -1504,7 +1645,7 @@
       "tags": [
         "行业动态"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "7df707fe98d071a3e66a",
@@ -1539,7 +1680,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "6da27f2edfc4695cdaa9",
@@ -1574,7 +1715,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "a1f3db65653cf6585472",
@@ -1609,7 +1750,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "cf768cf510709068584b",
@@ -1644,7 +1785,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "376e189241fb6aef1b79",
@@ -1679,7 +1820,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "8a085ef017581985d0e1",
@@ -1714,42 +1855,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
-    },
-    {
-      "id": "246ba51c6aaac42ae7f2",
-      "url": "https://godotengine.org/article/dev-snapshot-godot-4-8-dev-7/",
-      "title": "Dev snapshot: Godot 4.8 dev 7",
-      "excerpt": "It’s that time once again: feature freeze! With this, no new features will be integrated for Godot 4.8 moving forward, and priorities will be shifting exclusively towards bugfixes and addressing regressions to ensure a functional baseline as soon as possible. So join us for one l",
-      "publishedAt": "2026-09-29T12:00:00Z",
-      "sourceId": "godot",
-      "sourceName": "Godot 官方新闻",
-      "lane": "news",
-      "category": "引擎与交互",
-      "author": "Thaddeus Crews",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-09-29T12:00:00Z",
-      "status": "来源更新",
-      "type": "原始来源动态",
-      "summary": "It’s that time once again: feature freeze! With this, no new features will be integrated for Godot 4.8 moving forward, and priorities will be shifting exclusively towards bugfixes and addressing regressions to ensure a functional baseline as soon as possible. So join us for one l",
-      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
-      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
-      "evidence": [
-        [
-          "来源摘要 · 非全文核验",
-          "It’s that time once again: feature freeze! With this, no new features will be integrated for Godot 4.8 moving forward, and priorities will be shifting exclusively towards bugfixes and addressing regressions to ensure a functional baseline as soon as possible. So join us for one l"
-        ]
-      ],
-      "sources": [
-        [
-          "Godot 官方新闻",
-          "https://godotengine.org/article/dev-snapshot-godot-4-8-dev-7/"
-        ]
-      ],
-      "tags": [
-        "引擎与交互"
-      ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "06efcedcb2a9131cd463",
@@ -1819,42 +1925,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
-    },
-    {
-      "id": "a17b4f755f455444c2f4",
-      "url": "https://godotengine.org/article/dev-snapshot-godot-4-8-dev-6/",
-      "title": "Dev snapshot: Godot 4.8 dev 6",
-      "excerpt": "“Another development snapshot already? Didn’t they just release one last Friday ?” Indeed, this is much sooner than usual. Even when taking into consideration how development snapshots become more frequent at their tail-end in preparation of feature freeze, less than a week means",
-      "publishedAt": "2026-09-15T20:00:00Z",
-      "sourceId": "godot",
-      "sourceName": "Godot 官方新闻",
-      "lane": "news",
-      "category": "引擎与交互",
-      "author": "Thaddeus Crews",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-09-15T20:00:00Z",
-      "status": "来源更新",
-      "type": "原始来源动态",
-      "summary": "“Another development snapshot already? Didn’t they just release one last Friday ?” Indeed, this is much sooner than usual. Even when taking into consideration how development snapshots become more frequent at their tail-end in preparation of feature freeze, less than a week means",
-      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
-      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
-      "evidence": [
-        [
-          "来源摘要 · 非全文核验",
-          "“Another development snapshot already? Didn’t they just release one last Friday ?” Indeed, this is much sooner than usual. Even when taking into consideration how development snapshots become more frequent at their tail-end in preparation of feature freeze, less than a week means"
-        ]
-      ],
-      "sources": [
-        [
-          "Godot 官方新闻",
-          "https://godotengine.org/article/dev-snapshot-godot-4-8-dev-6/"
-        ]
-      ],
-      "tags": [
-        "引擎与交互"
-      ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "a7c1e5fcf9af05021743",
@@ -1924,7 +1995,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "cca8d225a3520ac4af7c",
@@ -2064,7 +2135,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "347a8c40e3843b25bd72",
@@ -2869,7 +2940,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "1fb98e79b8bb63e33ac0",
@@ -3044,7 +3115,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "20b38d1afef290b604a0",
@@ -3079,7 +3150,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "e4486c8d915c1568bf3a",
@@ -3184,7 +3255,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "6bc34921968f198708e5",
@@ -3359,7 +3430,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "a62d06c67d0e081e82c0",
@@ -3499,7 +3570,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "4fd1cfc7f027905a5f0d",
@@ -3534,7 +3605,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "6b7a6627d8d3f965b455",
@@ -3569,7 +3640,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "ec0ee9eea2fe028cc001",
@@ -3639,7 +3710,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "5b552c73bf5a9f75f2ce",
@@ -3709,7 +3780,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "cf578747dbf24dd9634c",
@@ -3744,7 +3815,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "b7ce352ba9ff4eb0f09d",
@@ -3849,7 +3920,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "c85f6dffe439bc798784",
@@ -3884,7 +3955,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "b288b4a17cb64e3e9174",
@@ -3954,7 +4025,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "1cad412c536faf22fd59",
@@ -4059,7 +4130,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "7e2238449fe00d72b061",
@@ -4414,6 +4485,34 @@
   ],
   "caseCandidates": [
     {
+      "id": "a16088df47ce1f896d88",
+      "url": "https://www.youtube.com/shorts/R3vtJridtuA",
+      "title": "Procedural Cities in Blender! | ft. CityBuilder3D Add-on! #blender3d #b3d",
+      "excerpt": "Building a believable city in Blender doesn't have to mean placing hundreds of buildings by hand. CityBuilder 3D Reforged is now procedural! Build entire city layouts and blocks from scratch, customize your buildings, and control everything from shaders to weather effects. What's",
+      "publishedAt": "2026-12-04T22:06:11Z",
+      "sourceId": "lightarchitect",
+      "sourceName": "LightArchitect 原视频",
+      "lane": "cases",
+      "category": "实拍与特效",
+      "author": "LightArchitect",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
+    },
+    {
+      "id": "b18970a941e07514c894",
+      "url": "https://www.youtube.com/watch?v=0J2qT_VLbeM",
+      "title": "How to Destroy a Bridge in Blender 3D! | KHAOS Detonator X",
+      "excerpt": "KHAOS Detonator X on Superhive: https://superhivemarket.com/products/khaos-ultimate-explosion-simulator In this Blender 3D tutorial, we're destroying an entire bridge using KHAOS Detonator X, our explosion and destruction add-on for Blender. I'll walk you through the process of c",
+      "publishedAt": "2026-12-04T09:35:04Z",
+      "sourceId": "lightarchitect",
+      "sourceName": "LightArchitect 原视频",
+      "lane": "cases",
+      "category": "实拍与特效",
+      "author": "LightArchitect",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
+    },
+    {
       "id": "2a2dbbc5952b4b749747",
       "url": "https://www.youtube.com/shorts/Ut7FpNWNlA4",
       "title": "Blender Explosion Trail System | ft. Khaos Add-on #b3d #blender3d #vfx",
@@ -4425,7 +4524,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "35a49bf975594cba5090",
@@ -4439,7 +4538,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "2014a37792b4be0c162f",
@@ -4453,7 +4552,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "0416bda7995e7eac04d0",
@@ -4467,7 +4566,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "ca0677fed91b8a721932",
@@ -4481,7 +4580,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "bc3d957c647eb26422bc",
@@ -4495,7 +4594,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "0f69ecb355dda22f9e6c",
@@ -4509,7 +4608,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "61c3a5b0a61c7eb44373",
@@ -4523,7 +4622,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "54df96e23c9a1d1fcd4f",
@@ -4537,7 +4636,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "80f6a584e0073c8bef3b",
@@ -4551,7 +4650,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-04T01:01:25.093226Z"
+      "firstSeenAt": "2026-12-05T07:37:23.518437Z"
     },
     {
       "id": "143d0040a196fe573687",
