@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-10T14:22:40.648887Z",
-  "windowStart": "2026-12-09T14:22:40.648887Z",
-  "windowEnd": "2026-12-10T14:22:40.648887Z",
+  "checkedAt": "2026-12-11T14:57:31.558530Z",
+  "windowStart": "2026-12-10T14:57:31.558530Z",
+  "windowEnd": "2026-12-11T14:57:31.558530Z",
   "mode": "source_metadata",
   "checks": [
     {
@@ -71,113 +71,323 @@
   ],
   "events": [
     {
-      "id": "ac3110168ef4ca46108d",
-      "url": "https://arxiv.org/abs/2612.15487v1",
-      "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
-      "excerpt": "Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These agents work in a feedback-refinement loop: they render the scene, compare it with",
-      "publishedAt": "2026-12-09T18:58:34Z",
-      "sourceId": "arxiv-3d",
-      "sourceName": "arXiv 3D 研究",
+      "id": "aff64ae4a6503399bd31",
+      "url": "https://code.blender.org/2026/12/material-lighting-nodes-eevee/",
+      "title": "Material Lighting Nodes: Taking Control of Light in EEVEE",
+      "excerpt": "The standardization of physically based rendering (PBR) brought big improvements across the whole CG landscape. It’s much easier to achieve photorealistic results, share assets between different renderers, and rely on common concepts and workflows that 3D artists everywhere under",
+      "publishedAt": "2026-12-11T11:24:41Z",
+      "sourceId": "blender-dev",
+      "sourceName": "Blender 开发者博客",
       "lane": "news",
-      "category": "学术研究",
-      "author": "Jun Gao",
+      "category": "传统建模",
+      "author": "Anastasia Rudina",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-12-09T18:58:34Z",
+      "date": "2026-12-11T11:24:41Z",
       "status": "来源更新",
       "type": "原始来源动态",
-      "summary": "Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These agents work in a feedback-refinement loop: they render the scene, compare it with",
+      "summary": "The standardization of physically based rendering (PBR) brought big improvements across the whole CG landscape. It’s much easier to achieve photorealistic results, share assets between different renderers, and rely on common concepts and workflows that 3D artists everywhere under",
       "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
       "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
       "evidence": [
         [
           "来源摘要 · 非全文核验",
-          "Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These agents work in a feedback-refinement loop: they render the scene, compare it with"
+          "The standardization of physically based rendering (PBR) brought big improvements across the whole CG landscape. It’s much easier to achieve photorealistic results, share assets between different renderers, and rely on common concepts and workflows that 3D artists everywhere under"
         ]
       ],
       "sources": [
         [
-          "arXiv 3D 研究",
-          "https://arxiv.org/abs/2612.15487v1"
+          "Blender 开发者博客",
+          "https://code.blender.org/2026/12/material-lighting-nodes-eevee/"
         ]
       ],
       "tags": [
-        "学术研究"
+        "传统建模"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
-      "id": "c52c64e674fba1b57523",
-      "url": "https://arxiv.org/abs/2612.15337v1",
-      "title": "VolGauss: Learning Compact Gaussian Representations for Interactive Volume Visualization",
-      "excerpt": "Interactive volume visualization requires a representation that renders efficiently during camera navigation and adapts rapidly to transfer-function (TF) edits. Existing Gaussian approaches either fit each volume separately, require reference images, or derive their output alloca",
-      "publishedAt": "2026-12-09T17:23:47Z",
+      "id": "1014520a87ece8b89604",
+      "url": "https://arxiv.org/abs/2612.17181v1",
+      "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+      "excerpt": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software tur",
+      "publishedAt": "2026-12-10T17:42:03Z",
       "sourceId": "arxiv-3d",
       "sourceName": "arXiv 3D 研究",
       "lane": "news",
       "category": "学术研究",
-      "author": "Ligang Liu",
+      "author": "Luc Van Gool",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-12-09T17:23:47Z",
+      "date": "2026-12-10T17:42:03Z",
       "status": "来源更新",
       "type": "原始来源动态",
-      "summary": "Interactive volume visualization requires a representation that renders efficiently during camera navigation and adapts rapidly to transfer-function (TF) edits. Existing Gaussian approaches either fit each volume separately, require reference images, or derive their output alloca",
+      "summary": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software tur",
       "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
       "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
       "evidence": [
         [
           "来源摘要 · 非全文核验",
-          "Interactive volume visualization requires a representation that renders efficiently during camera navigation and adapts rapidly to transfer-function (TF) edits. Existing Gaussian approaches either fit each volume separately, require reference images, or derive their output alloca"
+          "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software tur"
         ]
       ],
       "sources": [
         [
           "arXiv 3D 研究",
-          "https://arxiv.org/abs/2612.15337v1"
+          "https://arxiv.org/abs/2612.17181v1"
         ]
       ],
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
-      "id": "aa0a72222645f1ade67d",
-      "url": "https://arxiv.org/abs/2612.15179v1",
-      "title": "AgentReconArena: Benchmarking VLM Agents on 3D Reconstruction",
-      "excerpt": "Vision-language model (VLM) agents have recently been applied to 3D reconstruction. Instead of a point cloud or a radiance field, they produce structured scenes of separate, editable objects, enabling applications in content creation, digital twins, simulation, and robotics. Exis",
-      "publishedAt": "2026-12-09T15:45:46Z",
-      "sourceId": "arxiv-3d",
-      "sourceName": "arXiv 3D 研究",
+      "id": "09b4b7f5d0520c591167",
+      "url": "https://godotengine.org/article/godot-4-8-putting-all-the-pieces-together/",
+      "title": "Godot 4.8 – Putting all the pieces together",
+      "excerpt": "",
+      "publishedAt": "2026-12-10T16:00:00Z",
+      "sourceId": "godot",
+      "sourceName": "Godot 官方新闻",
       "lane": "news",
-      "category": "学术研究",
-      "author": "Matthias Nießner",
+      "category": "引擎与交互",
+      "author": "Godot contributors",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-12-09T15:45:46Z",
+      "date": "2026-12-10T16:00:00Z",
       "status": "来源更新",
       "type": "原始来源动态",
-      "summary": "Vision-language model (VLM) agents have recently been applied to 3D reconstruction. Instead of a point cloud or a radiance field, they produce structured scenes of separate, editable objects, enabling applications in content creation, digital twins, simulation, and robotics. Exis",
+      "summary": "来源未提供摘要，请打开原文。",
       "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
       "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
       "evidence": [
         [
           "来源摘要 · 非全文核验",
-          "Vision-language model (VLM) agents have recently been applied to 3D reconstruction. Instead of a point cloud or a radiance field, they produce structured scenes of separate, editable objects, enabling applications in content creation, digital twins, simulation, and robotics. Exis"
+          "来源没有摘要"
         ]
       ],
       "sources": [
         [
-          "arXiv 3D 研究",
-          "https://arxiv.org/abs/2612.15179v1"
+          "Godot 官方新闻",
+          "https://godotengine.org/article/godot-4-8-putting-all-the-pieces-together/"
         ]
       ],
       "tags": [
-        "学术研究"
+        "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     }
   ],
   "archive": [
     {
+      "id": "aff64ae4a6503399bd31",
+      "url": "https://code.blender.org/2026/12/material-lighting-nodes-eevee/",
+      "title": "Material Lighting Nodes: Taking Control of Light in EEVEE",
+      "excerpt": "The standardization of physically based rendering (PBR) brought big improvements across the whole CG landscape. It’s much easier to achieve photorealistic results, share assets between different renderers, and rely on common concepts and workflows that 3D artists everywhere under",
+      "publishedAt": "2026-12-11T11:24:41Z",
+      "sourceId": "blender-dev",
+      "sourceName": "Blender 开发者博客",
+      "lane": "news",
+      "category": "传统建模",
+      "author": "Anastasia Rudina",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-11T11:24:41Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "The standardization of physically based rendering (PBR) brought big improvements across the whole CG landscape. It’s much easier to achieve photorealistic results, share assets between different renderers, and rely on common concepts and workflows that 3D artists everywhere under",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "The standardization of physically based rendering (PBR) brought big improvements across the whole CG landscape. It’s much easier to achieve photorealistic results, share assets between different renderers, and rely on common concepts and workflows that 3D artists everywhere under"
+        ]
+      ],
+      "sources": [
+        [
+          "Blender 开发者博客",
+          "https://code.blender.org/2026/12/material-lighting-nodes-eevee/"
+        ]
+      ],
+      "tags": [
+        "传统建模"
+      ],
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+    },
+    {
+      "id": "1014520a87ece8b89604",
+      "url": "https://arxiv.org/abs/2612.17181v1",
+      "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+      "excerpt": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software tur",
+      "publishedAt": "2026-12-10T17:42:03Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Luc Van Gool",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-10T17:42:03Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software tur",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software tur"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2612.17181v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+    },
+    {
+      "id": "09b4b7f5d0520c591167",
+      "url": "https://godotengine.org/article/godot-4-8-putting-all-the-pieces-together/",
+      "title": "Godot 4.8 – Putting all the pieces together",
+      "excerpt": "",
+      "publishedAt": "2026-12-10T16:00:00Z",
+      "sourceId": "godot",
+      "sourceName": "Godot 官方新闻",
+      "lane": "news",
+      "category": "引擎与交互",
+      "author": "Godot contributors",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-10T16:00:00Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "来源未提供摘要，请打开原文。",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "来源没有摘要"
+        ]
+      ],
+      "sources": [
+        [
+          "Godot 官方新闻",
+          "https://godotengine.org/article/godot-4-8-putting-all-the-pieces-together/"
+        ]
+      ],
+      "tags": [
+        "引擎与交互"
+      ],
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+    },
+    {
+      "id": "f47cb28e1608a6cefc1c",
+      "url": "https://arxiv.org/abs/2612.16323v1",
+      "title": "ForceEdit: Scaling Multi-Turn Image Editing to 1,000 Turns",
+      "excerpt": "Few-step rectified-flow editors face a sharp stability-plasticity dilemma in multi-turn editing: chaining edits under pixel-space re-encoding compounds reconstruction and guidance drift until scenes collapse, whereas pinning every turn to the source preserves backgrounds only by ",
+      "publishedAt": "2026-12-10T08:17:32Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Chih-Chung Hsu",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-10T08:17:32Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "Few-step rectified-flow editors face a sharp stability-plasticity dilemma in multi-turn editing: chaining edits under pixel-space re-encoding compounds reconstruction and guidance drift until scenes collapse, whereas pinning every turn to the source preserves backgrounds only by ",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "Few-step rectified-flow editors face a sharp stability-plasticity dilemma in multi-turn editing: chaining edits under pixel-space re-encoding compounds reconstruction and guidance drift until scenes collapse, whereas pinning every turn to the source preserves backgrounds only by "
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2612.16323v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+    },
+    {
+      "id": "c73b675e87f2b0a3ea76",
+      "url": "https://arxiv.org/abs/2612.16209v1",
+      "title": "Splat2View: Learning Viewpoint Utility Fields for 3D Gaussian Splatting",
+      "excerpt": "We propose Splat2View, which models viewpoint utility in a reconstructed 3D Gaussian Splatting (3DGS) scene as a continuous Viewpoint Utility Field (VUF). VUF combines view-dependent rendering reliability and object representativeness, extending 3DGS into a viewability-aware repr",
+      "publishedAt": "2026-12-10T06:28:05Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "In-Kwon Lee",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-10T06:28:05Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "We propose Splat2View, which models viewpoint utility in a reconstructed 3D Gaussian Splatting (3DGS) scene as a continuous Viewpoint Utility Field (VUF). VUF combines view-dependent rendering reliability and object representativeness, extending 3DGS into a viewability-aware repr",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "We propose Splat2View, which models viewpoint utility in a reconstructed 3D Gaussian Splatting (3DGS) scene as a continuous Viewpoint Utility Field (VUF). VUF combines view-dependent rendering reliability and object representativeness, extending 3DGS into a viewability-aware repr"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2612.16209v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+    },
+    {
+      "id": "30c0265fa76df4832738",
+      "url": "https://arxiv.org/abs/2612.15958v1",
+      "title": "AnchorPoser: Real-Time Avatar Video from Noisy Wearables via Physics-Grounded Denoising and Room-Anchored Pose",
+      "excerpt": "Video is the most direct record of human activity, but cameras are often unwelcome in private spaces. We ask whether wearable sensors can produce video of a person in their own room with no camera at run time. Existing wearable methods either drift or cannot place the person in t",
+      "publishedAt": "2026-12-10T01:06:39Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Shahriar Nirjon",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-10T01:06:39Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "Video is the most direct record of human activity, but cameras are often unwelcome in private spaces. We ask whether wearable sensors can produce video of a person in their own room with no camera at run time. Existing wearable methods either drift or cannot place the person in t",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "Video is the most direct record of human activity, but cameras are often unwelcome in private spaces. We ask whether wearable sensors can produce video of a person in their own room with no camera at run time. Existing wearable methods either drift or cannot place the person in t"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2612.15958v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+    },
+    {
       "id": "ac3110168ef4ca46108d",
       "url": "https://arxiv.org/abs/2612.15487v1",
       "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
@@ -210,7 +420,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "c52c64e674fba1b57523",
@@ -245,7 +455,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "aa0a72222645f1ade67d",
@@ -280,7 +490,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "328f41ea36829537dda3",
@@ -315,7 +525,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "baf54966d8dd259eb85b",
@@ -350,7 +560,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "12c964793bfcd047b6e4",
@@ -385,7 +595,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "22cb970a747e4a83b45f",
@@ -420,7 +630,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "c06bcafa3082fc396a28",
@@ -455,7 +665,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "34b26ab0eac697e9a6b1",
@@ -490,7 +700,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "ad7f8cf4f7fdb8930d45",
@@ -525,7 +735,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "1f81f2272e258fe2c6fa",
@@ -560,7 +770,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "13f3fc68f4ff79792ded",
@@ -595,7 +805,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "b6ced03e84ebe299c0d8",
@@ -630,7 +840,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "73f5d41fab1f189bb6fe",
@@ -665,7 +875,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "082bb2e9cc8b7c9bca1d",
@@ -700,7 +910,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "e03ad46bc561dd55520d",
@@ -735,7 +945,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "8adcfdb8fa60c6686a3f",
@@ -770,147 +980,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
-    },
-    {
-      "id": "54fe87c76c323bb59602",
-      "url": "https://arxiv.org/abs/2612.10476v1",
-      "title": "Single-Image Avatars as Neural Dynamical Systems",
-      "excerpt": "Creating believable 3D avatars from a single image requires not only faithful appearance but also clothing that moves naturally and responds to its surroundings. Even under identical body motion, clothing can evolve differently depending on its current state and external forces, ",
-      "publishedAt": "2026-12-07T07:07:55Z",
-      "sourceId": "arxiv-3d",
-      "sourceName": "arXiv 3D 研究",
-      "lane": "news",
-      "category": "学术研究",
-      "author": "Jianbing Shen",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-12-07T07:07:55Z",
-      "status": "来源更新",
-      "type": "原始来源动态",
-      "summary": "Creating believable 3D avatars from a single image requires not only faithful appearance but also clothing that moves naturally and responds to its surroundings. Even under identical body motion, clothing can evolve differently depending on its current state and external forces, ",
-      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
-      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
-      "evidence": [
-        [
-          "来源摘要 · 非全文核验",
-          "Creating believable 3D avatars from a single image requires not only faithful appearance but also clothing that moves naturally and responds to its surroundings. Even under identical body motion, clothing can evolve differently depending on its current state and external forces, "
-        ]
-      ],
-      "sources": [
-        [
-          "arXiv 3D 研究",
-          "https://arxiv.org/abs/2612.10476v1"
-        ]
-      ],
-      "tags": [
-        "学术研究"
-      ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
-    },
-    {
-      "id": "40e51541b90dd58997c2",
-      "url": "https://arxiv.org/abs/2612.10442v1",
-      "title": "DressFlow: Unifying Geometry and Motion for Dynamic Garment Reconstruction",
-      "excerpt": "Real-world garment motion data is essential for dynamics modeling, physical parameter estimation, and surface tracking evaluation, yet existing capture datasets mainly provide per-frame textures without accurate geometry and dense cross-frame motion annotations. Jointly recoverin",
-      "publishedAt": "2026-12-07T06:44:40Z",
-      "sourceId": "arxiv-3d",
-      "sourceName": "arXiv 3D 研究",
-      "lane": "news",
-      "category": "学术研究",
-      "author": "Jianbing Shen",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-12-07T06:44:40Z",
-      "status": "来源更新",
-      "type": "原始来源动态",
-      "summary": "Real-world garment motion data is essential for dynamics modeling, physical parameter estimation, and surface tracking evaluation, yet existing capture datasets mainly provide per-frame textures without accurate geometry and dense cross-frame motion annotations. Jointly recoverin",
-      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
-      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
-      "evidence": [
-        [
-          "来源摘要 · 非全文核验",
-          "Real-world garment motion data is essential for dynamics modeling, physical parameter estimation, and surface tracking evaluation, yet existing capture datasets mainly provide per-frame textures without accurate geometry and dense cross-frame motion annotations. Jointly recoverin"
-        ]
-      ],
-      "sources": [
-        [
-          "arXiv 3D 研究",
-          "https://arxiv.org/abs/2612.10442v1"
-        ]
-      ],
-      "tags": [
-        "学术研究"
-      ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
-    },
-    {
-      "id": "cfea6a82e4e831f88c4c",
-      "url": "https://arxiv.org/abs/2612.10443v1",
-      "title": "PIS: Pose-Interpolation Smoothness for Skinning Weight Refinement",
-      "excerpt": "Modern automatic-rigging predictors (UniRig, Make-It-Animatable, RigNet) place a skeleton on a 3D mesh in seconds, but the resulting skinning weights can animate poorly. Linear-blend skinning (LBS) is non-linear in pose space, so noisy weights amplify into visible candy-wrapper a",
-      "publishedAt": "2026-12-07T06:44:40Z",
-      "sourceId": "arxiv-3d",
-      "sourceName": "arXiv 3D 研究",
-      "lane": "news",
-      "category": "学术研究",
-      "author": "Yang Liu",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-12-07T06:44:40Z",
-      "status": "来源更新",
-      "type": "原始来源动态",
-      "summary": "Modern automatic-rigging predictors (UniRig, Make-It-Animatable, RigNet) place a skeleton on a 3D mesh in seconds, but the resulting skinning weights can animate poorly. Linear-blend skinning (LBS) is non-linear in pose space, so noisy weights amplify into visible candy-wrapper a",
-      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
-      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
-      "evidence": [
-        [
-          "来源摘要 · 非全文核验",
-          "Modern automatic-rigging predictors (UniRig, Make-It-Animatable, RigNet) place a skeleton on a 3D mesh in seconds, but the resulting skinning weights can animate poorly. Linear-blend skinning (LBS) is non-linear in pose space, so noisy weights amplify into visible candy-wrapper a"
-        ]
-      ],
-      "sources": [
-        [
-          "arXiv 3D 研究",
-          "https://arxiv.org/abs/2612.10443v1"
-        ]
-      ],
-      "tags": [
-        "学术研究"
-      ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
-    },
-    {
-      "id": "e05b513a4dddedf78a4d",
-      "url": "https://arxiv.org/abs/2612.10270v1",
-      "title": "IntrinsicGrid: Fast Material-Aware 3D Intrinsic Decomposition and Editing on Sparse Voxel Grids",
-      "excerpt": "3D intrinsic decomposition separates a scene into reflectance and shading from posed multi-view images for view-consistent editing, but the images constrain only the product of the two components. Existing methods address this ambiguity with 2D pixel priors that can cross surface",
-      "publishedAt": "2026-12-07T03:36:34Z",
-      "sourceId": "arxiv-3d",
-      "sourceName": "arXiv 3D 研究",
-      "lane": "news",
-      "category": "学术研究",
-      "author": "Fumihiko Ino",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-12-07T03:36:34Z",
-      "status": "来源更新",
-      "type": "原始来源动态",
-      "summary": "3D intrinsic decomposition separates a scene into reflectance and shading from posed multi-view images for view-consistent editing, but the images constrain only the product of the two components. Existing methods address this ambiguity with 2D pixel priors that can cross surface",
-      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
-      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
-      "evidence": [
-        [
-          "来源摘要 · 非全文核验",
-          "3D intrinsic decomposition separates a scene into reflectance and shading from posed multi-view images for view-consistent editing, but the images constrain only the product of the two components. Existing methods address this ambiguity with 2D pixel priors that can cross surface"
-        ]
-      ],
-      "sources": [
-        [
-          "arXiv 3D 研究",
-          "https://arxiv.org/abs/2612.10270v1"
-        ]
-      ],
-      "tags": [
-        "学术研究"
-      ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "fa148a47ec38a5e6a30a",
@@ -945,12 +1015,12 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "ea7e416a6c83ff5e1357",
       "url": "https://godotengine.org/article/godot-foundation-receives-donation-of-console-porting-technology-from-w4-games/",
-      "title": "Godot Foundation Receives donation of console porting technology from W4 Games",
+      "title": "Godot Foundation receives donation of console porting technology from W4 Games",
       "excerpt": "The Godot Foundation and W4 Games are pleased to announce that W4 Games has donated its commercial console porting technology to the Foundation. This major contribution will allow the Godot Foundation to make console porting tools available free of charge to authorized developers",
       "publishedAt": "2026-12-04T10:00:00Z",
       "sourceId": "godot",
@@ -980,7 +1050,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "05c1446a294f5c9cc878",
@@ -1015,7 +1085,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "971548d5cc2cd44645cd",
@@ -1050,7 +1120,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "1bcdbb859ef4c9bd8b5a",
@@ -1085,7 +1155,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "0640542d70a9a4c8bede",
@@ -1120,7 +1190,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "e4cc21e268351b667316",
@@ -1155,7 +1225,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "599edbe928ccf6a6a9b7",
@@ -1190,7 +1260,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "5d0e14d126bffedfb4a5",
@@ -1225,7 +1295,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "a0856d64957a231e0f4f",
@@ -1260,7 +1330,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "022a64022e04ab357d60",
@@ -1295,7 +1365,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "e9c1cd83437be519aaa5",
@@ -1330,7 +1400,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "1b36cad5b271ebc3cd9f",
@@ -1365,7 +1435,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "ff6b07a876c655ba7dad",
@@ -1400,7 +1470,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "095d50b65d0f12d25d1d",
@@ -1435,7 +1505,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "900e199369b6bee06ccd",
@@ -1470,7 +1540,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "de8c72df8d1a2394b1b2",
@@ -1505,7 +1575,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "17f447cb198f64a8b9cc",
@@ -1540,7 +1610,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "e0ef7f2a192ef382c6ca",
@@ -1575,7 +1645,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "3ab4f526e58b4006dc0b",
@@ -1610,42 +1680,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
-    },
-    {
-      "id": "d0aa8ede854db3782fcd",
-      "url": "https://godotengine.org/article/godot-xr-update-oct2026/",
-      "title": "Godot XR Community Game Jam VI",
-      "excerpt": "The sixth Godot XR Community Game Jam ran from 21 September 2026 until 5 October 2026. We had 85 participants join, who submitted 28 games. Down from 98 participants but up from 22 games last jam. The quality of the entries however has risen sharply. The theme of this game jam wa",
-      "publishedAt": "2026-10-25T12:00:00Z",
-      "sourceId": "godot",
-      "sourceName": "Godot 官方新闻",
-      "lane": "news",
-      "category": "引擎与交互",
-      "author": "Bastiaan Olij",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-10-25T12:00:00Z",
-      "status": "来源更新",
-      "type": "原始来源动态",
-      "summary": "The sixth Godot XR Community Game Jam ran from 21 September 2026 until 5 October 2026. We had 85 participants join, who submitted 28 games. Down from 98 participants but up from 22 games last jam. The quality of the entries however has risen sharply. The theme of this game jam wa",
-      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
-      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
-      "evidence": [
-        [
-          "来源摘要 · 非全文核验",
-          "The sixth Godot XR Community Game Jam ran from 21 September 2026 until 5 October 2026. We had 85 participants join, who submitted 28 games. Down from 98 participants but up from 22 games last jam. The quality of the entries however has risen sharply. The theme of this game jam wa"
-        ]
-      ],
-      "sources": [
-        [
-          "Godot 官方新闻",
-          "https://godotengine.org/article/godot-xr-update-oct2026/"
-        ]
-      ],
-      "tags": [
-        "引擎与交互"
-      ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "d1495cb63397f095fd01",
@@ -1680,7 +1715,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "5a15c2fde973ca63e3a7",
@@ -1715,7 +1750,7 @@
       "tags": [
         "行业动态"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "7df707fe98d071a3e66a",
@@ -1750,7 +1785,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "a1f3db65653cf6585472",
@@ -1785,7 +1820,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "cf768cf510709068584b",
@@ -1820,7 +1855,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "376e189241fb6aef1b79",
@@ -1855,7 +1890,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "8a085ef017581985d0e1",
@@ -1890,7 +1925,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "06efcedcb2a9131cd463",
@@ -1960,7 +1995,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "a7c1e5fcf9af05021743",
@@ -2030,7 +2065,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "cca8d225a3520ac4af7c",
@@ -2170,7 +2205,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "347a8c40e3843b25bd72",
@@ -2975,7 +3010,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "1fb98e79b8bb63e33ac0",
@@ -3150,7 +3185,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "20b38d1afef290b604a0",
@@ -3185,7 +3220,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "e4486c8d915c1568bf3a",
@@ -3290,7 +3325,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "6bc34921968f198708e5",
@@ -3465,7 +3500,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "a62d06c67d0e081e82c0",
@@ -3605,7 +3640,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "4fd1cfc7f027905a5f0d",
@@ -3640,42 +3675,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
-    },
-    {
-      "id": "6b7a6627d8d3f965b455",
-      "url": "https://code.blender.org/2026/05/cycles-texture-cache/",
-      "title": "Cycles Texture Cache",
-      "excerpt": "In Blender 5.2 LTS, rendering scenes with many image textures will become much more memory efficient. The new Cycles texture cache loads only the image tiles and resolutions needed. How to Use Enable Performance > Texture Cache and Auto Generate in the Render properties. New Text",
-      "publishedAt": "2026-05-01T11:50:44Z",
-      "sourceId": "blender-dev",
-      "sourceName": "Blender 开发者博客",
-      "lane": "news",
-      "category": "传统建模",
-      "author": "Brecht Van Lommel",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-05-01T11:50:44Z",
-      "status": "来源更新",
-      "type": "原始来源动态",
-      "summary": "In Blender 5.2 LTS, rendering scenes with many image textures will become much more memory efficient. The new Cycles texture cache loads only the image tiles and resolutions needed. How to Use Enable Performance > Texture Cache and Auto Generate in the Render properties. New Text",
-      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
-      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
-      "evidence": [
-        [
-          "来源摘要 · 非全文核验",
-          "In Blender 5.2 LTS, rendering scenes with many image textures will become much more memory efficient. The new Cycles texture cache loads only the image tiles and resolutions needed. How to Use Enable Performance > Texture Cache and Auto Generate in the Render properties. New Text"
-        ]
-      ],
-      "sources": [
-        [
-          "Blender 开发者博客",
-          "https://code.blender.org/2026/05/cycles-texture-cache/"
-        ]
-      ],
-      "tags": [
-        "传统建模"
-      ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "ec0ee9eea2fe028cc001",
@@ -3745,7 +3745,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "5b552c73bf5a9f75f2ce",
@@ -3815,7 +3815,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "cf578747dbf24dd9634c",
@@ -3850,7 +3850,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "b7ce352ba9ff4eb0f09d",
@@ -3955,7 +3955,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "c85f6dffe439bc798784",
@@ -3990,7 +3990,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "b288b4a17cb64e3e9174",
@@ -4060,7 +4060,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "1cad412c536faf22fd59",
@@ -4165,7 +4165,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "7e2238449fe00d72b061",
@@ -4520,6 +4520,34 @@
   ],
   "caseCandidates": [
     {
+      "id": "4f2f055fd6c1a0cad46c",
+      "url": "https://www.youtube.com/shorts/g7zCFsPxQ-Y",
+      "title": "I Created a Nuclear Explosion in Blender... Then Put It in Real Footage!",
+      "excerpt": "Creating a realistic nuclear explosion in Blender 3D and compositing it into live-action footage. CGI explosions are one of the most challenging and interesting areas of visual effects. From massive nuclear blasts and mushroom clouds to fireballs, shockwaves, rolling volumetric s",
+      "publishedAt": "2026-12-10T22:28:51Z",
+      "sourceId": "lightarchitect",
+      "sourceName": "LightArchitect 原视频",
+      "lane": "cases",
+      "category": "实拍与特效",
+      "author": "LightArchitect",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+    },
+    {
+      "id": "495d5ccaba84df601a2d",
+      "url": "https://www.youtube.com/watch?v=6HeEqKp0Q6I",
+      "title": "See FIRE Through SMOKE in Blender! FREE KHAOS Pyro Shader",
+      "excerpt": "FREE KHAOS FireNova + Pyro Shader for Blender: https://superhivemarket.com/products/khaos-fire-shader-fire-shading-simplified KHAOS Explosion & Destruction Add-on: https://superhivemarket.com/products/khaos-ultimate-explosion-simulator Want better-looking fire and smoke in Blende",
+      "publishedAt": "2026-12-10T19:35:40Z",
+      "sourceId": "lightarchitect",
+      "sourceName": "LightArchitect 原视频",
+      "lane": "cases",
+      "category": "实拍与特效",
+      "author": "LightArchitect",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+    },
+    {
       "id": "8ab7cfd5c946c2155059",
       "url": "https://www.youtube.com/watch?v=5QB1_e_xwiY",
       "title": "How to Make a NUCLEAR EXPLOSION in Blender 3D | Khaos Add-on",
@@ -4531,7 +4559,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "97df827a4ba8ed17a9a0",
@@ -4545,7 +4573,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "12f608d8469c12954092",
@@ -4559,7 +4587,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "34c4c10795b1a4ef12cb",
@@ -4573,7 +4601,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "40707dde93ef21ebf018",
@@ -4587,7 +4615,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "12fdcd39d4ffa283020f",
@@ -4601,7 +4629,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "bc4fd511f1ae8ba7ce66",
@@ -4615,7 +4643,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "9ed40998638c7f974b30",
@@ -4629,7 +4657,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "0993dabbe7100f963212",
@@ -4643,7 +4671,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "a16088df47ce1f896d88",
@@ -4657,7 +4685,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "b18970a941e07514c894",
@@ -4671,7 +4699,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "2a2dbbc5952b4b749747",
@@ -4685,7 +4713,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "35a49bf975594cba5090",
@@ -4699,7 +4727,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "2014a37792b4be0c162f",
@@ -4713,7 +4741,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "0416bda7995e7eac04d0",
@@ -4727,21 +4755,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
-    },
-    {
-      "id": "ca0677fed91b8a721932",
-      "url": "https://www.youtube.com/watch?v=gj8PZYjmsGA",
-      "title": "Destroy & Explode ANYTHING in Blender! | KHAOS 2026",
-      "excerpt": "Already own KHAOS? THE ENTIRE 2026 UPDATE IS FREE Here: https://superhivemarket.com/products/khaos-ultimate-explosion-simulator?search_id=47536688 KHAOS 2026 for Blender is HERE! Our Biggest Update Ever! Create insane explosions, realistic smoke simulations, rigid body destructio",
-      "publishedAt": "2026-11-30T01:54:54Z",
-      "sourceId": "lightarchitect",
-      "sourceName": "LightArchitect 原视频",
-      "lane": "cases",
-      "category": "实拍与特效",
-      "author": "LightArchitect",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "bc3d957c647eb26422bc",
@@ -4755,7 +4769,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "0f69ecb355dda22f9e6c",
@@ -4769,7 +4783,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "61c3a5b0a61c7eb44373",
@@ -4783,7 +4797,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "54df96e23c9a1d1fcd4f",
@@ -4797,7 +4811,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "80f6a584e0073c8bef3b",
@@ -4811,7 +4825,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-10T14:22:40.648887Z"
+      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
     },
     {
       "id": "143d0040a196fe573687",
@@ -4845,7 +4859,7 @@
       "id": "01d63ccc33cabb2672bb",
       "url": "https://www.youtube.com/shorts/0G004MFnpEM",
       "title": "What Happens When You Use 209 Layers in an After Effects Project #aftereffects #animation #aivideo",
-      "excerpt": "I built a little cyberpunk city in After Effects! Brick by brick 🧱 @envato was a real lifesaver for this one, every single asset you see in the project came from there. It made it easy to find everything I needed and focus on putting it all together. I separated everything into l",
+      "excerpt": "I built a little cyberpunk city in After Effects! Brick by brick 🧱 @envatoexplainers was a real lifesaver for this one, every single asset you see in the project came from there. It made it easy to find everything I needed and focus on putting it all together. I separated everyth",
       "publishedAt": "2026-08-29T10:00:16Z",
       "sourceId": "mdmz",
       "sourceName": "MDMZ 原视频",
