@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-11T14:57:31.558530Z",
-  "windowStart": "2026-12-10T14:57:31.558530Z",
-  "windowEnd": "2026-12-11T14:57:31.558530Z",
+  "checkedAt": "2026-12-12T14:43:45.598663Z",
+  "windowStart": "2026-12-11T14:43:45.598663Z",
+  "windowEnd": "2026-12-12T14:43:45.598663Z",
   "mode": "source_metadata",
   "checks": [
     {
@@ -71,113 +71,78 @@
   ],
   "events": [
     {
-      "id": "aff64ae4a6503399bd31",
-      "url": "https://code.blender.org/2026/12/material-lighting-nodes-eevee/",
-      "title": "Material Lighting Nodes: Taking Control of Light in EEVEE",
-      "excerpt": "The standardization of physically based rendering (PBR) brought big improvements across the whole CG landscape. It’s much easier to achieve photorealistic results, share assets between different renderers, and rely on common concepts and workflows that 3D artists everywhere under",
-      "publishedAt": "2026-12-11T11:24:41Z",
-      "sourceId": "blender-dev",
-      "sourceName": "Blender 开发者博客",
-      "lane": "news",
-      "category": "传统建模",
-      "author": "Anastasia Rudina",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-12-11T11:24:41Z",
-      "status": "来源更新",
-      "type": "原始来源动态",
-      "summary": "The standardization of physically based rendering (PBR) brought big improvements across the whole CG landscape. It’s much easier to achieve photorealistic results, share assets between different renderers, and rely on common concepts and workflows that 3D artists everywhere under",
-      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
-      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
-      "evidence": [
-        [
-          "来源摘要 · 非全文核验",
-          "The standardization of physically based rendering (PBR) brought big improvements across the whole CG landscape. It’s much easier to achieve photorealistic results, share assets between different renderers, and rely on common concepts and workflows that 3D artists everywhere under"
-        ]
-      ],
-      "sources": [
-        [
-          "Blender 开发者博客",
-          "https://code.blender.org/2026/12/material-lighting-nodes-eevee/"
-        ]
-      ],
-      "tags": [
-        "传统建模"
-      ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
-    },
-    {
-      "id": "1014520a87ece8b89604",
-      "url": "https://arxiv.org/abs/2612.17181v1",
-      "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
-      "excerpt": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software tur",
-      "publishedAt": "2026-12-10T17:42:03Z",
-      "sourceId": "arxiv-3d",
-      "sourceName": "arXiv 3D 研究",
-      "lane": "news",
-      "category": "学术研究",
-      "author": "Luc Van Gool",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-12-10T17:42:03Z",
-      "status": "来源更新",
-      "type": "原始来源动态",
-      "summary": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software tur",
-      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
-      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
-      "evidence": [
-        [
-          "来源摘要 · 非全文核验",
-          "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software tur"
-        ]
-      ],
-      "sources": [
-        [
-          "arXiv 3D 研究",
-          "https://arxiv.org/abs/2612.17181v1"
-        ]
-      ],
-      "tags": [
-        "学术研究"
-      ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
-    },
-    {
-      "id": "09b4b7f5d0520c591167",
-      "url": "https://godotengine.org/article/godot-4-8-putting-all-the-pieces-together/",
-      "title": "Godot 4.8 – Putting all the pieces together",
-      "excerpt": "",
-      "publishedAt": "2026-12-10T16:00:00Z",
+      "id": "4650e7360b60c4ed2474",
+      "url": "https://godotengine.org/article/godot-wild-jam-100/",
+      "title": "Godot Wild Jam #100 🎉",
+      "excerpt": "For the 100th edition of Godot Wild Jam, the creator of the jam, Kati Baker, gives us insights into the history and the jam itself. Godot Wild Jam began from one small question, “What if there was a game jam for just Godot that happened a lot?” and here we are 8 years later. We a",
+      "publishedAt": "2026-12-11T22:00:00Z",
       "sourceId": "godot",
       "sourceName": "Godot 官方新闻",
       "lane": "news",
       "category": "引擎与交互",
-      "author": "Godot contributors",
+      "author": "Kati Baker",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-12-10T16:00:00Z",
+      "date": "2026-12-11T22:00:00Z",
       "status": "来源更新",
       "type": "原始来源动态",
-      "summary": "来源未提供摘要，请打开原文。",
+      "summary": "For the 100th edition of Godot Wild Jam, the creator of the jam, Kati Baker, gives us insights into the history and the jam itself. Godot Wild Jam began from one small question, “What if there was a game jam for just Godot that happened a lot?” and here we are 8 years later. We a",
       "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
       "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
       "evidence": [
         [
           "来源摘要 · 非全文核验",
-          "来源没有摘要"
+          "For the 100th edition of Godot Wild Jam, the creator of the jam, Kati Baker, gives us insights into the history and the jam itself. Godot Wild Jam began from one small question, “What if there was a game jam for just Godot that happened a lot?” and here we are 8 years later. We a"
         ]
       ],
       "sources": [
         [
           "Godot 官方新闻",
-          "https://godotengine.org/article/godot-4-8-putting-all-the-pieces-together/"
+          "https://godotengine.org/article/godot-wild-jam-100/"
         ]
       ],
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     }
   ],
   "archive": [
     {
+      "id": "4650e7360b60c4ed2474",
+      "url": "https://godotengine.org/article/godot-wild-jam-100/",
+      "title": "Godot Wild Jam #100 🎉",
+      "excerpt": "For the 100th edition of Godot Wild Jam, the creator of the jam, Kati Baker, gives us insights into the history and the jam itself. Godot Wild Jam began from one small question, “What if there was a game jam for just Godot that happened a lot?” and here we are 8 years later. We a",
+      "publishedAt": "2026-12-11T22:00:00Z",
+      "sourceId": "godot",
+      "sourceName": "Godot 官方新闻",
+      "lane": "news",
+      "category": "引擎与交互",
+      "author": "Kati Baker",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-11T22:00:00Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "For the 100th edition of Godot Wild Jam, the creator of the jam, Kati Baker, gives us insights into the history and the jam itself. Godot Wild Jam began from one small question, “What if there was a game jam for just Godot that happened a lot?” and here we are 8 years later. We a",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "For the 100th edition of Godot Wild Jam, the creator of the jam, Kati Baker, gives us insights into the history and the jam itself. Godot Wild Jam began from one small question, “What if there was a game jam for just Godot that happened a lot?” and here we are 8 years later. We a"
+        ]
+      ],
+      "sources": [
+        [
+          "Godot 官方新闻",
+          "https://godotengine.org/article/godot-wild-jam-100/"
+        ]
+      ],
+      "tags": [
+        "引擎与交互"
+      ],
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+    },
+    {
       "id": "aff64ae4a6503399bd31",
       "url": "https://code.blender.org/2026/12/material-lighting-nodes-eevee/",
       "title": "Material Lighting Nodes: Taking Control of Light in EEVEE",
@@ -210,7 +175,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "1014520a87ece8b89604",
@@ -245,7 +210,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "09b4b7f5d0520c591167",
@@ -280,7 +245,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "f47cb28e1608a6cefc1c",
@@ -315,7 +280,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "c73b675e87f2b0a3ea76",
@@ -350,7 +315,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "30c0265fa76df4832738",
@@ -385,7 +350,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "ac3110168ef4ca46108d",
@@ -420,7 +385,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "c52c64e674fba1b57523",
@@ -455,7 +420,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "aa0a72222645f1ade67d",
@@ -490,7 +455,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "328f41ea36829537dda3",
@@ -525,7 +490,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "baf54966d8dd259eb85b",
@@ -560,7 +525,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "12c964793bfcd047b6e4",
@@ -595,7 +560,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "22cb970a747e4a83b45f",
@@ -630,7 +595,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "c06bcafa3082fc396a28",
@@ -665,7 +630,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "34b26ab0eac697e9a6b1",
@@ -700,7 +665,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "ad7f8cf4f7fdb8930d45",
@@ -735,7 +700,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "1f81f2272e258fe2c6fa",
@@ -770,7 +735,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "13f3fc68f4ff79792ded",
@@ -805,7 +770,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "b6ced03e84ebe299c0d8",
@@ -840,7 +805,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "73f5d41fab1f189bb6fe",
@@ -875,7 +840,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "082bb2e9cc8b7c9bca1d",
@@ -910,7 +875,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "e03ad46bc561dd55520d",
@@ -945,7 +910,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "8adcfdb8fa60c6686a3f",
@@ -980,7 +945,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "fa148a47ec38a5e6a30a",
@@ -1015,7 +980,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "ea7e416a6c83ff5e1357",
@@ -1050,7 +1015,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "05c1446a294f5c9cc878",
@@ -1085,7 +1050,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "971548d5cc2cd44645cd",
@@ -1120,7 +1085,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "1bcdbb859ef4c9bd8b5a",
@@ -1155,7 +1120,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "0640542d70a9a4c8bede",
@@ -1190,7 +1155,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "e4cc21e268351b667316",
@@ -1225,7 +1190,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "599edbe928ccf6a6a9b7",
@@ -1260,7 +1225,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "5d0e14d126bffedfb4a5",
@@ -1295,7 +1260,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "a0856d64957a231e0f4f",
@@ -1330,7 +1295,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "022a64022e04ab357d60",
@@ -1365,7 +1330,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "e9c1cd83437be519aaa5",
@@ -1400,7 +1365,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "1b36cad5b271ebc3cd9f",
@@ -1435,7 +1400,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "ff6b07a876c655ba7dad",
@@ -1470,7 +1435,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "095d50b65d0f12d25d1d",
@@ -1505,7 +1470,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "900e199369b6bee06ccd",
@@ -1540,7 +1505,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "de8c72df8d1a2394b1b2",
@@ -1575,7 +1540,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "17f447cb198f64a8b9cc",
@@ -1610,7 +1575,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "e0ef7f2a192ef382c6ca",
@@ -1645,42 +1610,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
-    },
-    {
-      "id": "3ab4f526e58b4006dc0b",
-      "url": "https://godotengine.org/article/godot-xreal-aura-launch/",
-      "title": "Ready for XREAL AURA",
-      "excerpt": "XREAL AURA , the first optical see-through glasses on Android XR, is here and Godot is part of the launch lineup! Develop natively on spatial computing glasses Download the Godot editor and its companion app on the XREAL AURA, and develop, export, and publish spatial Godot games ",
-      "publishedAt": "2026-10-28T12:00:00Z",
-      "sourceId": "godot",
-      "sourceName": "Godot 官方新闻",
-      "lane": "news",
-      "category": "引擎与交互",
-      "author": "Fredia Huya-Kouadio",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-10-28T12:00:00Z",
-      "status": "来源更新",
-      "type": "原始来源动态",
-      "summary": "XREAL AURA , the first optical see-through glasses on Android XR, is here and Godot is part of the launch lineup! Develop natively on spatial computing glasses Download the Godot editor and its companion app on the XREAL AURA, and develop, export, and publish spatial Godot games ",
-      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
-      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
-      "evidence": [
-        [
-          "来源摘要 · 非全文核验",
-          "XREAL AURA , the first optical see-through glasses on Android XR, is here and Godot is part of the launch lineup! Develop natively on spatial computing glasses Download the Godot editor and its companion app on the XREAL AURA, and develop, export, and publish spatial Godot games "
-        ]
-      ],
-      "sources": [
-        [
-          "Godot 官方新闻",
-          "https://godotengine.org/article/godot-xreal-aura-launch/"
-        ]
-      ],
-      "tags": [
-        "引擎与交互"
-      ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "d1495cb63397f095fd01",
@@ -1715,7 +1645,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "5a15c2fde973ca63e3a7",
@@ -1750,7 +1680,7 @@
       "tags": [
         "行业动态"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "7df707fe98d071a3e66a",
@@ -1785,7 +1715,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "a1f3db65653cf6585472",
@@ -1820,7 +1750,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "cf768cf510709068584b",
@@ -1855,7 +1785,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "376e189241fb6aef1b79",
@@ -1890,7 +1820,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "8a085ef017581985d0e1",
@@ -1925,7 +1855,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "06efcedcb2a9131cd463",
@@ -1995,7 +1925,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "a7c1e5fcf9af05021743",
@@ -2065,7 +1995,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "cca8d225a3520ac4af7c",
@@ -2205,7 +2135,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "347a8c40e3843b25bd72",
@@ -3010,7 +2940,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "1fb98e79b8bb63e33ac0",
@@ -3185,7 +3115,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "20b38d1afef290b604a0",
@@ -3220,7 +3150,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "e4486c8d915c1568bf3a",
@@ -3325,7 +3255,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "6bc34921968f198708e5",
@@ -3500,7 +3430,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "a62d06c67d0e081e82c0",
@@ -3640,7 +3570,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "4fd1cfc7f027905a5f0d",
@@ -3675,7 +3605,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "ec0ee9eea2fe028cc001",
@@ -3745,7 +3675,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "5b552c73bf5a9f75f2ce",
@@ -3815,7 +3745,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "cf578747dbf24dd9634c",
@@ -3850,7 +3780,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "b7ce352ba9ff4eb0f09d",
@@ -3955,7 +3885,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "c85f6dffe439bc798784",
@@ -3990,7 +3920,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "b288b4a17cb64e3e9174",
@@ -4060,7 +3990,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "1cad412c536faf22fd59",
@@ -4165,7 +4095,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "7e2238449fe00d72b061",
@@ -4520,6 +4450,20 @@
   ],
   "caseCandidates": [
     {
+      "id": "a03aca236962afaee4b1",
+      "url": "https://www.youtube.com/watch?v=9fj0sNp9c0c",
+      "title": "Blender Eevee - Real-Time Atmospheric Compositing | ft. CityBuilder3d Add-on",
+      "excerpt": "Did you know you can preview your Blender compositing effects in real time using Eevee? Get CityBuilder3D: https://superhivemarket.com/products/citybuilder-3d In this quick tip, we're using the Mist Pass in Blender to add atmospheric depth to a procedural city built with our City",
+      "publishedAt": "2026-12-11T20:36:09Z",
+      "sourceId": "lightarchitect",
+      "sourceName": "LightArchitect 原视频",
+      "lane": "cases",
+      "category": "实拍与特效",
+      "author": "LightArchitect",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+    },
+    {
       "id": "4f2f055fd6c1a0cad46c",
       "url": "https://www.youtube.com/shorts/g7zCFsPxQ-Y",
       "title": "I Created a Nuclear Explosion in Blender... Then Put It in Real Footage!",
@@ -4531,7 +4475,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "495d5ccaba84df601a2d",
@@ -4545,7 +4489,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "8ab7cfd5c946c2155059",
@@ -4559,7 +4503,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "97df827a4ba8ed17a9a0",
@@ -4573,7 +4517,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "12f608d8469c12954092",
@@ -4587,7 +4531,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "34c4c10795b1a4ef12cb",
@@ -4601,7 +4545,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "40707dde93ef21ebf018",
@@ -4615,7 +4559,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "12fdcd39d4ffa283020f",
@@ -4629,7 +4573,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "bc4fd511f1ae8ba7ce66",
@@ -4643,7 +4587,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "9ed40998638c7f974b30",
@@ -4657,7 +4601,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "0993dabbe7100f963212",
@@ -4671,7 +4615,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "a16088df47ce1f896d88",
@@ -4685,7 +4629,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "b18970a941e07514c894",
@@ -4699,7 +4643,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "2a2dbbc5952b4b749747",
@@ -4713,7 +4657,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "35a49bf975594cba5090",
@@ -4727,7 +4671,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "2014a37792b4be0c162f",
@@ -4741,21 +4685,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
-    },
-    {
-      "id": "0416bda7995e7eac04d0",
-      "url": "https://www.youtube.com/shorts/uwUx6PJLqvs",
-      "title": "Destroy ANYTHING in Blender: New Khaos Detonator X Add-on! #b3d #blender3d #3dartist",
-      "excerpt": "KHAOS Detonator X is the ULTIMATE explosion and destruction toolkit for Blender. Built to bring together everything needed to create large-scale destruction and cinematic effects in one workflow. Features include: - GPU-powered fluid simulations** for creating detailed explosions",
-      "publishedAt": "2026-11-30T20:31:46Z",
-      "sourceId": "lightarchitect",
-      "sourceName": "LightArchitect 原视频",
-      "lane": "cases",
-      "category": "实拍与特效",
-      "author": "LightArchitect",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "bc3d957c647eb26422bc",
@@ -4769,7 +4699,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "0f69ecb355dda22f9e6c",
@@ -4783,7 +4713,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "61c3a5b0a61c7eb44373",
@@ -4797,7 +4727,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "54df96e23c9a1d1fcd4f",
@@ -4811,7 +4741,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "80f6a584e0073c8bef3b",
@@ -4825,7 +4755,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-11T14:57:31.558530Z"
+      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
     },
     {
       "id": "143d0040a196fe573687",
