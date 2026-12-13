@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-12T14:43:45.598663Z",
-  "windowStart": "2026-12-11T14:43:45.598663Z",
-  "windowEnd": "2026-12-12T14:43:45.598663Z",
+  "checkedAt": "2026-12-13T13:19:12.831509Z",
+  "windowStart": "2026-12-12T13:19:12.831509Z",
+  "windowEnd": "2026-12-13T13:19:12.831509Z",
   "mode": "source_metadata",
   "checks": [
     {
@@ -69,43 +69,7 @@
       "count": 15
     }
   ],
-  "events": [
-    {
-      "id": "4650e7360b60c4ed2474",
-      "url": "https://godotengine.org/article/godot-wild-jam-100/",
-      "title": "Godot Wild Jam #100 🎉",
-      "excerpt": "For the 100th edition of Godot Wild Jam, the creator of the jam, Kati Baker, gives us insights into the history and the jam itself. Godot Wild Jam began from one small question, “What if there was a game jam for just Godot that happened a lot?” and here we are 8 years later. We a",
-      "publishedAt": "2026-12-11T22:00:00Z",
-      "sourceId": "godot",
-      "sourceName": "Godot 官方新闻",
-      "lane": "news",
-      "category": "引擎与交互",
-      "author": "Kati Baker",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-12-11T22:00:00Z",
-      "status": "来源更新",
-      "type": "原始来源动态",
-      "summary": "For the 100th edition of Godot Wild Jam, the creator of the jam, Kati Baker, gives us insights into the history and the jam itself. Godot Wild Jam began from one small question, “What if there was a game jam for just Godot that happened a lot?” and here we are 8 years later. We a",
-      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
-      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
-      "evidence": [
-        [
-          "来源摘要 · 非全文核验",
-          "For the 100th edition of Godot Wild Jam, the creator of the jam, Kati Baker, gives us insights into the history and the jam itself. Godot Wild Jam began from one small question, “What if there was a game jam for just Godot that happened a lot?” and here we are 8 years later. We a"
-        ]
-      ],
-      "sources": [
-        [
-          "Godot 官方新闻",
-          "https://godotengine.org/article/godot-wild-jam-100/"
-        ]
-      ],
-      "tags": [
-        "引擎与交互"
-      ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
-    }
-  ],
+  "events": [],
   "archive": [
     {
       "id": "4650e7360b60c4ed2474",
@@ -140,7 +104,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "aff64ae4a6503399bd31",
@@ -175,7 +139,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "1014520a87ece8b89604",
@@ -210,7 +174,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "09b4b7f5d0520c591167",
@@ -245,7 +209,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "f47cb28e1608a6cefc1c",
@@ -280,7 +244,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "c73b675e87f2b0a3ea76",
@@ -315,7 +279,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "30c0265fa76df4832738",
@@ -350,7 +314,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "ac3110168ef4ca46108d",
@@ -385,7 +349,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "c52c64e674fba1b57523",
@@ -420,7 +384,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "aa0a72222645f1ade67d",
@@ -455,7 +419,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "328f41ea36829537dda3",
@@ -490,7 +454,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "baf54966d8dd259eb85b",
@@ -525,7 +489,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "12c964793bfcd047b6e4",
@@ -560,7 +524,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "22cb970a747e4a83b45f",
@@ -595,7 +559,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "c06bcafa3082fc396a28",
@@ -630,7 +594,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "34b26ab0eac697e9a6b1",
@@ -665,7 +629,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "ad7f8cf4f7fdb8930d45",
@@ -700,7 +664,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "1f81f2272e258fe2c6fa",
@@ -735,7 +699,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "13f3fc68f4ff79792ded",
@@ -770,7 +734,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "b6ced03e84ebe299c0d8",
@@ -805,7 +769,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "73f5d41fab1f189bb6fe",
@@ -840,7 +804,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "082bb2e9cc8b7c9bca1d",
@@ -875,7 +839,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "e03ad46bc561dd55520d",
@@ -910,7 +874,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "8adcfdb8fa60c6686a3f",
@@ -945,7 +909,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "fa148a47ec38a5e6a30a",
@@ -980,7 +944,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "ea7e416a6c83ff5e1357",
@@ -1015,7 +979,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "05c1446a294f5c9cc878",
@@ -1050,7 +1014,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "971548d5cc2cd44645cd",
@@ -1085,7 +1049,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "1bcdbb859ef4c9bd8b5a",
@@ -1120,7 +1084,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "0640542d70a9a4c8bede",
@@ -1155,7 +1119,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "e4cc21e268351b667316",
@@ -1190,7 +1154,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "599edbe928ccf6a6a9b7",
@@ -1225,7 +1189,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "5d0e14d126bffedfb4a5",
@@ -1260,7 +1224,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "a0856d64957a231e0f4f",
@@ -1295,7 +1259,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "022a64022e04ab357d60",
@@ -1330,7 +1294,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "e9c1cd83437be519aaa5",
@@ -1365,7 +1329,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "1b36cad5b271ebc3cd9f",
@@ -1400,7 +1364,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "ff6b07a876c655ba7dad",
@@ -1435,7 +1399,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "095d50b65d0f12d25d1d",
@@ -1470,7 +1434,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "900e199369b6bee06ccd",
@@ -1505,7 +1469,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "de8c72df8d1a2394b1b2",
@@ -1540,7 +1504,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "17f447cb198f64a8b9cc",
@@ -1575,7 +1539,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "e0ef7f2a192ef382c6ca",
@@ -1610,7 +1574,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "d1495cb63397f095fd01",
@@ -1645,7 +1609,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "5a15c2fde973ca63e3a7",
@@ -1680,7 +1644,7 @@
       "tags": [
         "行业动态"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "7df707fe98d071a3e66a",
@@ -1715,7 +1679,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "a1f3db65653cf6585472",
@@ -1750,7 +1714,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "cf768cf510709068584b",
@@ -1785,7 +1749,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "376e189241fb6aef1b79",
@@ -1820,7 +1784,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "8a085ef017581985d0e1",
@@ -1855,7 +1819,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "06efcedcb2a9131cd463",
@@ -1925,7 +1889,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "a7c1e5fcf9af05021743",
@@ -1995,7 +1959,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "cca8d225a3520ac4af7c",
@@ -2135,7 +2099,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "347a8c40e3843b25bd72",
@@ -2940,7 +2904,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "1fb98e79b8bb63e33ac0",
@@ -3115,7 +3079,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "20b38d1afef290b604a0",
@@ -3150,7 +3114,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "e4486c8d915c1568bf3a",
@@ -3255,7 +3219,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "6bc34921968f198708e5",
@@ -3430,7 +3394,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "a62d06c67d0e081e82c0",
@@ -3570,7 +3534,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "4fd1cfc7f027905a5f0d",
@@ -3605,7 +3569,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "ec0ee9eea2fe028cc001",
@@ -3675,7 +3639,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "5b552c73bf5a9f75f2ce",
@@ -3745,7 +3709,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "cf578747dbf24dd9634c",
@@ -3780,7 +3744,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "b7ce352ba9ff4eb0f09d",
@@ -3885,7 +3849,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "c85f6dffe439bc798784",
@@ -3920,7 +3884,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "b288b4a17cb64e3e9174",
@@ -3990,7 +3954,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "1cad412c536faf22fd59",
@@ -4095,7 +4059,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "7e2238449fe00d72b061",
@@ -4461,7 +4425,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "4f2f055fd6c1a0cad46c",
@@ -4475,7 +4439,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "495d5ccaba84df601a2d",
@@ -4489,7 +4453,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "8ab7cfd5c946c2155059",
@@ -4503,7 +4467,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "97df827a4ba8ed17a9a0",
@@ -4517,7 +4481,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "12f608d8469c12954092",
@@ -4531,7 +4495,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "34c4c10795b1a4ef12cb",
@@ -4545,7 +4509,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "40707dde93ef21ebf018",
@@ -4559,7 +4523,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "12fdcd39d4ffa283020f",
@@ -4573,7 +4537,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "bc4fd511f1ae8ba7ce66",
@@ -4587,7 +4551,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "9ed40998638c7f974b30",
@@ -4601,7 +4565,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "0993dabbe7100f963212",
@@ -4615,7 +4579,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "a16088df47ce1f896d88",
@@ -4629,7 +4593,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "b18970a941e07514c894",
@@ -4643,7 +4607,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "2a2dbbc5952b4b749747",
@@ -4657,7 +4621,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "35a49bf975594cba5090",
@@ -4671,7 +4635,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "2014a37792b4be0c162f",
@@ -4685,7 +4649,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "bc3d957c647eb26422bc",
@@ -4699,7 +4663,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "0f69ecb355dda22f9e6c",
@@ -4713,7 +4677,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "61c3a5b0a61c7eb44373",
@@ -4727,7 +4691,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "54df96e23c9a1d1fcd4f",
@@ -4741,7 +4705,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "80f6a584e0073c8bef3b",
@@ -4755,7 +4719,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-12T14:43:45.598663Z"
+      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
     },
     {
       "id": "143d0040a196fe573687",
