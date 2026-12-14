@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-13T13:19:12.831509Z",
-  "windowStart": "2026-12-12T13:19:12.831509Z",
-  "windowEnd": "2026-12-13T13:19:12.831509Z",
+  "checkedAt": "2026-12-14T13:56:43.978709Z",
+  "windowStart": "2026-12-13T13:56:43.978709Z",
+  "windowEnd": "2026-12-14T13:56:43.978709Z",
   "news": [
     {
       "id": "a7c1e5fcf9af05021743",
@@ -459,10 +459,6 @@
       "status": "pending_budget"
     },
     {
-      "id": "2014a37792b4be0c162f",
-      "status": "pending_budget"
-    },
-    {
       "id": "35a49bf975594cba5090",
       "status": "pending_budget"
     },
@@ -503,15 +499,7 @@
       "status": "pending_budget"
     },
     {
-      "id": "082bb2e9cc8b7c9bca1d",
-      "status": "pending_budget"
-    },
-    {
       "id": "73f5d41fab1f189bb6fe",
-      "status": "pending_budget"
-    },
-    {
-      "id": "b6ced03e84ebe299c0d8",
       "status": "pending_budget"
     },
     {
@@ -593,6 +581,10 @@
     {
       "id": "09b4b7f5d0520c591167",
       "status": "insufficient_source"
+    },
+    {
+      "id": "f5eaac4bc9a5206eac21",
+      "status": "pending_budget"
     },
     {
       "id": "80f6a584e0073c8bef3b",
@@ -1193,7 +1185,7 @@
       "url": "https://www.youtube.com/watch?v=M23Ef_LbBPU",
       "firstSeenAt": "2026-12-01T15:58:37.386334Z",
       "attempts": 0,
-      "status": "pending_budget"
+      "status": "awaiting_source"
     },
     {
       "id": "35a49bf975594cba5090",
@@ -1270,7 +1262,7 @@
       "url": "https://arxiv.org/abs/2612.11034v1",
       "firstSeenAt": "2026-12-08T10:52:46.453132Z",
       "attempts": 0,
-      "status": "pending_budget"
+      "status": "awaiting_source"
     },
     {
       "id": "73f5d41fab1f189bb6fe",
@@ -1284,7 +1276,7 @@
       "url": "https://arxiv.org/abs/2612.11389v1",
       "firstSeenAt": "2026-12-08T10:52:46.453132Z",
       "attempts": 0,
-      "status": "pending_budget"
+      "status": "awaiting_source"
     },
     {
       "id": "40707dde93ef21ebf018",
@@ -1411,6 +1403,13 @@
       "firstSeenAt": "2026-12-12T14:43:45.598663Z",
       "attempts": 0,
       "status": "pending_budget"
+    },
+    {
+      "id": "f5eaac4bc9a5206eac21",
+      "url": "https://www.youtube.com/shorts/oROrfz_KaCw",
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z",
+      "attempts": 0,
+      "status": "pending_budget"
     }
   ],
   "rejected": {},
@@ -1428,8 +1427,42 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "For the 100th edition of Godot Wild Jam, the creator of the jam, Kati Baker, gives us insights into the history and the jam itself. Godot Wild Jam began from one small question, “What if there was a game jam for just Godot that happened a lot?” and here we are 8 years later. We a",
       "firstSeenAt": "2026-12-12T14:43:45.598663Z",
-      "checkedAt": "2026-12-13T13:19:12.831509Z",
+      "checkedAt": "2026-12-14T13:56:43.978709Z",
       "sourceDigest": "8e5228cdb7ca42a796a88da702b6cd53381735b4eee205c6a58d99e34711dfbc",
+      "contentStatus": "source_only"
+    },
+    {
+      "id": "a29992801e30dd5d8918",
+      "url": "https://arxiv.org/abs/2612.18661v1",
+      "title": "From Diffusion to Real Time: A Character-Agnostic Recipe for Distilling Audio-Driven Talking-Head Video into Small Autoregressive Avatars",
+      "publishedAt": "2026-12-11T15:12:56Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Andreja Andrejić",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "excerpt": "Audio-driven video diffusion models such as InfiniteTalk produce convincing talking-head video, but they need several GPU-seconds for every second of output and cannot drive an interactive avatar. We present a recipe that distils a few hours of a teacher's renders of one characte",
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z",
+      "checkedAt": "2026-12-14T13:56:43.978709Z",
+      "sourceDigest": "28d4dc73167a0e197e029353940d93365900ccfc8261a38b42bed4afbaa99803",
+      "contentStatus": "source_only"
+    },
+    {
+      "id": "210364e4694fcd3443f0",
+      "url": "https://arxiv.org/abs/2612.18467v1",
+      "title": "MyoFLAME: Inverse-Physics Muscle Activation for Statistical 3D Face Models",
+      "publishedAt": "2026-12-11T13:06:43Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Feng Liu",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "excerpt": "Parametric 3D face models such as FLAME have become a common interface for monocular face regression, performance capture, facial animation, and avatar systems. While compact and widely adopted, these models describe how the facial surface deforms but not which anatomical structu",
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z",
+      "checkedAt": "2026-12-14T13:56:43.978709Z",
+      "sourceDigest": "c71b0cb4f399c132bf906d9c067e7a395af7f43dddf116c583ca7024c6b7721e",
       "contentStatus": "source_only"
     },
     {
@@ -1445,8 +1478,25 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "The standardization of physically based rendering (PBR) brought big improvements across the whole CG landscape. It’s much easier to achieve photorealistic results, share assets between different renderers, and rely on common concepts and workflows that 3D artists everywhere under",
       "firstSeenAt": "2026-12-11T14:57:31.558530Z",
-      "checkedAt": "2026-12-13T13:19:12.831509Z",
+      "checkedAt": "2026-12-14T13:56:43.978709Z",
       "sourceDigest": "def772f56e0682cd2ce16c5a8dba0c72648276252f9e5ee4c876a77beca7bf3e",
+      "contentStatus": "source_only"
+    },
+    {
+      "id": "b0c63fecf3631f8c0d88",
+      "url": "https://arxiv.org/abs/2612.18012v1",
+      "title": "VGTT: Feed-Forward Visual Geometry Token Transmission for 6G Immersive Communication",
+      "publishedAt": "2026-12-11T05:55:22Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Ping Zhang",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "excerpt": "Synchronizing the 3D physical world with its digital counterparts is a fundamental real-to-sim task of digital twin networks (DTNs), which support real-time and application-aware services for 6G immersive communication. To build such a digital twin, the receiver requires multiple",
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z",
+      "checkedAt": "2026-12-14T13:56:43.978709Z",
+      "sourceDigest": "ffede855832a15c55ccca865cf533ffa6f79072bf7d09e1447e8286eddba77dd",
       "contentStatus": "source_only"
     },
     {
@@ -1462,7 +1512,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software tur",
       "firstSeenAt": "2026-12-11T14:57:31.558530Z",
-      "checkedAt": "2026-12-13T13:19:12.831509Z",
+      "checkedAt": "2026-12-14T13:56:43.978709Z",
       "sourceDigest": "d70b4783ba5e6bc98b4c32e588bcaea330e0dd49dba7645fb2c6a00e1f12f9a1",
       "contentStatus": "source_only"
     },
@@ -1484,6 +1534,23 @@
       "contentStatus": "source_only"
     },
     {
+      "id": "cf99ee6dfa9fba2f6d2b",
+      "url": "https://arxiv.org/abs/2612.16323v2",
+      "title": "ForceEdit: Scaling Multi-Turn Image Editing to 1,000 Turns",
+      "publishedAt": "2026-12-10T08:17:32Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Chih-Chung Hsu",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "excerpt": "Few-step rectified-flow editors face a sharp stability-plasticity dilemma in multi-turn editing: chaining edits under pixel-space re-encoding compounds reconstruction and guidance drift until scenes collapse, whereas pinning every turn to the source preserves backgrounds only by ",
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z",
+      "checkedAt": "2026-12-14T13:56:43.978709Z",
+      "sourceDigest": "dfdc7a8aa8fd18dfd1559d1262d10ac0c0f79d359923deeae7dba766586995b0",
+      "contentStatus": "source_only"
+    },
+    {
       "id": "c73b675e87f2b0a3ea76",
       "url": "https://arxiv.org/abs/2612.16209v1",
       "title": "Splat2View: Learning Viewpoint Utility Fields for 3D Gaussian Splatting",
@@ -1496,7 +1563,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "We propose Splat2View, which models viewpoint utility in a reconstructed 3D Gaussian Splatting (3DGS) scene as a continuous Viewpoint Utility Field (VUF). VUF combines view-dependent rendering reliability and object representativeness, extending 3DGS into a viewability-aware repr",
       "firstSeenAt": "2026-12-11T14:57:31.558530Z",
-      "checkedAt": "2026-12-13T13:19:12.831509Z",
+      "checkedAt": "2026-12-14T13:56:43.978709Z",
       "sourceDigest": "eba903fe364c61e18b6e853436008f2aa5f25a1430c29789e1a0feeb47c9585a",
       "contentStatus": "source_only"
     },
@@ -1513,7 +1580,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "Video is the most direct record of human activity, but cameras are often unwelcome in private spaces. We ask whether wearable sensors can produce video of a person in their own room with no camera at run time. Existing wearable methods either drift or cannot place the person in t",
       "firstSeenAt": "2026-12-11T14:57:31.558530Z",
-      "checkedAt": "2026-12-13T13:19:12.831509Z",
+      "checkedAt": "2026-12-14T13:56:43.978709Z",
       "sourceDigest": "14544fabfcb85b2a2c252557f84bff14a71eade6aa7617ca8d0fb64c1d7a35af",
       "contentStatus": "source_only"
     },
@@ -1530,7 +1597,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These agents work in a feedback-refinement loop: they render the scene, compare it with",
       "firstSeenAt": "2026-12-10T14:22:40.648887Z",
-      "checkedAt": "2026-12-13T13:19:12.831509Z",
+      "checkedAt": "2026-12-14T13:56:43.978709Z",
       "sourceDigest": "a4e917762a47a7ebefa321186e785520eb67a44a31947a5cb59980f5a81ac066",
       "contentStatus": "source_only"
     },
@@ -1547,7 +1614,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "Interactive volume visualization requires a representation that renders efficiently during camera navigation and adapts rapidly to transfer-function (TF) edits. Existing Gaussian approaches either fit each volume separately, require reference images, or derive their output alloca",
       "firstSeenAt": "2026-12-10T14:22:40.648887Z",
-      "checkedAt": "2026-12-13T13:19:12.831509Z",
+      "checkedAt": "2026-12-14T13:56:43.978709Z",
       "sourceDigest": "e4ec9082ac612414ef7326f7dc7a27b647c438e395760fb5b806419be1c4fd94",
       "contentStatus": "source_only"
     },
@@ -1564,7 +1631,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "Vision-language model (VLM) agents have recently been applied to 3D reconstruction. Instead of a point cloud or a radiance field, they produce structured scenes of separate, editable objects, enabling applications in content creation, digital twins, simulation, and robotics. Exis",
       "firstSeenAt": "2026-12-10T14:22:40.648887Z",
-      "checkedAt": "2026-12-13T13:19:12.831509Z",
+      "checkedAt": "2026-12-14T13:56:43.978709Z",
       "sourceDigest": "cb81022c7e06e7ae961cfae129f5c3b55dfe7131ccd4d503412f4ea0e7e0b953",
       "contentStatus": "source_only"
     },
@@ -1581,7 +1648,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "Transforming animatable 4D Gaussian head avatars into target styles requires modifying appearance and geometry while preserving the source identity and facial motion. Existing methods using diffusion-edited renderings as supervision struggle when stylization requires coordinated ",
       "firstSeenAt": "2026-12-10T14:22:40.648887Z",
-      "checkedAt": "2026-12-13T13:19:12.831509Z",
+      "checkedAt": "2026-12-14T13:56:43.978709Z",
       "sourceDigest": "a184410d322a7f86a3e63f41715ca84e0b3cd9ffc847728f4af8d77c63261c6a",
       "contentStatus": "source_only"
     },
@@ -1598,7 +1665,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "While recent 3D generative models can synthesize detailed shapes in seconds, their outputs are often dense, unstructured triangle meshes that cannot be directly animated. Converting them into animation-ready quad meshes still requires significant manual effort, particularly to fo",
       "firstSeenAt": "2026-12-10T14:22:40.648887Z",
-      "checkedAt": "2026-12-13T13:19:12.831509Z",
+      "checkedAt": "2026-12-14T13:56:43.978709Z",
       "sourceDigest": "2e099f4a60ebc52aff4631b4fdedafc6340aff023edc579dffff99a6444bdcc7",
       "contentStatus": "source_only"
     },
@@ -1615,7 +1682,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3D proxies over time are hard to author and edit predictably when several objects",
       "firstSeenAt": "2026-12-09T11:11:35.683738Z",
-      "checkedAt": "2026-12-13T13:19:12.831509Z",
+      "checkedAt": "2026-12-14T13:56:43.978709Z",
       "sourceDigest": "f0445fd63f32ff9ce891ba4d315876c6b7984f04c11058ba52d18dbc3bf68bf7",
       "contentStatus": "source_only"
     },
@@ -1632,7 +1699,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "Robot characters in animation and film are often made expressive by letting their faces bend like flesh, contradicting the rigid materials they are built from. Animatronics have a similar limitation: most rely on a flexible skin stretched over their mechanisms, and without it the",
       "firstSeenAt": "2026-12-10T14:22:40.648887Z",
-      "checkedAt": "2026-12-13T13:19:12.831509Z",
+      "checkedAt": "2026-12-14T13:56:43.978709Z",
       "sourceDigest": "645c610e0d59da7d32f3145858b45bfded707612270d91e09a8f0def093ffc17",
       "contentStatus": "source_only"
     },
@@ -1649,7 +1716,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "Single-reference text-guided 3D editing aims to apply an edit specified by one reference image across novel views while preserving scene geometry and unrelated content. Existing methods suffer from two failure modes: (1) incomplete edits in reference-unseen regions and (2) uncont",
       "firstSeenAt": "2026-12-09T11:11:35.683738Z",
-      "checkedAt": "2026-12-13T13:19:12.831509Z",
+      "checkedAt": "2026-12-14T13:56:43.978709Z",
       "sourceDigest": "a4f3041d77801388fb446067fbb04b600182a5dcfebcf37da61d88fa13d515c7",
       "contentStatus": "source_only"
     },
@@ -1666,7 +1733,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "Oblique-to-aerial synthesis aims to infer top-down scene observations from oblique-view imagery, providing valuable geometric and semantic cues for urban understanding and 3D reconstruction. However, existing cross-view synthesis methods mainly focus on RGB generation and often s",
       "firstSeenAt": "2026-12-09T11:11:35.683738Z",
-      "checkedAt": "2026-12-13T13:19:12.831509Z",
+      "checkedAt": "2026-12-14T13:56:43.978709Z",
       "sourceDigest": "975e1ff39933b77699d5ea876672fcc190a4b6d7fb4d00b20bbf33e65b2599a2",
       "contentStatus": "source_only"
     },
@@ -1683,7 +1750,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "To everyone who participated in the Godot 4.8 release candidate stages: thank you! We avoided overlooking a handful of critical regressions due to the amount of testing those builds received. While we’re confident in the state of the engine as it currently stands, we’re providing",
       "firstSeenAt": "2026-12-09T11:11:35.683738Z",
-      "checkedAt": "2026-12-13T13:19:12.831509Z",
+      "checkedAt": "2026-12-14T13:56:43.978709Z",
       "sourceDigest": "90b068f1cd03bd19b1b2540bedd60e5084067d5a61e9c782792a49fc14e3db18",
       "contentStatus": "source_only"
     },
@@ -1700,7 +1767,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "3D Gaussian Splatting (3DGS) has revolutionized 3D reconstruction and real-time rendering. However, it remains prone to prominent needle-like artifacts when the sampling frequency shifts, particularly during changes in focal length or camera distance. While existing solutions mit",
       "firstSeenAt": "2026-12-09T11:11:35.683738Z",
-      "checkedAt": "2026-12-13T13:19:12.831509Z",
+      "checkedAt": "2026-12-14T13:56:43.978709Z",
       "sourceDigest": "298279e89d0ea820ecc6e374f058e8e3bd1ec3440f34b903bc013e4f12260774",
       "contentStatus": "source_only"
     },
@@ -1717,7 +1784,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "Lighting a 3D scene is slow, iterative work demanding expertise and artistic judgment. Large image models now light images convincingly, suggesting a shortcut: let an image model light a rendered view of the unlit scene, then recover lights that reproduce it. But the image model ",
       "firstSeenAt": "2026-12-09T11:11:35.683738Z",
-      "checkedAt": "2026-12-13T13:19:12.831509Z",
+      "checkedAt": "2026-12-14T13:56:43.978709Z",
       "sourceDigest": "5f5a756d7b02c83f5ede6a32a7b004fbd9989bafd6ef73479248958d7c824867",
       "contentStatus": "source_only"
     },
@@ -1739,6 +1806,23 @@
       "contentStatus": "source_only"
     },
     {
+      "id": "7d2272dae7c9386b2880",
+      "url": "https://arxiv.org/abs/2612.11389v2",
+      "title": "Just Point Transformers",
+      "publishedAt": "2026-12-07T16:15:07Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Peng-Shuai Wang",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "excerpt": "Point cloud Transformers achieve strong performance but often rely on specialized spatial data structures, sparse convolutions, and multiscale backbones. We present Just Point Transformers (JPT), a flat Transformer backbone with fixed spatial resolution and channel width, built f",
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z",
+      "checkedAt": "2026-12-14T13:56:43.978709Z",
+      "sourceDigest": "a78ae646aafb29d9523c6512d4eb0abf83ae0d300bf30ff17f83693e7fe9b011",
+      "contentStatus": "source_only"
+    },
+    {
       "id": "73f5d41fab1f189bb6fe",
       "url": "https://arxiv.org/abs/2612.11164v1",
       "title": "TaskPart: Downstream-Oriented Part Decomposition of 3D Assets",
@@ -1751,7 +1835,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "Generated 3D assets typically arrive as a single fused surface, yet the tasks that put them to use need parts, and each task needs its own: an articulated object needs its moving components, a character its body apart from clothing and props, and a printed figure pieces that prin",
       "firstSeenAt": "2026-12-08T10:52:46.453132Z",
-      "checkedAt": "2026-12-13T13:19:12.831509Z",
+      "checkedAt": "2026-12-14T13:56:43.978709Z",
       "sourceDigest": "23384709eaff0af2d264ed72ac7c6b1360035e834b3c0bbc5211b5a9a2770f84",
       "contentStatus": "source_only"
     },
@@ -2057,7 +2141,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "Last Friday saw the release of Godot 4.8’s first Release Candidate build. As a reminder: RC builds are when we believe the engine has stabilized and is ready for release, so it’s the last chance to report critical regressions before the stable version drops. In that time, we were",
       "firstSeenAt": "2026-12-05T07:37:23.518437Z",
-      "checkedAt": "2026-12-13T13:19:12.831509Z",
+      "checkedAt": "2026-12-14T13:56:43.978709Z",
       "sourceDigest": "fce022808a8c89acbae4972213de0c4f56fc68a4c25195fcda06da4c18cab91c",
       "contentStatus": "source_only"
     },
@@ -2074,7 +2158,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "The Godot Foundation and W4 Games are pleased to announce that W4 Games has donated its commercial console porting technology to the Foundation. This major contribution will allow the Godot Foundation to make console porting tools available free of charge to authorized developers",
       "firstSeenAt": "2026-12-05T07:37:23.518437Z",
-      "checkedAt": "2026-12-13T13:19:12.831509Z",
+      "checkedAt": "2026-12-14T13:56:43.978709Z",
       "sourceDigest": "4e4d84e27211da3f9e7c63147913f4f890e95b60f9256e537530bdb0e414bb52",
       "contentStatus": "source_only"
     },
@@ -2278,7 +2362,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "Starting with Godot 4.8, projects built with Godot’s XR platform run natively on Apple Vision Pro (both M2 and M5). Whether you are porting an existing project or starting a new one, you can make the most of Apple Vision Pro with Godot. Immersive games Godot XR projects that use ",
       "firstSeenAt": "2026-12-02T21:35:46.627204Z",
-      "checkedAt": "2026-12-13T13:19:12.831509Z",
+      "checkedAt": "2026-12-14T13:56:43.978709Z",
       "sourceDigest": "c25e9de2b9f2dabafb718c4bb012c7fa768a18c7add82460b1a5671fbbe237f6",
       "contentStatus": "source_only"
     },
@@ -2533,7 +2617,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "To all of our users in the States, we hope everyone had a wonderful Thanksgiving! There’s a lot to be thankful for in our community, and narrowing it down to only a single highlight or area would be a fools errand. Instead, let us express our thanks with something that everyone c",
       "firstSeenAt": "2026-11-28T07:40:27.025369Z",
-      "checkedAt": "2026-12-13T13:19:12.831509Z",
+      "checkedAt": "2026-12-14T13:56:43.978709Z",
       "sourceDigest": "46716104f33e73619bc610919833e71f62fdf2dcf4ecf3e8cfb9f2d172a60fc3",
       "contentStatus": "source_only"
     },
@@ -2686,7 +2770,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "Not even a full week after 4.8 beta 4 , our team has already resolved all remaining release blockers! While there’s a very real temptation on our end to jump straight into the Release Candidate stage, we wanted to play things as safe as possible by getting out one last beta snaps",
       "firstSeenAt": "2026-11-25T08:24:17.182220Z",
-      "checkedAt": "2026-12-13T13:19:12.831509Z",
+      "checkedAt": "2026-12-14T13:56:43.978709Z",
       "sourceDigest": "64910a14cd8011cdb21a1b6671370b28f1e0be4ebeb105fb7d9a357321c262b5",
       "contentStatus": "source_only"
     },
@@ -2958,7 +3042,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "The Godot 2026 showreel is out! We’re so grateful for every submission, vote, and support from our community. This year we had 422 submissions which is a new record. To deal with the increased amount of entries, next year we’ll do a first pass and disqualify the entries that don’",
       "firstSeenAt": "2026-11-20T07:06:46.164040Z",
-      "checkedAt": "2026-12-13T13:19:12.831509Z",
+      "checkedAt": "2026-12-14T13:56:43.978709Z",
       "sourceDigest": "5f1589459e14c50c5e7d5c13f376575b821a9fb27370ac7fea853530fb6ab70d",
       "contentStatus": "source_only"
     },
@@ -3043,7 +3127,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "In 2025, Blender HQ organized a workshop to kick off the tablet project in Blender. Now that the project has reached a new stage, we wanted to revisit the previous discussions and propose a fresh plan of action. To do this, we hosted a week-long workshop in Amsterdam this October",
       "firstSeenAt": "2026-11-19T07:17:40.458642Z",
-      "checkedAt": "2026-12-13T13:19:12.831509Z",
+      "checkedAt": "2026-12-14T13:56:43.978709Z",
       "sourceDigest": "b7b48c301cdc30102a708879e7f958bb697603b88b9732914c7ef70fccf96610",
       "contentStatus": "source_only"
     },
@@ -3060,7 +3144,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "It’s only been a little over a week since our previous development snapshot, 4.8 beta 3 , and in that time we’ve already worked through the majority of remaining release blockers! What that means is that this will be one of the last beta snapshots of the 4.8 cycle—potentially eve",
       "firstSeenAt": "2026-11-19T07:17:40.458642Z",
-      "checkedAt": "2026-12-13T13:19:12.831509Z",
+      "checkedAt": "2026-12-14T13:56:43.978709Z",
       "sourceDigest": "d96623da51a3d5d6062204645d088625f4e7e07601ff8bd354ba4eb752664863",
       "contentStatus": "source_only"
     },
@@ -3111,7 +3195,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "We’d like to welcome Manus as a Platinum Sponsor of the Godot Foundation. Their contribution helps keep Godot free, open, and in constant development for everyone, and we truly appreciate it. Here is a message from them: A message from Manus: AI is lowering the technical barriers",
       "firstSeenAt": "2026-11-18T07:20:08.362809Z",
-      "checkedAt": "2026-12-13T13:19:12.831509Z",
+      "checkedAt": "2026-12-14T13:56:43.978709Z",
       "sourceDigest": "249e71d87cd2cec0a3a144e831632fe9d619a0645bcd735d929b3af7780b13b3",
       "contentStatus": "source_only"
     },
@@ -3349,7 +3433,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "Blender’s preferences used to be shared across all projects, and it was up to users and teams to keep related files and resources tidy and organized. Blender 5.3 introduces Project Setup, an opt-in system that lets users define settings, asset libraries and shared variables uniqu",
       "firstSeenAt": "2026-11-14T06:13:50.722158Z",
-      "checkedAt": "2026-12-13T13:19:12.831509Z",
+      "checkedAt": "2026-12-14T13:56:43.978709Z",
       "sourceDigest": "840fac004b10d4d214d9424e62d18f976baa328423f276fb2f3de13e2cc1e2b6",
       "contentStatus": "source_only"
     },
@@ -3417,7 +3501,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "We’re happy to share that JetBrains has renewed its Platinum sponsorship of the Godot Foundation for 2027. JetBrains first joined as a Platinum sponsor in August 2025. Alongside the sponsorship, JetBrains has kept expanding Godot support in JetBrains Rider. Over the past year, Ri",
       "firstSeenAt": "2026-11-11T06:07:10.220116Z",
-      "checkedAt": "2026-12-13T13:19:12.831509Z",
+      "checkedAt": "2026-12-14T13:56:43.978709Z",
       "sourceDigest": "adcb8dc134c5ac013dd3e834ec32116fbd250bafe54e418838bc3e425253e784",
       "contentStatus": "source_only"
     },
@@ -3485,7 +3569,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "Despite much of our team being at GodotFest this past week , there was still a healthy amount of progress made on our handful of remaining release blockers. It’s looking like it won’t be too much longer before we’re ready to transition to the release candidate phase, so now’s the",
       "firstSeenAt": "2026-11-10T07:11:16.219661Z",
-      "checkedAt": "2026-12-13T13:19:12.831509Z",
+      "checkedAt": "2026-12-14T13:56:43.978709Z",
       "sourceDigest": "09c508b59fba14b5a7ea492f572ab8c031c30bc5958e4e509aded9adc8033c3d",
       "contentStatus": "source_only"
     },
@@ -3570,7 +3654,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": ".paul { color: #aa77e2; } .lisa { color: #40b99f; } Today, Paul Mozet (Lead Programmer on Sovereign Tower) and Lisa Garnier (Narrative Design and Technical Artist on Sovereign Tower) from Wild Wits Games tell us about their experience developing their latest Godot game: Sovereign",
       "firstSeenAt": "2026-11-07T05:53:20.673201Z",
-      "checkedAt": "2026-12-13T13:19:12.831509Z",
+      "checkedAt": "2026-12-14T13:56:43.978709Z",
       "sourceDigest": "9b03e5091252b497d84eaa66cb7ed216300095de7946bb5f0f020038bbea11d3",
       "contentStatus": "source_only"
     },
@@ -3706,7 +3790,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "As is tradition by now, on the day before Blender Conference 2026, the Animation & Rigging module held a day-long workshop to discuss how Layered Actions should work in Blender. In this post, we’ll share the outcomes of that workshop. For more context on this topic, visit Animati",
       "firstSeenAt": "2026-11-04T06:10:27.238997Z",
-      "checkedAt": "2026-12-13T13:19:12.831509Z",
+      "checkedAt": "2026-12-14T13:56:43.978709Z",
       "sourceDigest": "95751329ffbe9f41c53679657e760f1354743148957df67c4fef7703787f940d",
       "contentStatus": "source_only"
     },
@@ -3910,7 +3994,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "In Blender 5.3, we are introducing initial support for 3D Gaussian splats! This enables importing, editing, and rendering of fast, high-quality scene captures. A lot of groundwork has been done to integrate 3D Gaussian splats (gsplats) into Blender natively, and we’ll continue to",
       "firstSeenAt": "2026-10-31T05:33:48.516149Z",
-      "checkedAt": "2026-12-13T13:19:12.831509Z",
+      "checkedAt": "2026-12-14T13:56:43.978709Z",
       "sourceDigest": "62ef6192cf32241a9c6f4853070460879e4e5389654315e32aa0d4d7fa7d2c83",
       "contentStatus": "source_only"
     },
@@ -3927,7 +4011,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "https://github.com/mrdoob/three.js/wiki/Migration-Guide#186--187 https://github.com/mrdoob/three.js/milestone/100?closed=1 - Global - Remove code deprecated in r177. #34517 (@linbingquan, @Mugen87) - AnimationUtils - Fix cubic spline additive reference sampling. #34860 (@gjija) -",
       "firstSeenAt": "2026-10-31T05:33:48.516149Z",
-      "checkedAt": "2026-12-13T13:19:12.831509Z",
+      "checkedAt": "2026-12-14T13:56:43.978709Z",
       "sourceDigest": "96aa92903aadc0192b2dbdda05336816705fae950c176d0f441c88ee639a027e",
       "contentStatus": "source_only"
     },
@@ -3978,7 +4062,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "In the two weeks since the release of 4.8 beta 1 , our team has made great strides in ensuring the resolution of nearly 150 bugs including around 30 regressions. This blog post covering the beta snapshot, and however many more are to come, will be lighter than the dev snapshots a",
       "firstSeenAt": "2026-10-30T05:41:06.860880Z",
-      "checkedAt": "2026-12-13T13:19:12.831509Z",
+      "checkedAt": "2026-12-14T13:56:43.978709Z",
       "sourceDigest": "01b44b640d1006a9141fd49a541c535e5ea425873778f2a6e7de9868bd02f1ca",
       "contentStatus": "source_only"
     },
@@ -4352,7 +4436,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "Version 26.11.1",
       "firstSeenAt": "2026-10-22T04:38:02.224965Z",
-      "checkedAt": "2026-12-13T13:19:12.831509Z",
+      "checkedAt": "2026-12-14T13:56:43.978709Z",
       "sourceDigest": "7ba1f7a9d14396cee25a6a943ab0e2e6783a8d997876d64aa7071d019a188f20",
       "contentStatus": "source_only"
     },
@@ -4828,7 +4912,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "What an eventful edition of the Blender Conference we had earlier this September! Over three days, 700+ attendees from more than 50 countries gathered at the Felix Meritis venue to share their passion for creating with Blender, connect and learn from each other. This year, the kn",
       "firstSeenAt": "2026-10-15T04:32:45.408058Z",
-      "checkedAt": "2026-12-13T13:19:12.831509Z",
+      "checkedAt": "2026-12-14T13:56:43.978709Z",
       "sourceDigest": "6554ac9fecab8748770a2ae66c11e1e1ea79dc59c1eabe115075b0af9e488124",
       "contentStatus": "source_only"
     },
@@ -5287,7 +5371,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "As in previous years, we had a Geometry Nodes workshop during the week after the Blender Conference. This post gives a general overview of the topics we discussed. You can also read all the notes we took during the meetings. Also check out the blog posts about previous workshops:",
       "firstSeenAt": "2026-10-06T06:15:36.020525Z",
-      "checkedAt": "2026-12-13T13:19:12.831509Z",
+      "checkedAt": "2026-12-14T13:56:43.978709Z",
       "sourceDigest": "486726307b41f5213c2b4f27d501ccaed3fef25c8dfb808f43d51902a3c1f7c8",
       "contentStatus": "source_only"
     },
@@ -5814,7 +5898,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "https://github.com/mrdoob/three.js/wiki/Migration-Guide#185--186 https://github.com/mrdoob/three.js/milestone/99?closed=1 - Global - Remove deprecated code. #33886 (@linbingquan) - Improve retroreflection nomenclature. #34079 (@WestLangley) - AnimationObjectGroup - Fix stale inde",
       "firstSeenAt": "2026-09-25T00:32:20.317079Z",
-      "checkedAt": "2026-12-13T13:19:12.831509Z",
+      "checkedAt": "2026-12-14T13:56:43.978709Z",
       "sourceDigest": "ff44554b307d4bbebd31a6b9adc1cf51d602c892191cb51d3e9c9c3ad3ee358d",
       "contentStatus": "source_only"
     },
@@ -6166,16 +6250,22 @@
     }
   ],
   "sourceProcessing": {
-    "checkedAt": "2026-12-13T13:19:12.831509Z",
+    "checkedAt": "2026-12-14T13:56:43.978709Z",
     "status": "updated",
-    "newCount": 0,
-    "newIds": [],
+    "newCount": 5,
+    "newIds": [
+      "a29992801e30dd5d8918",
+      "210364e4694fcd3443f0",
+      "b0c63fecf3631f8c0d88",
+      "cf99ee6dfa9fba2f6d2b",
+      "7d2272dae7c9386b2880"
+    ],
     "invalidCount": 1,
     "successfulSources": 7
   },
   "processing": {
     "status": "partial",
-    "pendingCount": 116,
+    "pendingCount": 117,
     "attempted": 1
   },
   "notice": "AI辅助整理；引用来自原始订阅，不等于全文或视觉验证。新闻与社媒作品分别收录；没有互动采样，不判断爆款。"
