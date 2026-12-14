@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-13T13:19:12.831509Z",
-  "windowStart": "2026-12-12T13:19:12.831509Z",
-  "windowEnd": "2026-12-13T13:19:12.831509Z",
+  "checkedAt": "2026-12-14T13:56:43.978709Z",
+  "windowStart": "2026-12-13T13:56:43.978709Z",
+  "windowEnd": "2026-12-14T13:56:43.978709Z",
   "mode": "source_metadata",
   "checks": [
     {
@@ -104,7 +104,77 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
+    },
+    {
+      "id": "a29992801e30dd5d8918",
+      "url": "https://arxiv.org/abs/2612.18661v1",
+      "title": "From Diffusion to Real Time: A Character-Agnostic Recipe for Distilling Audio-Driven Talking-Head Video into Small Autoregressive Avatars",
+      "excerpt": "Audio-driven video diffusion models such as InfiniteTalk produce convincing talking-head video, but they need several GPU-seconds for every second of output and cannot drive an interactive avatar. We present a recipe that distils a few hours of a teacher's renders of one characte",
+      "publishedAt": "2026-12-11T15:12:56Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Andreja Andrejić",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-11T15:12:56Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "Audio-driven video diffusion models such as InfiniteTalk produce convincing talking-head video, but they need several GPU-seconds for every second of output and cannot drive an interactive avatar. We present a recipe that distils a few hours of a teacher's renders of one characte",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "Audio-driven video diffusion models such as InfiniteTalk produce convincing talking-head video, but they need several GPU-seconds for every second of output and cannot drive an interactive avatar. We present a recipe that distils a few hours of a teacher's renders of one characte"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2612.18661v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
+    },
+    {
+      "id": "210364e4694fcd3443f0",
+      "url": "https://arxiv.org/abs/2612.18467v1",
+      "title": "MyoFLAME: Inverse-Physics Muscle Activation for Statistical 3D Face Models",
+      "excerpt": "Parametric 3D face models such as FLAME have become a common interface for monocular face regression, performance capture, facial animation, and avatar systems. While compact and widely adopted, these models describe how the facial surface deforms but not which anatomical structu",
+      "publishedAt": "2026-12-11T13:06:43Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Feng Liu",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-11T13:06:43Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "Parametric 3D face models such as FLAME have become a common interface for monocular face regression, performance capture, facial animation, and avatar systems. While compact and widely adopted, these models describe how the facial surface deforms but not which anatomical structu",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "Parametric 3D face models such as FLAME have become a common interface for monocular face regression, performance capture, facial animation, and avatar systems. While compact and widely adopted, these models describe how the facial surface deforms but not which anatomical structu"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2612.18467v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "aff64ae4a6503399bd31",
@@ -139,7 +209,42 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
+    },
+    {
+      "id": "b0c63fecf3631f8c0d88",
+      "url": "https://arxiv.org/abs/2612.18012v1",
+      "title": "VGTT: Feed-Forward Visual Geometry Token Transmission for 6G Immersive Communication",
+      "excerpt": "Synchronizing the 3D physical world with its digital counterparts is a fundamental real-to-sim task of digital twin networks (DTNs), which support real-time and application-aware services for 6G immersive communication. To build such a digital twin, the receiver requires multiple",
+      "publishedAt": "2026-12-11T05:55:22Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Ping Zhang",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-11T05:55:22Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "Synchronizing the 3D physical world with its digital counterparts is a fundamental real-to-sim task of digital twin networks (DTNs), which support real-time and application-aware services for 6G immersive communication. To build such a digital twin, the receiver requires multiple",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "Synchronizing the 3D physical world with its digital counterparts is a fundamental real-to-sim task of digital twin networks (DTNs), which support real-time and application-aware services for 6G immersive communication. To build such a digital twin, the receiver requires multiple"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2612.18012v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "1014520a87ece8b89604",
@@ -174,7 +279,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "09b4b7f5d0520c591167",
@@ -209,11 +314,11 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
-      "id": "f47cb28e1608a6cefc1c",
-      "url": "https://arxiv.org/abs/2612.16323v1",
+      "id": "cf99ee6dfa9fba2f6d2b",
+      "url": "https://arxiv.org/abs/2612.16323v2",
       "title": "ForceEdit: Scaling Multi-Turn Image Editing to 1,000 Turns",
       "excerpt": "Few-step rectified-flow editors face a sharp stability-plasticity dilemma in multi-turn editing: chaining edits under pixel-space re-encoding compounds reconstruction and guidance drift until scenes collapse, whereas pinning every turn to the source preserves backgrounds only by ",
       "publishedAt": "2026-12-10T08:17:32Z",
@@ -238,13 +343,13 @@
       "sources": [
         [
           "arXiv 3D 研究",
-          "https://arxiv.org/abs/2612.16323v1"
+          "https://arxiv.org/abs/2612.16323v2"
         ]
       ],
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "c73b675e87f2b0a3ea76",
@@ -279,7 +384,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "30c0265fa76df4832738",
@@ -314,7 +419,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "ac3110168ef4ca46108d",
@@ -349,7 +454,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "c52c64e674fba1b57523",
@@ -384,7 +489,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "aa0a72222645f1ade67d",
@@ -419,7 +524,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "328f41ea36829537dda3",
@@ -454,7 +559,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "baf54966d8dd259eb85b",
@@ -489,7 +594,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "12c964793bfcd047b6e4",
@@ -524,7 +629,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "22cb970a747e4a83b45f",
@@ -559,7 +664,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "c06bcafa3082fc396a28",
@@ -594,7 +699,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "34b26ab0eac697e9a6b1",
@@ -629,7 +734,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "ad7f8cf4f7fdb8930d45",
@@ -664,7 +769,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "1f81f2272e258fe2c6fa",
@@ -699,7 +804,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "13f3fc68f4ff79792ded",
@@ -734,11 +839,11 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
-      "id": "b6ced03e84ebe299c0d8",
-      "url": "https://arxiv.org/abs/2612.11389v1",
+      "id": "7d2272dae7c9386b2880",
+      "url": "https://arxiv.org/abs/2612.11389v2",
       "title": "Just Point Transformers",
       "excerpt": "Point cloud Transformers achieve strong performance but often rely on specialized spatial data structures, sparse convolutions, and multiscale backbones. We present Just Point Transformers (JPT), a flat Transformer backbone with fixed spatial resolution and channel width, built f",
       "publishedAt": "2026-12-07T16:15:07Z",
@@ -763,13 +868,13 @@
       "sources": [
         [
           "arXiv 3D 研究",
-          "https://arxiv.org/abs/2612.11389v1"
+          "https://arxiv.org/abs/2612.11389v2"
         ]
       ],
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "73f5d41fab1f189bb6fe",
@@ -804,112 +909,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
-    },
-    {
-      "id": "082bb2e9cc8b7c9bca1d",
-      "url": "https://arxiv.org/abs/2612.11034v1",
-      "title": "VibeShaping: Visual-Physical 3D Scene Reconstruction from a Single Image",
-      "excerpt": "Compositional 3D scene reconstruction from a single-view image faces a fundamental dilemma: prioritizing visual alignment induces severe physical interpenetration and instability, while enforcing physical constraints in isolation distorts appearance. To resolve this, we present V",
-      "publishedAt": "2026-12-07T13:17:37Z",
-      "sourceId": "arxiv-3d",
-      "sourceName": "arXiv 3D 研究",
-      "lane": "news",
-      "category": "学术研究",
-      "author": "Bo Yang",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-12-07T13:17:37Z",
-      "status": "来源更新",
-      "type": "原始来源动态",
-      "summary": "Compositional 3D scene reconstruction from a single-view image faces a fundamental dilemma: prioritizing visual alignment induces severe physical interpenetration and instability, while enforcing physical constraints in isolation distorts appearance. To resolve this, we present V",
-      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
-      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
-      "evidence": [
-        [
-          "来源摘要 · 非全文核验",
-          "Compositional 3D scene reconstruction from a single-view image faces a fundamental dilemma: prioritizing visual alignment induces severe physical interpenetration and instability, while enforcing physical constraints in isolation distorts appearance. To resolve this, we present V"
-        ]
-      ],
-      "sources": [
-        [
-          "arXiv 3D 研究",
-          "https://arxiv.org/abs/2612.11034v1"
-        ]
-      ],
-      "tags": [
-        "学术研究"
-      ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
-    },
-    {
-      "id": "e03ad46bc561dd55520d",
-      "url": "https://arxiv.org/abs/2612.10681v1",
-      "title": "LE-Filter: Reimagining 3D Point Cloud Denoising through Bijective Latent Evolution",
-      "excerpt": "Serving as the indispensable cornerstone of spatial perception, 3D point clouds are central to spatial perception, yet raw measurements are inevitably corrupted by noise that degrades geometric structure. Recent point-cloud denoising methods based on Invertible Neural Networks (I",
-      "publishedAt": "2026-12-07T09:28:19Z",
-      "sourceId": "arxiv-3d",
-      "sourceName": "arXiv 3D 研究",
-      "lane": "news",
-      "category": "学术研究",
-      "author": "Yushan Pan",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-12-07T09:28:19Z",
-      "status": "来源更新",
-      "type": "原始来源动态",
-      "summary": "Serving as the indispensable cornerstone of spatial perception, 3D point clouds are central to spatial perception, yet raw measurements are inevitably corrupted by noise that degrades geometric structure. Recent point-cloud denoising methods based on Invertible Neural Networks (I",
-      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
-      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
-      "evidence": [
-        [
-          "来源摘要 · 非全文核验",
-          "Serving as the indispensable cornerstone of spatial perception, 3D point clouds are central to spatial perception, yet raw measurements are inevitably corrupted by noise that degrades geometric structure. Recent point-cloud denoising methods based on Invertible Neural Networks (I"
-        ]
-      ],
-      "sources": [
-        [
-          "arXiv 3D 研究",
-          "https://arxiv.org/abs/2612.10681v1"
-        ]
-      ],
-      "tags": [
-        "学术研究"
-      ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
-    },
-    {
-      "id": "8adcfdb8fa60c6686a3f",
-      "url": "https://arxiv.org/abs/2612.10607v1",
-      "title": "Compact CSG Abstraction of 3D Shapes with Differentiable Half-Space Primitives",
-      "excerpt": "Shape abstraction methods face a trade-off between compactness and accuracy. Primitive-based abstraction methods use a few hundred parameters, but their accuracy is limited by the expressiveness of each primitive. Convex decomposition methods achieve high accuracy but require ten",
-      "publishedAt": "2026-12-07T08:35:05Z",
-      "sourceId": "arxiv-3d",
-      "sourceName": "arXiv 3D 研究",
-      "lane": "news",
-      "category": "学术研究",
-      "author": "Jongwoo Lim",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-12-07T08:35:05Z",
-      "status": "来源更新",
-      "type": "原始来源动态",
-      "summary": "Shape abstraction methods face a trade-off between compactness and accuracy. Primitive-based abstraction methods use a few hundred parameters, but their accuracy is limited by the expressiveness of each primitive. Convex decomposition methods achieve high accuracy but require ten",
-      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
-      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
-      "evidence": [
-        [
-          "来源摘要 · 非全文核验",
-          "Shape abstraction methods face a trade-off between compactness and accuracy. Primitive-based abstraction methods use a few hundred parameters, but their accuracy is limited by the expressiveness of each primitive. Convex decomposition methods achieve high accuracy but require ten"
-        ]
-      ],
-      "sources": [
-        [
-          "arXiv 3D 研究",
-          "https://arxiv.org/abs/2612.10607v1"
-        ]
-      ],
-      "tags": [
-        "学术研究"
-      ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "fa148a47ec38a5e6a30a",
@@ -944,7 +944,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "ea7e416a6c83ff5e1357",
@@ -979,7 +979,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "05c1446a294f5c9cc878",
@@ -1014,7 +1014,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "971548d5cc2cd44645cd",
@@ -1049,7 +1049,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "1bcdbb859ef4c9bd8b5a",
@@ -1084,7 +1084,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "0640542d70a9a4c8bede",
@@ -1119,7 +1119,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "e4cc21e268351b667316",
@@ -1154,7 +1154,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "599edbe928ccf6a6a9b7",
@@ -1189,7 +1189,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "5d0e14d126bffedfb4a5",
@@ -1224,7 +1224,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "a0856d64957a231e0f4f",
@@ -1259,7 +1259,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "022a64022e04ab357d60",
@@ -1294,7 +1294,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "e9c1cd83437be519aaa5",
@@ -1329,7 +1329,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "1b36cad5b271ebc3cd9f",
@@ -1364,7 +1364,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "ff6b07a876c655ba7dad",
@@ -1399,7 +1399,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "095d50b65d0f12d25d1d",
@@ -1434,7 +1434,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "900e199369b6bee06ccd",
@@ -1469,7 +1469,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "de8c72df8d1a2394b1b2",
@@ -1504,7 +1504,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "17f447cb198f64a8b9cc",
@@ -1539,7 +1539,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "e0ef7f2a192ef382c6ca",
@@ -1574,7 +1574,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "d1495cb63397f095fd01",
@@ -1609,7 +1609,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "5a15c2fde973ca63e3a7",
@@ -1644,7 +1644,7 @@
       "tags": [
         "行业动态"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "7df707fe98d071a3e66a",
@@ -1679,7 +1679,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "a1f3db65653cf6585472",
@@ -1714,7 +1714,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "cf768cf510709068584b",
@@ -1749,7 +1749,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "376e189241fb6aef1b79",
@@ -1784,7 +1784,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "8a085ef017581985d0e1",
@@ -1819,7 +1819,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "06efcedcb2a9131cd463",
@@ -1889,7 +1889,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "a7c1e5fcf9af05021743",
@@ -1959,7 +1959,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "cca8d225a3520ac4af7c",
@@ -2099,7 +2099,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "347a8c40e3843b25bd72",
@@ -2904,7 +2904,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "1fb98e79b8bb63e33ac0",
@@ -3079,7 +3079,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "20b38d1afef290b604a0",
@@ -3114,7 +3114,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "e4486c8d915c1568bf3a",
@@ -3219,7 +3219,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "6bc34921968f198708e5",
@@ -3394,7 +3394,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "a62d06c67d0e081e82c0",
@@ -3534,7 +3534,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "4fd1cfc7f027905a5f0d",
@@ -3569,7 +3569,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "ec0ee9eea2fe028cc001",
@@ -3639,7 +3639,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "5b552c73bf5a9f75f2ce",
@@ -3709,7 +3709,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "cf578747dbf24dd9634c",
@@ -3744,7 +3744,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "b7ce352ba9ff4eb0f09d",
@@ -3849,7 +3849,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "c85f6dffe439bc798784",
@@ -3884,7 +3884,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "b288b4a17cb64e3e9174",
@@ -3954,7 +3954,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "1cad412c536faf22fd59",
@@ -4059,7 +4059,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "7e2238449fe00d72b061",
@@ -4414,6 +4414,20 @@
   ],
   "caseCandidates": [
     {
+      "id": "f5eaac4bc9a5206eac21",
+      "url": "https://www.youtube.com/shorts/oROrfz_KaCw",
+      "title": "Building a City in Blender from Scratch (Timelapse) | ft. CityBuilder3d Add-on #blender3d #b3d",
+      "excerpt": "What does it take to build an entire city in Blender? Get CityBuilder3D: https://superhivemarket.com/products/citybuilder-3d In this timelapse, we're creating a detailed urban environment using the **CityBuilder3D add-on for Blender. Building convincing cities and environments is",
+      "publishedAt": "2026-12-13T21:25:16Z",
+      "sourceId": "lightarchitect",
+      "sourceName": "LightArchitect 原视频",
+      "lane": "cases",
+      "category": "实拍与特效",
+      "author": "LightArchitect",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
+    },
+    {
       "id": "a03aca236962afaee4b1",
       "url": "https://www.youtube.com/watch?v=9fj0sNp9c0c",
       "title": "Blender Eevee - Real-Time Atmospheric Compositing | ft. CityBuilder3d Add-on",
@@ -4425,7 +4439,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "4f2f055fd6c1a0cad46c",
@@ -4439,7 +4453,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "495d5ccaba84df601a2d",
@@ -4453,7 +4467,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "8ab7cfd5c946c2155059",
@@ -4467,7 +4481,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "97df827a4ba8ed17a9a0",
@@ -4481,7 +4495,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "12f608d8469c12954092",
@@ -4495,7 +4509,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "34c4c10795b1a4ef12cb",
@@ -4509,7 +4523,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "40707dde93ef21ebf018",
@@ -4523,7 +4537,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "12fdcd39d4ffa283020f",
@@ -4537,7 +4551,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "bc4fd511f1ae8ba7ce66",
@@ -4551,7 +4565,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "9ed40998638c7f974b30",
@@ -4565,7 +4579,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "0993dabbe7100f963212",
@@ -4579,7 +4593,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "a16088df47ce1f896d88",
@@ -4593,7 +4607,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "b18970a941e07514c894",
@@ -4607,7 +4621,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "2a2dbbc5952b4b749747",
@@ -4621,7 +4635,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "35a49bf975594cba5090",
@@ -4635,21 +4649,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
-    },
-    {
-      "id": "2014a37792b4be0c162f",
-      "url": "https://www.youtube.com/watch?v=M23Ef_LbBPU",
-      "title": "Epic Vehicle Destruction in Blender 3D | KHAOS Detonator X Walkthrough",
-      "excerpt": "Already own KHAOS? THE ENTIRE 2026 UPDATE IS FREE Here: https://superhivemarket.com/products/khaos-ultimate-explosion-simulator?search_id=47536688 Hey everyone! In this video I do a little scene walkthrough and breakdown on how I made this we destroyed and exploded a Jeep in Blen",
-      "publishedAt": "2026-12-01T09:09:42Z",
-      "sourceId": "lightarchitect",
-      "sourceName": "LightArchitect 原视频",
-      "lane": "cases",
-      "category": "实拍与特效",
-      "author": "LightArchitect",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "bc3d957c647eb26422bc",
@@ -4663,7 +4663,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "0f69ecb355dda22f9e6c",
@@ -4677,7 +4677,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "61c3a5b0a61c7eb44373",
@@ -4691,7 +4691,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "54df96e23c9a1d1fcd4f",
@@ -4705,7 +4705,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "80f6a584e0073c8bef3b",
@@ -4719,7 +4719,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-13T13:19:12.831509Z"
+      "firstSeenAt": "2026-12-14T13:56:43.978709Z"
     },
     {
       "id": "143d0040a196fe573687",
