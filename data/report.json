@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-15T19:29:17.758302Z",
-  "windowStart": "2026-12-14T19:29:17.758302Z",
-  "windowEnd": "2026-12-15T19:29:17.758302Z",
+  "checkedAt": "2026-12-16T11:43:04.196473Z",
+  "windowStart": "2026-12-15T11:43:04.196473Z",
+  "windowEnd": "2026-12-16T11:43:04.196473Z",
   "mode": "source_metadata",
   "checks": [
     {
@@ -30,22 +30,25 @@
       "id": "three",
       "name": "Three.js Releases",
       "lane": "news",
-      "ok": true,
-      "count": 10
+      "ok": false,
+      "count": 0,
+      "error": "来源请求失败（HTTP 403）；未绕过访问限制"
     },
     {
       "id": "openusd",
       "name": "OpenUSD Releases",
       "lane": "news",
-      "ok": true,
-      "count": 10
+      "ok": false,
+      "count": 0,
+      "error": "来源请求失败（HTTP 403）；未绕过访问限制"
     },
     {
       "id": "trellis",
       "name": "TRELLIS Releases",
       "lane": "news",
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "count": 0,
+      "error": "来源请求失败（HTTP 403）；未绕过访问限制"
     },
     {
       "id": "arxiv-3d",
@@ -105,7 +108,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "aff64ae4a6503399bd31",
@@ -140,7 +143,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "09b4b7f5d0520c591167",
@@ -175,7 +178,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "ad7f8cf4f7fdb8930d45",
@@ -210,7 +213,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "fa148a47ec38a5e6a30a",
@@ -245,7 +248,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "ea7e416a6c83ff5e1357",
@@ -280,7 +283,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "05c1446a294f5c9cc878",
@@ -315,7 +318,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "971548d5cc2cd44645cd",
@@ -350,7 +353,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "1bcdbb859ef4c9bd8b5a",
@@ -385,7 +388,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "0640542d70a9a4c8bede",
@@ -420,7 +423,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "e4cc21e268351b667316",
@@ -455,7 +458,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "599edbe928ccf6a6a9b7",
@@ -490,7 +493,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "5d0e14d126bffedfb4a5",
@@ -525,7 +528,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "a0856d64957a231e0f4f",
@@ -560,7 +563,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "022a64022e04ab357d60",
@@ -595,7 +598,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "e9c1cd83437be519aaa5",
@@ -630,7 +633,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "1b36cad5b271ebc3cd9f",
@@ -665,7 +668,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "ff6b07a876c655ba7dad",
@@ -700,7 +703,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "095d50b65d0f12d25d1d",
@@ -735,7 +738,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "900e199369b6bee06ccd",
@@ -770,42 +773,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
-    },
-    {
-      "id": "de8c72df8d1a2394b1b2",
-      "url": "https://github.com/mrdoob/three.js/releases/tag/r187",
-      "title": "r187",
-      "excerpt": "https://github.com/mrdoob/three.js/wiki/Migration-Guide#186--187 https://github.com/mrdoob/three.js/milestone/100?closed=1 - Global - Remove code deprecated in r177. #34517 (@linbingquan, @Mugen87) - AnimationUtils - Fix cubic spline additive reference sampling. #34860 (@gjija) -",
-      "publishedAt": "2026-10-30T08:03:18Z",
-      "sourceId": "three",
-      "sourceName": "Three.js Releases",
-      "lane": "news",
-      "category": "引擎与交互",
-      "author": "Three.js Releases",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-10-30T08:03:18Z",
-      "status": "来源更新",
-      "type": "原始来源动态",
-      "summary": "https://github.com/mrdoob/three.js/wiki/Migration-Guide#186--187 https://github.com/mrdoob/three.js/milestone/100?closed=1 - Global - Remove code deprecated in r177. #34517 (@linbingquan, @Mugen87) - AnimationUtils - Fix cubic spline additive reference sampling. #34860 (@gjija) -",
-      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
-      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
-      "evidence": [
-        [
-          "来源摘要 · 非全文核验",
-          "https://github.com/mrdoob/three.js/wiki/Migration-Guide#186--187 https://github.com/mrdoob/three.js/milestone/100?closed=1 - Global - Remove code deprecated in r177. #34517 (@linbingquan, @Mugen87) - AnimationUtils - Fix cubic spline additive reference sampling. #34860 (@gjija) -"
-        ]
-      ],
-      "sources": [
-        [
-          "Three.js Releases",
-          "https://github.com/mrdoob/three.js/releases/tag/r187"
-        ]
-      ],
-      "tags": [
-        "引擎与交互"
-      ],
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "17f447cb198f64a8b9cc",
@@ -840,7 +808,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "e0ef7f2a192ef382c6ca",
@@ -875,7 +843,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "d1495cb63397f095fd01",
@@ -910,42 +878,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
-    },
-    {
-      "id": "5a15c2fde973ca63e3a7",
-      "url": "https://github.com/PixarAnimationStudios/OpenUSD/releases/tag/v26.11.1",
-      "title": "Version 26.11.1",
-      "excerpt": "Version 26.11.1",
-      "publishedAt": "2026-10-21T23:36:32Z",
-      "sourceId": "openusd",
-      "sourceName": "OpenUSD Releases",
-      "lane": "news",
-      "category": "行业动态",
-      "author": "OpenUSD Releases",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-10-21T23:36:32Z",
-      "status": "来源更新",
-      "type": "原始来源动态",
-      "summary": "Version 26.11.1",
-      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
-      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
-      "evidence": [
-        [
-          "来源摘要 · 非全文核验",
-          "Version 26.11.1"
-        ]
-      ],
-      "sources": [
-        [
-          "OpenUSD Releases",
-          "https://github.com/PixarAnimationStudios/OpenUSD/releases/tag/v26.11.1"
-        ]
-      ],
-      "tags": [
-        "行业动态"
-      ],
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "7df707fe98d071a3e66a",
@@ -980,7 +913,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "a1f3db65653cf6585472",
@@ -1015,7 +948,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "cf768cf510709068584b",
@@ -1050,7 +983,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "376e189241fb6aef1b79",
@@ -1085,7 +1018,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "8a085ef017581985d0e1",
@@ -1120,42 +1053,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
-    },
-    {
-      "id": "06efcedcb2a9131cd463",
-      "url": "https://github.com/mrdoob/three.js/releases/tag/r186",
-      "title": "r186",
-      "excerpt": "https://github.com/mrdoob/three.js/wiki/Migration-Guide#185--186 https://github.com/mrdoob/three.js/milestone/99?closed=1 - Global - Remove deprecated code. #33886 (@linbingquan) - Improve retroreflection nomenclature. #34079 (@WestLangley) - AnimationObjectGroup - Fix stale inde",
-      "publishedAt": "2026-09-24T14:35:44Z",
-      "sourceId": "three",
-      "sourceName": "Three.js Releases",
-      "lane": "news",
-      "category": "引擎与交互",
-      "author": "Three.js Releases",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-09-24T14:35:44Z",
-      "status": "来源更新",
-      "type": "原始来源动态",
-      "summary": "https://github.com/mrdoob/three.js/wiki/Migration-Guide#185--186 https://github.com/mrdoob/three.js/milestone/99?closed=1 - Global - Remove deprecated code. #33886 (@linbingquan) - Improve retroreflection nomenclature. #34079 (@WestLangley) - AnimationObjectGroup - Fix stale inde",
-      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
-      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
-      "evidence": [
-        [
-          "来源摘要 · 非全文核验",
-          "https://github.com/mrdoob/three.js/wiki/Migration-Guide#185--186 https://github.com/mrdoob/three.js/milestone/99?closed=1 - Global - Remove deprecated code. #33886 (@linbingquan) - Improve retroreflection nomenclature. #34079 (@WestLangley) - AnimationObjectGroup - Fix stale inde"
-        ]
-      ],
-      "sources": [
-        [
-          "Three.js Releases",
-          "https://github.com/mrdoob/three.js/releases/tag/r186"
-        ]
-      ],
-      "tags": [
-        "引擎与交互"
-      ],
-      "firstSeenAt": "2026-09-10T12:53:15.811892Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "b45dc46bb558ab30631d",
@@ -1190,7 +1088,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "a7c1e5fcf9af05021743",
@@ -1260,7 +1158,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "cca8d225a3520ac4af7c",
@@ -1400,7 +1298,42 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+    },
+    {
+      "id": "06efcedcb2a9131cd463",
+      "url": "https://github.com/mrdoob/three.js/releases/tag/r186",
+      "title": "r186",
+      "excerpt": "https://github.com/mrdoob/three.js/wiki/Migration-Guide#185--186 https://github.com/mrdoob/three.js/milestone/99?closed=1 - Global - Add linting for tsl/. #34488 (@ycw) - Clean up. #34499 (@Mugen87) - AnimationObjectGroup - Fix stale index bookkeeping in uncache() and unsubscribe",
+      "publishedAt": "2026-09-08T19:16:16Z",
+      "sourceId": "three",
+      "sourceName": "Three.js Releases",
+      "lane": "news",
+      "category": "引擎与交互",
+      "author": "Three.js Releases",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-09-08T19:16:16Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "https://github.com/mrdoob/three.js/wiki/Migration-Guide#185--186 https://github.com/mrdoob/three.js/milestone/99?closed=1 - Global - Add linting for tsl/. #34488 (@ycw) - Clean up. #34499 (@Mugen87) - AnimationObjectGroup - Fix stale index bookkeeping in uncache() and unsubscribe",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "https://github.com/mrdoob/three.js/wiki/Migration-Guide#185--186 https://github.com/mrdoob/three.js/milestone/99?closed=1 - Global - Add linting for tsl/. #34488 (@ycw) - Clean up. #34499 (@Mugen87) - AnimationObjectGroup - Fix stale index bookkeeping in uncache() and unsubscribe"
+        ]
+      ],
+      "sources": [
+        [
+          "Three.js Releases",
+          "https://github.com/mrdoob/three.js/releases/tag/r186"
+        ]
+      ],
+      "tags": [
+        "引擎与交互"
+      ],
+      "firstSeenAt": "2026-09-10T12:53:15.811892Z"
     },
     {
       "id": "347a8c40e3843b25bd72",
@@ -2205,7 +2138,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "1fb98e79b8bb63e33ac0",
@@ -2380,7 +2313,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "20b38d1afef290b604a0",
@@ -2415,7 +2348,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "e4486c8d915c1568bf3a",
@@ -2520,7 +2453,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "6bc34921968f198708e5",
@@ -2695,7 +2628,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "a62d06c67d0e081e82c0",
@@ -2835,7 +2768,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "4fd1cfc7f027905a5f0d",
@@ -2870,7 +2803,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "ec0ee9eea2fe028cc001",
@@ -2940,7 +2873,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "5b552c73bf5a9f75f2ce",
@@ -3010,7 +2943,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "cf578747dbf24dd9634c",
@@ -3045,7 +2978,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "b7ce352ba9ff4eb0f09d",
@@ -3150,7 +3083,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "c85f6dffe439bc798784",
@@ -3185,7 +3118,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "b288b4a17cb64e3e9174",
@@ -3255,7 +3188,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "1cad412c536faf22fd59",
@@ -3360,7 +3293,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "7e2238449fe00d72b061",
@@ -3726,7 +3659,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "a03aca236962afaee4b1",
@@ -3740,7 +3673,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "4f2f055fd6c1a0cad46c",
@@ -3754,7 +3687,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "495d5ccaba84df601a2d",
@@ -3768,7 +3701,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "8ab7cfd5c946c2155059",
@@ -3782,7 +3715,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "97df827a4ba8ed17a9a0",
@@ -3796,7 +3729,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "12f608d8469c12954092",
@@ -3810,7 +3743,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "34c4c10795b1a4ef12cb",
@@ -3824,7 +3757,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "40707dde93ef21ebf018",
@@ -3838,7 +3771,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "12fdcd39d4ffa283020f",
@@ -3852,7 +3785,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "bc4fd511f1ae8ba7ce66",
@@ -3866,7 +3799,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "9ed40998638c7f974b30",
@@ -3880,7 +3813,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "0993dabbe7100f963212",
@@ -3894,7 +3827,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "a16088df47ce1f896d88",
@@ -3908,7 +3841,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "b18970a941e07514c894",
@@ -3922,7 +3855,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "2a2dbbc5952b4b749747",
@@ -3936,7 +3869,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "35a49bf975594cba5090",
@@ -3950,7 +3883,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "bc3d957c647eb26422bc",
@@ -3964,7 +3897,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "0f69ecb355dda22f9e6c",
@@ -3978,7 +3911,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "61c3a5b0a61c7eb44373",
@@ -3992,7 +3925,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "54df96e23c9a1d1fcd4f",
@@ -4006,7 +3939,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "80f6a584e0073c8bef3b",
@@ -4020,7 +3953,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-15T19:29:17.758302Z"
+      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
     },
     {
       "id": "143d0040a196fe573687",
