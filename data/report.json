@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T11:43:04.196473Z",
-  "windowStart": "2026-12-15T11:43:04.196473Z",
-  "windowEnd": "2026-12-16T11:43:04.196473Z",
+  "checkedAt": "2026-12-17T05:44:57.077983Z",
+  "windowStart": "2026-12-16T05:44:57.077983Z",
+  "windowEnd": "2026-12-17T05:44:57.077983Z",
   "mode": "source_metadata",
   "checks": [
     {
@@ -30,33 +30,29 @@
       "id": "three",
       "name": "Three.js Releases",
       "lane": "news",
-      "ok": false,
-      "count": 0,
-      "error": "来源请求失败（HTTP 403）；未绕过访问限制"
+      "ok": true,
+      "count": 10
     },
     {
       "id": "openusd",
       "name": "OpenUSD Releases",
       "lane": "news",
-      "ok": false,
-      "count": 0,
-      "error": "来源请求失败（HTTP 403）；未绕过访问限制"
+      "ok": true,
+      "count": 10
     },
     {
       "id": "trellis",
       "name": "TRELLIS Releases",
       "lane": "news",
-      "ok": false,
-      "count": 0,
-      "error": "来源请求失败（HTTP 403）；未绕过访问限制"
+      "ok": true,
+      "count": 0
     },
     {
       "id": "arxiv-3d",
       "name": "arXiv 3D 研究",
       "lane": "news",
-      "ok": false,
-      "count": 0,
-      "error": "来源请求失败（HTTP 429）；未绕过访问限制"
+      "ok": true,
+      "count": 20
     },
     {
       "id": "lightarchitect",
@@ -73,8 +69,639 @@
       "count": 15
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "id": "8bd7b2ad279f5d740a6f",
+      "url": "https://arxiv.org/abs/2612.27192v1",
+      "title": "Perceptually Uniform Sliders for 3D Editing",
+      "excerpt": "Instruction-based methods let users edit 3D assets from a text prompt but return a single edited asset, leaving users no control over how strongly the instruction is applied. We present perceptually uniform sliders for 3D editing, a training-free method that turns a 3D asset and ",
+      "publishedAt": "2026-12-16T18:52:14Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Anna Frühstück",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-16T18:52:14Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "Instruction-based methods let users edit 3D assets from a text prompt but return a single edited asset, leaving users no control over how strongly the instruction is applied. We present perceptually uniform sliders for 3D editing, a training-free method that turns a 3D asset and ",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "Instruction-based methods let users edit 3D assets from a text prompt but return a single edited asset, leaving users no control over how strongly the instruction is applied. We present perceptually uniform sliders for 3D editing, a training-free method that turns a 3D asset and "
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2612.27192v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
+    },
+    {
+      "id": "d8f5880d56727e82af21",
+      "url": "https://arxiv.org/abs/2612.26064v1",
+      "title": "PressureFM: A Foundation Model for Pressure-Mat Human Understanding with Unified Pretraining",
+      "excerpt": "Large-area pressure sensing enables privacy-preserving in-bed human understanding, but reusable modeling remains difficult: pressure maps are coarse, contact-limited, and support-mediated projections of 3D body states, while available datasets differ in sensor geometry, support c",
+      "publishedAt": "2026-12-16T07:37:41Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Tao Yu",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-16T07:37:41Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "Large-area pressure sensing enables privacy-preserving in-bed human understanding, but reusable modeling remains difficult: pressure maps are coarse, contact-limited, and support-mediated projections of 3D body states, while available datasets differ in sensor geometry, support c",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "Large-area pressure sensing enables privacy-preserving in-bed human understanding, but reusable modeling remains difficult: pressure maps are coarse, contact-limited, and support-mediated projections of 3D body states, while available datasets differ in sensor geometry, support c"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2612.26064v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
+    },
+    {
+      "id": "c69866d40f994e466731",
+      "url": "https://arxiv.org/abs/2612.26059v1",
+      "title": "AlignDeformer: Learning Aligned Deformation Spaces for 3D Shapes",
+      "excerpt": "Current 3D generators simplify the creation of high-quality assets, but deforming them remains difficult: a deformation found on one shape cannot be directly reused on another. We introduce AlignDeformer, a feed-forward model that learns aligned deformation spaces: per-shape spac",
+      "publishedAt": "2026-12-16T07:31:29Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Paul Guerrero",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-16T07:31:29Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "Current 3D generators simplify the creation of high-quality assets, but deforming them remains difficult: a deformation found on one shape cannot be directly reused on another. We introduce AlignDeformer, a feed-forward model that learns aligned deformation spaces: per-shape spac",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "Current 3D generators simplify the creation of high-quality assets, but deforming them remains difficult: a deformation found on one shape cannot be directly reused on another. We introduce AlignDeformer, a feed-forward model that learns aligned deformation spaces: per-shape spac"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2612.26059v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
+    }
+  ],
   "archive": [
+    {
+      "id": "8bd7b2ad279f5d740a6f",
+      "url": "https://arxiv.org/abs/2612.27192v1",
+      "title": "Perceptually Uniform Sliders for 3D Editing",
+      "excerpt": "Instruction-based methods let users edit 3D assets from a text prompt but return a single edited asset, leaving users no control over how strongly the instruction is applied. We present perceptually uniform sliders for 3D editing, a training-free method that turns a 3D asset and ",
+      "publishedAt": "2026-12-16T18:52:14Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Anna Frühstück",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-16T18:52:14Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "Instruction-based methods let users edit 3D assets from a text prompt but return a single edited asset, leaving users no control over how strongly the instruction is applied. We present perceptually uniform sliders for 3D editing, a training-free method that turns a 3D asset and ",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "Instruction-based methods let users edit 3D assets from a text prompt but return a single edited asset, leaving users no control over how strongly the instruction is applied. We present perceptually uniform sliders for 3D editing, a training-free method that turns a 3D asset and "
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2612.27192v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
+    },
+    {
+      "id": "d8f5880d56727e82af21",
+      "url": "https://arxiv.org/abs/2612.26064v1",
+      "title": "PressureFM: A Foundation Model for Pressure-Mat Human Understanding with Unified Pretraining",
+      "excerpt": "Large-area pressure sensing enables privacy-preserving in-bed human understanding, but reusable modeling remains difficult: pressure maps are coarse, contact-limited, and support-mediated projections of 3D body states, while available datasets differ in sensor geometry, support c",
+      "publishedAt": "2026-12-16T07:37:41Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Tao Yu",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-16T07:37:41Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "Large-area pressure sensing enables privacy-preserving in-bed human understanding, but reusable modeling remains difficult: pressure maps are coarse, contact-limited, and support-mediated projections of 3D body states, while available datasets differ in sensor geometry, support c",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "Large-area pressure sensing enables privacy-preserving in-bed human understanding, but reusable modeling remains difficult: pressure maps are coarse, contact-limited, and support-mediated projections of 3D body states, while available datasets differ in sensor geometry, support c"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2612.26064v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
+    },
+    {
+      "id": "c69866d40f994e466731",
+      "url": "https://arxiv.org/abs/2612.26059v1",
+      "title": "AlignDeformer: Learning Aligned Deformation Spaces for 3D Shapes",
+      "excerpt": "Current 3D generators simplify the creation of high-quality assets, but deforming them remains difficult: a deformation found on one shape cannot be directly reused on another. We introduce AlignDeformer, a feed-forward model that learns aligned deformation spaces: per-shape spac",
+      "publishedAt": "2026-12-16T07:31:29Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Paul Guerrero",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-16T07:31:29Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "Current 3D generators simplify the creation of high-quality assets, but deforming them remains difficult: a deformation found on one shape cannot be directly reused on another. We introduce AlignDeformer, a feed-forward model that learns aligned deformation spaces: per-shape spac",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "Current 3D generators simplify the creation of high-quality assets, but deforming them remains difficult: a deformation found on one shape cannot be directly reused on another. We introduce AlignDeformer, a feed-forward model that learns aligned deformation spaces: per-shape spac"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2612.26059v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
+    },
+    {
+      "id": "e622d97ba40d0dd73f6c",
+      "url": "https://arxiv.org/abs/2612.25847v1",
+      "title": "3DSceneBench: Can Coding Agents Build Functional and Versatile 3D Worlds?",
+      "excerpt": "Can coding agents build one simulated world that supports a scene's many activities? Existing benchmarks often assess appearance or how well a scene reproduces one event. We introduce 3DSceneBench, whose hidden tests act on one submitted world, from single physical interactions t",
+      "publishedAt": "2026-12-16T03:59:56Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Yi Zhu",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-16T03:59:56Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "Can coding agents build one simulated world that supports a scene's many activities? Existing benchmarks often assess appearance or how well a scene reproduces one event. We introduce 3DSceneBench, whose hidden tests act on one submitted world, from single physical interactions t",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "Can coding agents build one simulated world that supports a scene's many activities? Existing benchmarks often assess appearance or how well a scene reproduces one event. We introduce 3DSceneBench, whose hidden tests act on one submitted world, from single physical interactions t"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2612.25847v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
+    },
+    {
+      "id": "674c8379becd185e9f35",
+      "url": "https://arxiv.org/abs/2612.25656v1",
+      "title": "Comet: Growing Full-Body Motion from Egocentric Observations",
+      "excerpt": "Recovering full-body motion from head-mounted sensors is severely underconstrained: the camera trajectory is available, but the wearer's hands and body are observed only intermittently. Image-based detections introduce additional uncertainty, as errors like jitter can propagate i",
+      "publishedAt": "2026-12-16T00:04:52Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Jiefeng Li",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-16T00:04:52Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "Recovering full-body motion from head-mounted sensors is severely underconstrained: the camera trajectory is available, but the wearer's hands and body are observed only intermittently. Image-based detections introduce additional uncertainty, as errors like jitter can propagate i",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "Recovering full-body motion from head-mounted sensors is severely underconstrained: the camera trajectory is available, but the wearer's hands and body are observed only intermittently. Image-based detections introduce additional uncertainty, as errors like jitter can propagate i"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2612.25656v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
+    },
+    {
+      "id": "cb8bfe41ab1d0fa6ff94",
+      "url": "https://arxiv.org/abs/2612.25612v1",
+      "title": "Inferred Shading: GPU-Guided Neural Rendering",
+      "excerpt": "Photorealism in interactive rendering is a challenging problem due to the significant compute and memory requirements of scene texturing and lighting. We present Inferred Shading, a technique for learning the complexity of texturing and dynamic lighting of a 3D scene. Our method ",
+      "publishedAt": "2026-12-15T23:18:39Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Honnesh Rohmetra",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-15T23:18:39Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "Photorealism in interactive rendering is a challenging problem due to the significant compute and memory requirements of scene texturing and lighting. We present Inferred Shading, a technique for learning the complexity of texturing and dynamic lighting of a 3D scene. Our method ",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "Photorealism in interactive rendering is a challenging problem due to the significant compute and memory requirements of scene texturing and lighting. We present Inferred Shading, a technique for learning the complexity of texturing and dynamic lighting of a 3D scene. Our method "
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2612.25612v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
+    },
+    {
+      "id": "c5521360810ac502d5c5",
+      "url": "https://arxiv.org/abs/2612.24706v1",
+      "title": "PNFSurf: Gaussian Surface Reconstruction Guided by Projective Normal Fields",
+      "excerpt": "Recovering coherent surfaces from 3D Gaussian representations remains challenging when weak texture, occlusion, and uneven camera coverage leave local geometry ambiguous. We introduce PNFSurf, a projective normal field framework for multi-view surface reconstruction. A visibility",
+      "publishedAt": "2026-12-15T15:41:12Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Ying He",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-15T15:41:12Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "Recovering coherent surfaces from 3D Gaussian representations remains challenging when weak texture, occlusion, and uneven camera coverage leave local geometry ambiguous. We introduce PNFSurf, a projective normal field framework for multi-view surface reconstruction. A visibility",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "Recovering coherent surfaces from 3D Gaussian representations remains challenging when weak texture, occlusion, and uneven camera coverage leave local geometry ambiguous. We introduce PNFSurf, a projective normal field framework for multi-view surface reconstruction. A visibility"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2612.24706v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
+    },
+    {
+      "id": "479157044515aa4c849e",
+      "url": "https://arxiv.org/abs/2612.23870v1",
+      "title": "LargeGS: Efficient Gaussian Splatting Training for Large-Scale UAV Scene Reconstruction",
+      "excerpt": "Aerial surveys acquired by unmanned aerial vehicles (UAVs) can contain thousands of overlapping photographs. Reconstructing a large scene from these images with 3D Gaussian splatting enables interactive inspection from new viewpoints, but training can exceed the memory of a singl",
+      "publishedAt": "2026-12-15T06:55:06Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Shuhui Bu",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-15T06:55:06Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "Aerial surveys acquired by unmanned aerial vehicles (UAVs) can contain thousands of overlapping photographs. Reconstructing a large scene from these images with 3D Gaussian splatting enables interactive inspection from new viewpoints, but training can exceed the memory of a singl",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "Aerial surveys acquired by unmanned aerial vehicles (UAVs) can contain thousands of overlapping photographs. Reconstructing a large scene from these images with 3D Gaussian splatting enables interactive inspection from new viewpoints, but training can exceed the memory of a singl"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2612.23870v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
+    },
+    {
+      "id": "15b23b398260433a2d4d",
+      "url": "https://arxiv.org/abs/2612.25265v1",
+      "title": "View-Consistent 3D Material Editing with Physically Based Inverse Rendering",
+      "excerpt": "We present a framework for view-consistent 3D material selection and editing from calibrated multi-view images. We reconstruct a UV-parameterised mesh from a signed distance field. We then use differentiable inverse rendering with a learned material-similarity prior to recover sp",
+      "publishedAt": "2026-12-15T01:46:12Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Jonas Unger",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-15T01:46:12Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "We present a framework for view-consistent 3D material selection and editing from calibrated multi-view images. We reconstruct a UV-parameterised mesh from a signed distance field. We then use differentiable inverse rendering with a learned material-similarity prior to recover sp",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "We present a framework for view-consistent 3D material selection and editing from calibrated multi-view images. We reconstruct a UV-parameterised mesh from a signed distance field. We then use differentiable inverse rendering with a learned material-similarity prior to recover sp"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2612.25265v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
+    },
+    {
+      "id": "e6f0fcb636a90e08c069",
+      "url": "https://arxiv.org/abs/2612.22282v1",
+      "title": "CamTrace: Emergent Correspondence in Image-to-3D Generators Reveals the Camera Pose",
+      "excerpt": "Voxel-based image-to-3D generators such as TRELLIS produce complete objects in their own coordinate frames, leaving their placement in the input scene unresolved. We show that their cross-attention already encodes the camera pose needed for placement. This pose emerges from atten",
+      "publishedAt": "2026-12-14T13:52:05Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Ronald Clark",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-14T13:52:05Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "Voxel-based image-to-3D generators such as TRELLIS produce complete objects in their own coordinate frames, leaving their placement in the input scene unresolved. We show that their cross-attention already encodes the camera pose needed for placement. This pose emerges from atten",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "Voxel-based image-to-3D generators such as TRELLIS produce complete objects in their own coordinate frames, leaving their placement in the input scene unresolved. We show that their cross-attention already encodes the camera pose needed for placement. This pose emerges from atten"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2612.22282v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
+    },
+    {
+      "id": "1e32e9cfcb69491f488a",
+      "url": "https://arxiv.org/abs/2612.21639v1",
+      "title": "Survey on Compositional 3D Indoor Scene Generation",
+      "excerpt": "Compositional 3D indoor scene generation is a long-standing problem and a rapidly evolving area of research spanning computer graphics, 3D computer vision, and machine learning. The goal is to model the complex relationships among objects and their spatial and functional arrangem",
+      "publishedAt": "2026-12-14T07:15:31Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Manolis Savva",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-14T07:15:31Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "Compositional 3D indoor scene generation is a long-standing problem and a rapidly evolving area of research spanning computer graphics, 3D computer vision, and machine learning. The goal is to model the complex relationships among objects and their spatial and functional arrangem",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "Compositional 3D indoor scene generation is a long-standing problem and a rapidly evolving area of research spanning computer graphics, 3D computer vision, and machine learning. The goal is to model the complex relationships among objects and their spatial and functional arrangem"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2612.21639v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
+    },
+    {
+      "id": "6bd3281254b75c1a32ba",
+      "url": "https://arxiv.org/abs/2612.20963v1",
+      "title": "Dust: Small Open Models That Write 3D Assets as Code",
+      "excerpt": "Frontier language models write programs that build 3D assets. Small open models rarely do, and we argue that what they lack is structured training data. We propose a three-part recipe, starting with Sand3D: a compact Python language for 3D modeling, in which we write, with one st",
+      "publishedAt": "2026-12-13T16:54:19Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "July Rabot",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-13T16:54:19Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "Frontier language models write programs that build 3D assets. Small open models rarely do, and we argue that what they lack is structured training data. We propose a three-part recipe, starting with Sand3D: a compact Python language for 3D modeling, in which we write, with one st",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "Frontier language models write programs that build 3D assets. Small open models rarely do, and we argue that what they lack is structured training data. We propose a three-part recipe, starting with Sand3D: a compact Python language for 3D modeling, in which we write, with one st"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2612.20963v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
+    },
+    {
+      "id": "c0401c35eaf135f41fe2",
+      "url": "https://arxiv.org/abs/2612.20825v1",
+      "title": "Neural Inverse Design of Acoustic Reliefs",
+      "excerpt": "Flat walls reflect sound specularly and produce echoes that degrade music, reduce speech clarity, and make conversation tiring. Acoustic diffusers suppress these echoes with uneven surfaces that scatter sound in all directions. Because effective treatment covers large areas, diff",
+      "publishedAt": "2026-12-13T14:42:51Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Bernd Bickel",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-13T14:42:51Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "Flat walls reflect sound specularly and produce echoes that degrade music, reduce speech clarity, and make conversation tiring. Acoustic diffusers suppress these echoes with uneven surfaces that scatter sound in all directions. Because effective treatment covers large areas, diff",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "Flat walls reflect sound specularly and produce echoes that degrade music, reduce speech clarity, and make conversation tiring. Acoustic diffusers suppress these echoes with uneven surfaces that scatter sound in all directions. Because effective treatment covers large areas, diff"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2612.20825v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
+    },
+    {
+      "id": "0e8fccaba55cb1e2059e",
+      "url": "https://arxiv.org/abs/2612.20801v1",
+      "title": "Seeing Is Not Repairing: Benchmarking Feedback for 3D Programs",
+      "excerpt": "Coding agents increasingly write programs that build 3D objects and refine them with feedback from a verifier that checks whether the rendered objects look as intended. For these objects, many defects stay invisible at rest, and existing evaluations rarely separate what an agent ",
+      "publishedAt": "2026-12-13T14:19:54Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Zhou Yang",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-13T14:19:54Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "Coding agents increasingly write programs that build 3D objects and refine them with feedback from a verifier that checks whether the rendered objects look as intended. For these objects, many defects stay invisible at rest, and existing evaluations rarely separate what an agent ",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "Coding agents increasingly write programs that build 3D objects and refine them with feedback from a verifier that checks whether the rendered objects look as intended. For these objects, many defects stay invisible at rest, and existing evaluations rarely separate what an agent "
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2612.20801v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
+    },
+    {
+      "id": "64ca9189364db41c9439",
+      "url": "https://arxiv.org/abs/2612.20533v1",
+      "title": "VoxWeave: Watertight Mesh Reconstruction via Differentiable Parametric Surfaces",
+      "excerpt": "Reconstructing watertight meshes from multi-view images is essential for downstream tasks such as physical simulation, 3D printing, and industrial design. Despite substantial recent advances in 3D reconstruction, the reliable recovery of watertight meshes remains challenging. Mos",
+      "publishedAt": "2026-12-13T08:26:16Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Tianyu Huang",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-13T08:26:16Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "Reconstructing watertight meshes from multi-view images is essential for downstream tasks such as physical simulation, 3D printing, and industrial design. Despite substantial recent advances in 3D reconstruction, the reliable recovery of watertight meshes remains challenging. Mos",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "Reconstructing watertight meshes from multi-view images is essential for downstream tasks such as physical simulation, 3D printing, and industrial design. Despite substantial recent advances in 3D reconstruction, the reliable recovery of watertight meshes remains challenging. Mos"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2612.20533v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
+    },
     {
       "id": "4650e7360b60c4ed2474",
       "url": "https://godotengine.org/article/godot-wild-jam-100/",
@@ -108,7 +735,77 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
+    },
+    {
+      "id": "a4ef7f82635355234433",
+      "url": "https://arxiv.org/abs/2612.18661v2",
+      "title": "From Diffusion to Real Time: A Character-Agnostic Recipe for Distilling Audio-Driven Talking-Head Video into Small Autoregressive Avatars",
+      "excerpt": "Audio-driven video diffusion models such as InfiniteTalk produce convincing talking-head video, but they need several GPU-seconds for every second of output and cannot drive an interactive avatar. We present a recipe that distils a few hours of a teacher's renders of one characte",
+      "publishedAt": "2026-12-11T15:12:56Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Andreja Andrejić",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-11T15:12:56Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "Audio-driven video diffusion models such as InfiniteTalk produce convincing talking-head video, but they need several GPU-seconds for every second of output and cannot drive an interactive avatar. We present a recipe that distils a few hours of a teacher's renders of one characte",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "Audio-driven video diffusion models such as InfiniteTalk produce convincing talking-head video, but they need several GPU-seconds for every second of output and cannot drive an interactive avatar. We present a recipe that distils a few hours of a teacher's renders of one characte"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2612.18661v2"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
+    },
+    {
+      "id": "210364e4694fcd3443f0",
+      "url": "https://arxiv.org/abs/2612.18467v1",
+      "title": "MyoFLAME: Inverse-Physics Muscle Activation for Statistical 3D Face Models",
+      "excerpt": "Parametric 3D face models such as FLAME have become a common interface for monocular face regression, performance capture, facial animation, and avatar systems. While compact and widely adopted, these models describe how the facial surface deforms but not which anatomical structu",
+      "publishedAt": "2026-12-11T13:06:43Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Feng Liu",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-11T13:06:43Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "Parametric 3D face models such as FLAME have become a common interface for monocular face regression, performance capture, facial animation, and avatar systems. While compact and widely adopted, these models describe how the facial surface deforms but not which anatomical structu",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "Parametric 3D face models such as FLAME have become a common interface for monocular face regression, performance capture, facial animation, and avatar systems. While compact and widely adopted, these models describe how the facial surface deforms but not which anatomical structu"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2612.18467v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "aff64ae4a6503399bd31",
@@ -143,7 +840,77 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
+    },
+    {
+      "id": "b0c63fecf3631f8c0d88",
+      "url": "https://arxiv.org/abs/2612.18012v1",
+      "title": "VGTT: Feed-Forward Visual Geometry Token Transmission for 6G Immersive Communication",
+      "excerpt": "Synchronizing the 3D physical world with its digital counterparts is a fundamental real-to-sim task of digital twin networks (DTNs), which support real-time and application-aware services for 6G immersive communication. To build such a digital twin, the receiver requires multiple",
+      "publishedAt": "2026-12-11T05:55:22Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Ping Zhang",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-11T05:55:22Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "Synchronizing the 3D physical world with its digital counterparts is a fundamental real-to-sim task of digital twin networks (DTNs), which support real-time and application-aware services for 6G immersive communication. To build such a digital twin, the receiver requires multiple",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "Synchronizing the 3D physical world with its digital counterparts is a fundamental real-to-sim task of digital twin networks (DTNs), which support real-time and application-aware services for 6G immersive communication. To build such a digital twin, the receiver requires multiple"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2612.18012v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
+    },
+    {
+      "id": "a9f100cc942212a8f847",
+      "url": "https://arxiv.org/abs/2612.17181v2",
+      "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+      "excerpt": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, yet many such outputs do not directly expose construction history or parameter dependencies for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic con",
+      "publishedAt": "2026-12-10T17:42:03Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Luc Van Gool",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-10T17:42:03Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, yet many such outputs do not directly expose construction history or parameter dependencies for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic con",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, yet many such outputs do not directly expose construction history or parameter dependencies for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic con"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2612.17181v2"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "09b4b7f5d0520c591167",
@@ -178,7 +945,42 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
+    },
+    {
+      "id": "cf99ee6dfa9fba2f6d2b",
+      "url": "https://arxiv.org/abs/2612.16323v2",
+      "title": "ForceEdit: Scaling Multi-Turn Image Editing to 1,000 Turns",
+      "excerpt": "Few-step rectified-flow editors face a sharp stability-plasticity dilemma in multi-turn editing: chaining edits under pixel-space re-encoding compounds reconstruction and guidance drift until scenes collapse, whereas pinning every turn to the source preserves backgrounds only by ",
+      "publishedAt": "2026-12-10T08:17:32Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Chih-Chung Hsu",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-10T08:17:32Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "Few-step rectified-flow editors face a sharp stability-plasticity dilemma in multi-turn editing: chaining edits under pixel-space re-encoding compounds reconstruction and guidance drift until scenes collapse, whereas pinning every turn to the source preserves backgrounds only by ",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "Few-step rectified-flow editors face a sharp stability-plasticity dilemma in multi-turn editing: chaining edits under pixel-space re-encoding compounds reconstruction and guidance drift until scenes collapse, whereas pinning every turn to the source preserves backgrounds only by "
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2612.16323v2"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "ad7f8cf4f7fdb8930d45",
@@ -213,7 +1015,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "fa148a47ec38a5e6a30a",
@@ -248,7 +1050,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "ea7e416a6c83ff5e1357",
@@ -283,7 +1085,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "05c1446a294f5c9cc878",
@@ -318,7 +1120,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "971548d5cc2cd44645cd",
@@ -353,7 +1155,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "1bcdbb859ef4c9bd8b5a",
@@ -388,7 +1190,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "0640542d70a9a4c8bede",
@@ -423,7 +1225,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "e4cc21e268351b667316",
@@ -458,7 +1260,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "599edbe928ccf6a6a9b7",
@@ -493,7 +1295,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "5d0e14d126bffedfb4a5",
@@ -528,7 +1330,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "a0856d64957a231e0f4f",
@@ -563,7 +1365,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "022a64022e04ab357d60",
@@ -598,7 +1400,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "e9c1cd83437be519aaa5",
@@ -633,7 +1435,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "1b36cad5b271ebc3cd9f",
@@ -668,7 +1470,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "ff6b07a876c655ba7dad",
@@ -703,7 +1505,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "095d50b65d0f12d25d1d",
@@ -738,7 +1540,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "900e199369b6bee06ccd",
@@ -773,7 +1575,42 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
+    },
+    {
+      "id": "de8c72df8d1a2394b1b2",
+      "url": "https://github.com/mrdoob/three.js/releases/tag/r187",
+      "title": "r187",
+      "excerpt": "https://github.com/mrdoob/three.js/wiki/Migration-Guide#186--187 https://github.com/mrdoob/three.js/milestone/100?closed=1 - Global - Remove code deprecated in r177. #34517 (@linbingquan, @Mugen87) - AnimationUtils - Fix cubic spline additive reference sampling. #34860 (@gjija) -",
+      "publishedAt": "2026-10-30T08:03:18Z",
+      "sourceId": "three",
+      "sourceName": "Three.js Releases",
+      "lane": "news",
+      "category": "引擎与交互",
+      "author": "Three.js Releases",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-10-30T08:03:18Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "https://github.com/mrdoob/three.js/wiki/Migration-Guide#186--187 https://github.com/mrdoob/three.js/milestone/100?closed=1 - Global - Remove code deprecated in r177. #34517 (@linbingquan, @Mugen87) - AnimationUtils - Fix cubic spline additive reference sampling. #34860 (@gjija) -",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "https://github.com/mrdoob/three.js/wiki/Migration-Guide#186--187 https://github.com/mrdoob/three.js/milestone/100?closed=1 - Global - Remove code deprecated in r177. #34517 (@linbingquan, @Mugen87) - AnimationUtils - Fix cubic spline additive reference sampling. #34860 (@gjija) -"
+        ]
+      ],
+      "sources": [
+        [
+          "Three.js Releases",
+          "https://github.com/mrdoob/three.js/releases/tag/r187"
+        ]
+      ],
+      "tags": [
+        "引擎与交互"
+      ],
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "17f447cb198f64a8b9cc",
@@ -808,7 +1645,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "e0ef7f2a192ef382c6ca",
@@ -843,7 +1680,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "d1495cb63397f095fd01",
@@ -878,7 +1715,42 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
+    },
+    {
+      "id": "5a15c2fde973ca63e3a7",
+      "url": "https://github.com/PixarAnimationStudios/OpenUSD/releases/tag/v26.11.1",
+      "title": "Version 26.11.1",
+      "excerpt": "Version 26.11.1",
+      "publishedAt": "2026-10-21T23:36:32Z",
+      "sourceId": "openusd",
+      "sourceName": "OpenUSD Releases",
+      "lane": "news",
+      "category": "行业动态",
+      "author": "OpenUSD Releases",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-10-21T23:36:32Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "Version 26.11.1",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "Version 26.11.1"
+        ]
+      ],
+      "sources": [
+        [
+          "OpenUSD Releases",
+          "https://github.com/PixarAnimationStudios/OpenUSD/releases/tag/v26.11.1"
+        ]
+      ],
+      "tags": [
+        "行业动态"
+      ],
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "7df707fe98d071a3e66a",
@@ -913,7 +1785,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "a1f3db65653cf6585472",
@@ -948,7 +1820,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "cf768cf510709068584b",
@@ -983,7 +1855,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "376e189241fb6aef1b79",
@@ -1018,7 +1890,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "8a085ef017581985d0e1",
@@ -1053,7 +1925,42 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
+    },
+    {
+      "id": "06efcedcb2a9131cd463",
+      "url": "https://github.com/mrdoob/three.js/releases/tag/r186",
+      "title": "r186",
+      "excerpt": "https://github.com/mrdoob/three.js/wiki/Migration-Guide#185--186 https://github.com/mrdoob/three.js/milestone/99?closed=1 - Global - Remove deprecated code. #33886 (@linbingquan) - Improve retroreflection nomenclature. #34079 (@WestLangley) - AnimationObjectGroup - Fix stale inde",
+      "publishedAt": "2026-09-24T14:35:44Z",
+      "sourceId": "three",
+      "sourceName": "Three.js Releases",
+      "lane": "news",
+      "category": "引擎与交互",
+      "author": "Three.js Releases",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-09-24T14:35:44Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "https://github.com/mrdoob/three.js/wiki/Migration-Guide#185--186 https://github.com/mrdoob/three.js/milestone/99?closed=1 - Global - Remove deprecated code. #33886 (@linbingquan) - Improve retroreflection nomenclature. #34079 (@WestLangley) - AnimationObjectGroup - Fix stale inde",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "https://github.com/mrdoob/three.js/wiki/Migration-Guide#185--186 https://github.com/mrdoob/three.js/milestone/99?closed=1 - Global - Remove deprecated code. #33886 (@linbingquan) - Improve retroreflection nomenclature. #34079 (@WestLangley) - AnimationObjectGroup - Fix stale inde"
+        ]
+      ],
+      "sources": [
+        [
+          "Three.js Releases",
+          "https://github.com/mrdoob/three.js/releases/tag/r186"
+        ]
+      ],
+      "tags": [
+        "引擎与交互"
+      ],
+      "firstSeenAt": "2026-09-10T12:53:15.811892Z"
     },
     {
       "id": "b45dc46bb558ab30631d",
@@ -1088,7 +1995,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "a7c1e5fcf9af05021743",
@@ -1158,7 +2065,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "cca8d225a3520ac4af7c",
@@ -1298,42 +2205,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
-    },
-    {
-      "id": "06efcedcb2a9131cd463",
-      "url": "https://github.com/mrdoob/three.js/releases/tag/r186",
-      "title": "r186",
-      "excerpt": "https://github.com/mrdoob/three.js/wiki/Migration-Guide#185--186 https://github.com/mrdoob/three.js/milestone/99?closed=1 - Global - Add linting for tsl/. #34488 (@ycw) - Clean up. #34499 (@Mugen87) - AnimationObjectGroup - Fix stale index bookkeeping in uncache() and unsubscribe",
-      "publishedAt": "2026-09-08T19:16:16Z",
-      "sourceId": "three",
-      "sourceName": "Three.js Releases",
-      "lane": "news",
-      "category": "引擎与交互",
-      "author": "Three.js Releases",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-09-08T19:16:16Z",
-      "status": "来源更新",
-      "type": "原始来源动态",
-      "summary": "https://github.com/mrdoob/three.js/wiki/Migration-Guide#185--186 https://github.com/mrdoob/three.js/milestone/99?closed=1 - Global - Add linting for tsl/. #34488 (@ycw) - Clean up. #34499 (@Mugen87) - AnimationObjectGroup - Fix stale index bookkeeping in uncache() and unsubscribe",
-      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
-      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
-      "evidence": [
-        [
-          "来源摘要 · 非全文核验",
-          "https://github.com/mrdoob/three.js/wiki/Migration-Guide#185--186 https://github.com/mrdoob/three.js/milestone/99?closed=1 - Global - Add linting for tsl/. #34488 (@ycw) - Clean up. #34499 (@Mugen87) - AnimationObjectGroup - Fix stale index bookkeeping in uncache() and unsubscribe"
-        ]
-      ],
-      "sources": [
-        [
-          "Three.js Releases",
-          "https://github.com/mrdoob/three.js/releases/tag/r186"
-        ]
-      ],
-      "tags": [
-        "引擎与交互"
-      ],
-      "firstSeenAt": "2026-09-10T12:53:15.811892Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "347a8c40e3843b25bd72",
@@ -2138,7 +3010,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "1fb98e79b8bb63e33ac0",
@@ -2313,7 +3185,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "20b38d1afef290b604a0",
@@ -2348,7 +3220,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "e4486c8d915c1568bf3a",
@@ -2453,7 +3325,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "6bc34921968f198708e5",
@@ -2628,7 +3500,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "a62d06c67d0e081e82c0",
@@ -2768,7 +3640,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "4fd1cfc7f027905a5f0d",
@@ -2803,7 +3675,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "ec0ee9eea2fe028cc001",
@@ -2873,7 +3745,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "5b552c73bf5a9f75f2ce",
@@ -2943,7 +3815,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "cf578747dbf24dd9634c",
@@ -2978,7 +3850,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "b7ce352ba9ff4eb0f09d",
@@ -3083,7 +3955,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "c85f6dffe439bc798784",
@@ -3118,7 +3990,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "b288b4a17cb64e3e9174",
@@ -3188,7 +4060,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "1cad412c536faf22fd59",
@@ -3293,7 +4165,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "7e2238449fe00d72b061",
@@ -3659,7 +4531,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "a03aca236962afaee4b1",
@@ -3673,7 +4545,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "4f2f055fd6c1a0cad46c",
@@ -3687,7 +4559,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "495d5ccaba84df601a2d",
@@ -3701,7 +4573,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "8ab7cfd5c946c2155059",
@@ -3715,7 +4587,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "97df827a4ba8ed17a9a0",
@@ -3729,7 +4601,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "12f608d8469c12954092",
@@ -3743,7 +4615,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "34c4c10795b1a4ef12cb",
@@ -3757,7 +4629,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "40707dde93ef21ebf018",
@@ -3771,7 +4643,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "12fdcd39d4ffa283020f",
@@ -3785,7 +4657,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "bc4fd511f1ae8ba7ce66",
@@ -3799,7 +4671,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "9ed40998638c7f974b30",
@@ -3813,7 +4685,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "0993dabbe7100f963212",
@@ -3827,7 +4699,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "a16088df47ce1f896d88",
@@ -3841,7 +4713,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "b18970a941e07514c894",
@@ -3855,7 +4727,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "2a2dbbc5952b4b749747",
@@ -3869,7 +4741,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "35a49bf975594cba5090",
@@ -3883,7 +4755,7 @@
       "category": "实拍与特效",
       "author": "LightArchitect",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "bc3d957c647eb26422bc",
@@ -3897,7 +4769,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "0f69ecb355dda22f9e6c",
@@ -3911,7 +4783,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "61c3a5b0a61c7eb44373",
@@ -3925,7 +4797,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "54df96e23c9a1d1fcd4f",
@@ -3939,7 +4811,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "80f6a584e0073c8bef3b",
@@ -3953,7 +4825,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-16T11:43:04.196473Z"
+      "firstSeenAt": "2026-12-17T05:44:57.077983Z"
     },
     {
       "id": "143d0040a196fe573687",
