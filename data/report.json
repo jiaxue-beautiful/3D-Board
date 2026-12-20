@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-19T05:01:40.052636Z",
-  "windowStart": "2026-12-18T05:01:40.052636Z",
-  "windowEnd": "2026-12-19T05:01:40.052636Z",
+  "checkedAt": "2026-12-20T04:53:00.462836Z",
+  "windowStart": "2026-12-19T04:53:00.462836Z",
+  "windowEnd": "2026-12-20T04:53:00.462836Z",
   "mode": "source_metadata",
   "checks": [
     {
@@ -58,15 +58,17 @@
       "id": "lightarchitect",
       "name": "LightArchitect 原视频",
       "lane": "cases",
-      "ok": true,
-      "count": 15
+      "ok": false,
+      "count": 0,
+      "error": "来源请求失败（HTTP 503）；未绕过访问限制"
     },
     {
       "id": "mdmz",
       "name": "MDMZ 原视频",
       "lane": "cases",
-      "ok": true,
-      "count": 15
+      "ok": false,
+      "count": 0,
+      "error": "来源请求失败（HTTP 503）；未绕过访问限制"
     }
   ],
   "events": [],
@@ -104,7 +106,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "89cab8ea07e8ada63e8b",
@@ -139,7 +141,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "727514f108609d274dbd",
@@ -174,7 +176,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "1e883a0d84d4cd450369",
@@ -209,7 +211,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "7aeb74d7ae8f37e39c7e",
@@ -244,7 +246,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "331c61c65c2adeed9f6a",
@@ -279,7 +281,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "8bd7b2ad279f5d740a6f",
@@ -314,7 +316,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "5d21173a5c5f8bb64920",
@@ -349,7 +351,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "d8f5880d56727e82af21",
@@ -384,7 +386,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "c69866d40f994e466731",
@@ -419,7 +421,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "e622d97ba40d0dd73f6c",
@@ -454,7 +456,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "674c8379becd185e9f35",
@@ -489,7 +491,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "cb8bfe41ab1d0fa6ff94",
@@ -524,7 +526,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "c5521360810ac502d5c5",
@@ -559,7 +561,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "479157044515aa4c849e",
@@ -594,7 +596,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "15b23b398260433a2d4d",
@@ -629,7 +631,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "e6f0fcb636a90e08c069",
@@ -664,7 +666,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "1e32e9cfcb69491f488a",
@@ -699,7 +701,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "6bd3281254b75c1a32ba",
@@ -734,7 +736,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "c0401c35eaf135f41fe2",
@@ -769,7 +771,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "0e8fccaba55cb1e2059e",
@@ -804,7 +806,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "4650e7360b60c4ed2474",
@@ -839,7 +841,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "aff64ae4a6503399bd31",
@@ -874,7 +876,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "09b4b7f5d0520c591167",
@@ -909,7 +911,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "ad7f8cf4f7fdb8930d45",
@@ -944,7 +946,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "fa148a47ec38a5e6a30a",
@@ -979,7 +981,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "ea7e416a6c83ff5e1357",
@@ -1014,7 +1016,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "05c1446a294f5c9cc878",
@@ -1049,7 +1051,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "971548d5cc2cd44645cd",
@@ -1084,7 +1086,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "1bcdbb859ef4c9bd8b5a",
@@ -1119,7 +1121,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "0640542d70a9a4c8bede",
@@ -1154,7 +1156,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "e4cc21e268351b667316",
@@ -1189,7 +1191,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "599edbe928ccf6a6a9b7",
@@ -1224,7 +1226,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "5d0e14d126bffedfb4a5",
@@ -1259,7 +1261,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "a0856d64957a231e0f4f",
@@ -1294,7 +1296,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "022a64022e04ab357d60",
@@ -1329,7 +1331,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "e9c1cd83437be519aaa5",
@@ -1364,7 +1366,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "1b36cad5b271ebc3cd9f",
@@ -1399,7 +1401,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "ff6b07a876c655ba7dad",
@@ -1434,7 +1436,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "095d50b65d0f12d25d1d",
@@ -1469,7 +1471,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "900e199369b6bee06ccd",
@@ -1504,7 +1506,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "de8c72df8d1a2394b1b2",
@@ -1539,7 +1541,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "17f447cb198f64a8b9cc",
@@ -1574,7 +1576,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "e0ef7f2a192ef382c6ca",
@@ -1609,7 +1611,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "d1495cb63397f095fd01",
@@ -1644,7 +1646,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "5a15c2fde973ca63e3a7",
@@ -1679,7 +1681,7 @@
       "tags": [
         "行业动态"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "7df707fe98d071a3e66a",
@@ -1714,7 +1716,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "a1f3db65653cf6585472",
@@ -1749,7 +1751,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "cf768cf510709068584b",
@@ -1784,7 +1786,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "376e189241fb6aef1b79",
@@ -1819,7 +1821,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "8a085ef017581985d0e1",
@@ -1854,7 +1856,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "06efcedcb2a9131cd463",
@@ -1924,7 +1926,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "a7c1e5fcf9af05021743",
@@ -1994,7 +1996,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "cca8d225a3520ac4af7c",
@@ -2134,7 +2136,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "347a8c40e3843b25bd72",
@@ -2939,7 +2941,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "1fb98e79b8bb63e33ac0",
@@ -3114,7 +3116,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "e4486c8d915c1568bf3a",
@@ -3219,7 +3221,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "6bc34921968f198708e5",
@@ -3394,7 +3396,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "a62d06c67d0e081e82c0",
@@ -3534,7 +3536,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "4fd1cfc7f027905a5f0d",
@@ -3569,7 +3571,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "ec0ee9eea2fe028cc001",
@@ -3639,7 +3641,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "5b552c73bf5a9f75f2ce",
@@ -3709,7 +3711,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "cf578747dbf24dd9634c",
@@ -3744,7 +3746,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "b7ce352ba9ff4eb0f09d",
@@ -3849,7 +3851,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "c85f6dffe439bc798784",
@@ -3884,7 +3886,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "b288b4a17cb64e3e9174",
@@ -3954,7 +3956,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "1cad412c536faf22fd59",
@@ -4059,7 +4061,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
+      "firstSeenAt": "2026-12-20T04:53:00.462836Z"
     },
     {
       "id": "7e2238449fe00d72b061",
@@ -4414,328 +4416,6 @@
   ],
   "caseCandidates": [
     {
-      "id": "d7da4deb63abe405d424",
-      "url": "https://www.youtube.com/watch?v=cnurhHUqxd0",
-      "title": "MiniMax H3 Multi-Character Swap in ComfyUI (FREE Tutorial)",
-      "excerpt": "Try OpenArt here: https://bit.ly/4c5lpD3 Get 37% discount on OpenArt Use code MDMZ20 for 20% off any monthly plan I built a free ComfyUI workflow with MiniMax H3 that swaps multiple people in the same video, up to four characters in one shot. Every new character keeps the origina",
-      "publishedAt": "2026-12-17T14:13:52Z",
-      "sourceId": "mdmz",
-      "sourceName": "MDMZ 原视频",
-      "lane": "cases",
-      "category": "AI 工作流",
-      "author": "MDMZ",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
-    },
-    {
-      "id": "f5eaac4bc9a5206eac21",
-      "url": "https://www.youtube.com/shorts/oROrfz_KaCw",
-      "title": "Building a City in Blender from Scratch (Timelapse) | ft. CityBuilder3d Add-on #blender3d #b3d",
-      "excerpt": "What does it take to build an entire city in Blender? Get CityBuilder3D: https://superhivemarket.com/products/citybuilder-3d In this timelapse, we're creating a detailed urban environment using the **CityBuilder3D add-on for Blender. Building convincing cities and environments is",
-      "publishedAt": "2026-12-13T21:25:16Z",
-      "sourceId": "lightarchitect",
-      "sourceName": "LightArchitect 原视频",
-      "lane": "cases",
-      "category": "实拍与特效",
-      "author": "LightArchitect",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
-    },
-    {
-      "id": "a03aca236962afaee4b1",
-      "url": "https://www.youtube.com/watch?v=9fj0sNp9c0c",
-      "title": "Blender Eevee - Real-Time Atmospheric Compositing | ft. CityBuilder3d Add-on",
-      "excerpt": "Did you know you can preview your Blender compositing effects in real time using Eevee? Get CityBuilder3D: https://superhivemarket.com/products/citybuilder-3d In this quick tip, we're using the Mist Pass in Blender to add atmospheric depth to a procedural city built with our City",
-      "publishedAt": "2026-12-11T20:36:09Z",
-      "sourceId": "lightarchitect",
-      "sourceName": "LightArchitect 原视频",
-      "lane": "cases",
-      "category": "实拍与特效",
-      "author": "LightArchitect",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
-    },
-    {
-      "id": "4f2f055fd6c1a0cad46c",
-      "url": "https://www.youtube.com/shorts/g7zCFsPxQ-Y",
-      "title": "I Created a Nuclear Explosion in Blender... Then Put It in Real Footage!",
-      "excerpt": "Creating a realistic nuclear explosion in Blender 3D and compositing it into live-action footage. CGI explosions are one of the most challenging and interesting areas of visual effects. From massive nuclear blasts and mushroom clouds to fireballs, shockwaves, rolling volumetric s",
-      "publishedAt": "2026-12-10T22:28:51Z",
-      "sourceId": "lightarchitect",
-      "sourceName": "LightArchitect 原视频",
-      "lane": "cases",
-      "category": "实拍与特效",
-      "author": "LightArchitect",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
-    },
-    {
-      "id": "495d5ccaba84df601a2d",
-      "url": "https://www.youtube.com/watch?v=6HeEqKp0Q6I",
-      "title": "See FIRE Through SMOKE in Blender! FREE KHAOS Pyro Shader",
-      "excerpt": "FREE KHAOS FireNova + Pyro Shader for Blender: https://superhivemarket.com/products/khaos-fire-shader-fire-shading-simplified KHAOS Explosion & Destruction Add-on: https://superhivemarket.com/products/khaos-ultimate-explosion-simulator Want better-looking fire and smoke in Blende",
-      "publishedAt": "2026-12-10T19:35:40Z",
-      "sourceId": "lightarchitect",
-      "sourceName": "LightArchitect 原视频",
-      "lane": "cases",
-      "category": "实拍与特效",
-      "author": "LightArchitect",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
-    },
-    {
-      "id": "8ab7cfd5c946c2155059",
-      "url": "https://www.youtube.com/watch?v=5QB1_e_xwiY",
-      "title": "How to Make a NUCLEAR EXPLOSION in Blender 3D | Khaos Add-on",
-      "excerpt": "KHAOS Detonator X on Superhive: https://superhivemarket.com/products/khaos-ultimate-explosion-simulator ANATOMY OF A NUKE IN BLENDER 3D How do you build a massive nuclear-style explosion in Blender? In this VFX breakdown, we're taking a closer look at how I create large-scale exp",
-      "publishedAt": "2026-12-09T07:53:55Z",
-      "sourceId": "lightarchitect",
-      "sourceName": "LightArchitect 原视频",
-      "lane": "cases",
-      "category": "实拍与特效",
-      "author": "LightArchitect",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
-    },
-    {
-      "id": "97df827a4ba8ed17a9a0",
-      "url": "https://www.youtube.com/shorts/Pos9avf7t5o",
-      "title": "One Prompt = 45-Second AI Commercial 🤯 #HappyWan",
-      "excerpt": "This whole 45-second drone commercial came out of ONE generation with HappyWan (Wan 4). Dialogue, sound effects and every shot, from 16 reference images and a single prompt 🤯 ▶ Full breakdown + all my prompts: https://youtu.be/F8UXPCxfKmQ #HappyWan #AIVideo #AIFilmmaking",
-      "publishedAt": "2026-12-09T04:22:22Z",
-      "sourceId": "mdmz",
-      "sourceName": "MDMZ 原视频",
-      "lane": "cases",
-      "category": "AI 工作流",
-      "author": "MDMZ",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
-    },
-    {
-      "id": "12f608d8469c12954092",
-      "url": "https://www.youtube.com/watch?v=F8UXPCxfKmQ",
-      "title": "Wan 4 Is Here: INSANE 45-Second AI Videos With Sound (HappyWan)",
-      "excerpt": "Try HappyWan on Higgsfield + FRR Claude skills & workflows: https://bit.ly/4tKpML1 Use code HIGGSGIFT_75 for a special discount (first 1,000 users only) I made a full 45-second ad for a made-up FPV drone with HappyWan (Wan 4), Alibaba's new AI video model on Higgsfield. It genera",
-      "publishedAt": "2026-12-08T19:47:26Z",
-      "sourceId": "mdmz",
-      "sourceName": "MDMZ 原视频",
-      "lane": "cases",
-      "category": "AI 工作流",
-      "author": "MDMZ",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
-    },
-    {
-      "id": "34c4c10795b1a4ef12cb",
-      "url": "https://www.youtube.com/shorts/AOllHlRXkC4",
-      "title": "Custom Buildings for Blender 3d | Citybuilder3d Add-on Demo #blender3d #b3d",
-      "excerpt": "CityBuilder3D Reforged is here, and city creation just got a whole lot more powerful. Build entire urban environments procedurally, generate custom city blocks, and take control of everything from building placement to materials and weathering. With over 115+ buildings and urban ",
-      "publishedAt": "2026-12-08T04:43:34Z",
-      "sourceId": "lightarchitect",
-      "sourceName": "LightArchitect 原视频",
-      "lane": "cases",
-      "category": "实拍与特效",
-      "author": "LightArchitect",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
-    },
-    {
-      "id": "40707dde93ef21ebf018",
-      "url": "https://www.youtube.com/shorts/Qjq4rzveNEU",
-      "title": "Blender 3D GPU Explosions Just Got FASTER! | KHAOS Detonator X #blender3d #b3d",
-      "excerpt": "Destroying objects in Blender has never been easier. KHAOS brings powerful destruction and GPU-powered explosion simulations directly into your Blender workflow. With the new KHAOS Detonator X update, you can fracture objects, create realistic rigid body destruction, simulate mas",
-      "publishedAt": "2026-12-07T19:29:16Z",
-      "sourceId": "lightarchitect",
-      "sourceName": "LightArchitect 原视频",
-      "lane": "cases",
-      "category": "实拍与特效",
-      "author": "LightArchitect",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
-    },
-    {
-      "id": "12fdcd39d4ffa283020f",
-      "url": "https://www.youtube.com/watch?v=6l1e7vE5Z7A",
-      "title": "Stop Blender 3d Destruction From Falling Apart Too Early! | KHAOS Add-on Quicktip",
-      "excerpt": "KHAOS Detonator X on Superhive: https://superhivemarket.com/products/khaos-ultimate-explosion-simulator Want more control over rigid body destruction in Blender 3D? In this quick tutorial, we're looking at how to constrain, customize, and control fractured objects using KHAOS Det",
-      "publishedAt": "2026-12-06T22:05:41Z",
-      "sourceId": "lightarchitect",
-      "sourceName": "LightArchitect 原视频",
-      "lane": "cases",
-      "category": "实拍与特效",
-      "author": "LightArchitect",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
-    },
-    {
-      "id": "bc4fd511f1ae8ba7ce66",
-      "url": "https://www.youtube.com/shorts/rO1kjI_Xa0k",
-      "title": "Blender Rigid Body Destruction with Explosion Emitters | Ft. Khaos Add-on #blender3d #b3d",
-      "excerpt": "Destroying 3D objects in Blender has never been easier than it is now with the KHAOS add-on! With the new KHAOS Detonator X update, you can fracture objects, set up rigid body destruction, create explosive impacts, and watch your geometry break apart with realistic physics. New f",
-      "publishedAt": "2026-12-06T19:23:55Z",
-      "sourceId": "lightarchitect",
-      "sourceName": "LightArchitect 原视频",
-      "lane": "cases",
-      "category": "实拍与特效",
-      "author": "LightArchitect",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
-    },
-    {
-      "id": "9ed40998638c7f974b30",
-      "url": "https://www.youtube.com/watch?v=ycdToEvsyNk",
-      "title": "Build Entire Procedural Cities in Blender! | CityBuilder3d installation and Demo!",
-      "excerpt": "Hey everyone! CityBuilder3D has received a massive upgrade, introducing a completely redesigned workflow and powerful new procedural tools! CityBuilder3d on Superhive: https://superhivemarket.com/products/citybuilder-3d Learn how to install CityBuilder3D Reforged for Blender and ",
-      "publishedAt": "2026-12-06T00:56:48Z",
-      "sourceId": "lightarchitect",
-      "sourceName": "LightArchitect 原视频",
-      "lane": "cases",
-      "category": "实拍与特效",
-      "author": "LightArchitect",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
-    },
-    {
-      "id": "0993dabbe7100f963212",
-      "url": "https://www.youtube.com/shorts/sZCd8q7Cl2s",
-      "title": "Build Cities in Blender!? | CityBuilder3d Reforged Add-on! #blender3d #b3d #blender #vfx",
-      "excerpt": "CityBuilder3d on Superhive: https://superhivemarket.com/products/citybuilder-3d WHAT'S NEW IN CITYBUILDER3D REFORGED? CityBuilder3D has received a massive upgrade, introducing a completely redesigned workflow and powerful new procedural tools. PROCEDURAL CITY GENERATION - Generat",
-      "publishedAt": "2026-12-05T20:09:32Z",
-      "sourceId": "lightarchitect",
-      "sourceName": "LightArchitect 原视频",
-      "lane": "cases",
-      "category": "实拍与特效",
-      "author": "LightArchitect",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
-    },
-    {
-      "id": "a16088df47ce1f896d88",
-      "url": "https://www.youtube.com/shorts/R3vtJridtuA",
-      "title": "Procedural Cities in Blender! | ft. CityBuilder3D Add-on! #blender3d #b3d",
-      "excerpt": "Building a believable city in Blender doesn't have to mean placing hundreds of buildings by hand. CityBuilder 3D Reforged is now procedural! Build entire city layouts and blocks from scratch, customize your buildings, and control everything from shaders to weather effects. What's",
-      "publishedAt": "2026-12-04T22:06:11Z",
-      "sourceId": "lightarchitect",
-      "sourceName": "LightArchitect 原视频",
-      "lane": "cases",
-      "category": "实拍与特效",
-      "author": "LightArchitect",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
-    },
-    {
-      "id": "b18970a941e07514c894",
-      "url": "https://www.youtube.com/watch?v=0J2qT_VLbeM",
-      "title": "How to Destroy a Bridge in Blender 3D! | KHAOS Detonator X",
-      "excerpt": "KHAOS Detonator X on Superhive: https://superhivemarket.com/products/khaos-ultimate-explosion-simulator In this Blender 3D tutorial, we're destroying an entire bridge using KHAOS Detonator X, our explosion and destruction add-on for Blender. I'll walk you through the process of c",
-      "publishedAt": "2026-12-04T09:35:04Z",
-      "sourceId": "lightarchitect",
-      "sourceName": "LightArchitect 原视频",
-      "lane": "cases",
-      "category": "实拍与特效",
-      "author": "LightArchitect",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
-    },
-    {
-      "id": "2a2dbbc5952b4b749747",
-      "url": "https://www.youtube.com/shorts/Ut7FpNWNlA4",
-      "title": "Blender Explosion Trail System | ft. Khaos Add-on #b3d #blender3d #vfx",
-      "excerpt": "Control how smoke trails form and follow your effects to add more depth and detail to explosions, impacts, and destruction scenes. KHAOS Detonator X brings a major set of new tools to Blender, including: GPU-powered explosion simulations with improved fluid dynamics New Shockwave",
-      "publishedAt": "2026-12-02T20:14:38Z",
-      "sourceId": "lightarchitect",
-      "sourceName": "LightArchitect 原视频",
-      "lane": "cases",
-      "category": "实拍与特效",
-      "author": "LightArchitect",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
-    },
-    {
-      "id": "35a49bf975594cba5090",
-      "url": "https://www.youtube.com/shorts/mZWagskEdms",
-      "title": "NEW Blender Destruction & Explosion Tools! | KHAOS Detonator X #b3d #blender3d",
-      "excerpt": "KHAOS Detonator X is our biggest update yet! Create explosions, realistic smoke simulations, rigid body destruction, and cinematic VFX directly inside Blender 3D. The latest update brings a whole new set of tools for creating destruction and explosion effects, all in one Blender ",
-      "publishedAt": "2026-12-01T20:04:14Z",
-      "sourceId": "lightarchitect",
-      "sourceName": "LightArchitect 原视频",
-      "lane": "cases",
-      "category": "实拍与特效",
-      "author": "LightArchitect",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
-    },
-    {
-      "id": "bc3d957c647eb26422bc",
-      "url": "https://www.youtube.com/watch?v=sPoV7FeC0GQ",
-      "title": "Trellis 2 in ComfyUI: Best Settings for HIGH-QUALITY 3D Models (Local & FREE)",
-      "excerpt": "Start Meshy-ing here: https://www.meshy.ai/s/Zk4ASd use this code MDMZ01 to get 60% off Turn any image into a 3D model for free with TRELLIS.2 (Trellis 2), Microsoft's open-source image-to-3D AI model, running locally in ComfyUI. In this step-by-step tutorial, I show you how to i",
-      "publishedAt": "2026-11-04T13:56:56Z",
-      "sourceId": "mdmz",
-      "sourceName": "MDMZ 原视频",
-      "lane": "cases",
-      "category": "AI 工作流",
-      "author": "MDMZ",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
-    },
-    {
-      "id": "0f69ecb355dda22f9e6c",
-      "url": "https://www.youtube.com/shorts/BptbWttex18",
-      "title": "Replace any Character With AI for FREE #minimaxh3 #comfyui #aivideo",
-      "excerpt": "Tutorial: https://youtu.be/r4P3hpoA1Is I built a ComfyUI workflow that swaps any character in your video using MiniMax H3, the open-source AI video model by Hailuo AI. The new character picks up the original lighting and colors, and keeps the body movement and even the lip sync. ",
-      "publishedAt": "2026-10-26T14:50:40Z",
-      "sourceId": "mdmz",
-      "sourceName": "MDMZ 原视频",
-      "lane": "cases",
-      "category": "AI 工作流",
-      "author": "MDMZ",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
-    },
-    {
-      "id": "61c3a5b0a61c7eb44373",
-      "url": "https://www.youtube.com/watch?v=r4P3hpoA1Is",
-      "title": "MiniMax H3: Swap Any Character in Your Videos Using AI | FREE ComfyUI Tutorial",
-      "excerpt": "I built a ComfyUI workflow that swaps any character in your video using MiniMax H3, the open-source AI video model by Hailuo AI. The new character picks up the original lighting and colors, and keeps the body movement and even the lip sync. You can also flip it into motion transf",
-      "publishedAt": "2026-10-22T11:08:43Z",
-      "sourceId": "mdmz",
-      "sourceName": "MDMZ 原视频",
-      "lane": "cases",
-      "category": "AI 工作流",
-      "author": "MDMZ",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
-    },
-    {
-      "id": "54df96e23c9a1d1fcd4f",
-      "url": "https://www.youtube.com/watch?v=686GLvp5kek",
-      "title": "This Drone Has a Brain...And Builds 3D models! | DJI Matrice 4E",
-      "excerpt": "In this video, I scan a lighthouse with the DJI Matrice 4E using Smart 3D Capture, where the drone plans its own flight path and captures every detail automatically. This tutorial-style video covers my full drone 3D scanning workflow, from the flight to the final photogrammetry m",
-      "publishedAt": "2026-10-08T13:50:06Z",
-      "sourceId": "mdmz",
-      "sourceName": "MDMZ 原视频",
-      "lane": "cases",
-      "category": "AI 工作流",
-      "author": "MDMZ",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
-    },
-    {
-      "id": "80f6a584e0073c8bef3b",
-      "url": "https://www.youtube.com/shorts/aHAhGhhxBcg",
-      "title": "How to Turn Images Into A 3D Scene In After Effects #aftereffects #2.5D #animation",
-      "excerpt": "People keep saying this is AI 😂 Here's exactly how I made it 👇 1️⃣ The assets I used over 200 flat images, all generated in @envato so I could keep the same style across every building, car and character. Then I brought every single one into Photoshop to remove backgrounds, and c",
-      "publishedAt": "2026-09-14T11:04:29Z",
-      "sourceId": "mdmz",
-      "sourceName": "MDMZ 原视频",
-      "lane": "cases",
-      "category": "AI 工作流",
-      "author": "MDMZ",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-19T05:01:40.052636Z"
-    },
-    {
       "id": "143d0040a196fe573687",
       "url": "https://www.youtube.com/shorts/-9kkHWJgMs4",
       "title": "Add creature swarms to any shot with the Spyderfy Add-on for After Effects and Blender 3D!",
@@ -4767,7 +4447,7 @@
       "id": "01d63ccc33cabb2672bb",
       "url": "https://www.youtube.com/shorts/0G004MFnpEM",
       "title": "What Happens When You Use 209 Layers in an After Effects Project #aftereffects #animation #aivideo",
-      "excerpt": "I built a little cyberpunk city in After Effects! Brick by brick 🧱 @envatoexplainers was a real lifesaver for this one, every single asset you see in the project came from there. It made it easy to find everything I needed and focus on putting it all together. I separated everyth",
+      "excerpt": "I built a little cyberpunk city in After Effects! Brick by brick 🧱 @envato was a real lifesaver for this one, every single asset you see in the project came from there. It made it easy to find everything I needed and focus on putting it all together. I separated everything into l",
       "publishedAt": "2026-08-29T10:00:16Z",
       "sourceId": "mdmz",
       "sourceName": "MDMZ 原视频",
@@ -4850,7 +4530,7 @@
     {
       "id": "e4829607e5a133db0f3b",
       "url": "https://www.youtube.com/shorts/kLRC21uoAJw",
-      "title": "Drone footage to 3D fly-through #gaussiansplatting #360drone #antigravity",
+      "title": "Drone footage → 3D fly-through #gaussiansplatting #360drone #antigravity",
       "excerpt": "Been obsessing over Gaussian splatting for a while now and this is honestly one of my favourite results so far. Here's the quick breakdown: 1. Capture — flew the Antigravity A1 around the temple at 3 different heights using the built-in orbit feature. The fact that it records 360",
       "publishedAt": "2026-06-26T10:49:22Z",
       "sourceId": "mdmz",
