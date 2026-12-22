@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-21T05:28:02.502779Z",
-  "windowStart": "2026-12-20T05:28:02.502779Z",
-  "windowEnd": "2026-12-21T05:28:02.502779Z",
+  "checkedAt": "2026-12-22T06:38:33.349103Z",
+  "windowStart": "2026-12-21T06:38:33.349103Z",
+  "windowEnd": "2026-12-22T06:38:33.349103Z",
   "mode": "source_metadata",
   "checks": [
     {
@@ -30,25 +30,22 @@
       "id": "three",
       "name": "Three.js Releases",
       "lane": "news",
-      "ok": false,
-      "count": 0,
-      "error": "来源请求失败（HTTP 403）；未绕过访问限制"
+      "ok": true,
+      "count": 10
     },
     {
       "id": "openusd",
       "name": "OpenUSD Releases",
       "lane": "news",
-      "ok": false,
-      "count": 0,
-      "error": "来源请求失败（HTTP 403）；未绕过访问限制"
+      "ok": true,
+      "count": 10
     },
     {
       "id": "trellis",
       "name": "TRELLIS Releases",
       "lane": "news",
-      "ok": false,
-      "count": 0,
-      "error": "来源请求失败（HTTP 403）；未绕过访问限制"
+      "ok": true,
+      "count": 0
     },
     {
       "id": "arxiv-3d",
@@ -61,8 +58,9 @@
       "id": "lightarchitect",
       "name": "LightArchitect 原视频",
       "lane": "cases",
-      "ok": true,
-      "count": 15
+      "ok": false,
+      "count": 0,
+      "error": "来源请求失败（HTTP 503）；未绕过访问限制"
     },
     {
       "id": "mdmz",
@@ -74,6 +72,146 @@
   ],
   "events": [],
   "archive": [
+    {
+      "id": "3c081a80c8b9580db636",
+      "url": "https://github.com/mrdoob/three.js/releases/tag/r188",
+      "title": "r188",
+      "excerpt": "https://github.com/mrdoob/three.js/wiki/Migration-Guide#187--188 https://github.com/mrdoob/three.js/milestone/101?closed=1 - AnimationMixer - Improve `setTime()`. #35937 (@Mugen87) - Use Map for internal caches. #36032 (@mrdoob) - AnimationUtils - Fix additive cubic quaternion ta",
+      "publishedAt": "2026-12-21T04:44:54Z",
+      "sourceId": "three",
+      "sourceName": "Three.js Releases",
+      "lane": "news",
+      "category": "引擎与交互",
+      "author": "Three.js Releases",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-21T04:44:54Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "https://github.com/mrdoob/three.js/wiki/Migration-Guide#187--188 https://github.com/mrdoob/three.js/milestone/101?closed=1 - AnimationMixer - Improve `setTime()`. #35937 (@Mugen87) - Use Map for internal caches. #36032 (@mrdoob) - AnimationUtils - Fix additive cubic quaternion ta",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "https://github.com/mrdoob/three.js/wiki/Migration-Guide#187--188 https://github.com/mrdoob/three.js/milestone/101?closed=1 - AnimationMixer - Improve `setTime()`. #35937 (@Mugen87) - Use Map for internal caches. #36032 (@mrdoob) - AnimationUtils - Fix additive cubic quaternion ta"
+        ]
+      ],
+      "sources": [
+        [
+          "Three.js Releases",
+          "https://github.com/mrdoob/three.js/releases/tag/r188"
+        ]
+      ],
+      "tags": [
+        "引擎与交互"
+      ],
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
+    },
+    {
+      "id": "7007631d15e7fa33f38a",
+      "url": "https://arxiv.org/abs/2612.33372v1",
+      "title": "FrontierAnimation: Benchmarking the Limits of Coding Agents on Complex 2D and 3D Animation Tasks",
+      "excerpt": "Coding agents create editable animations via iterative code-render-inspect loops, yet sustaining coherent structural, causal, and cross-modal relations over time remains challenging. We introduce FrontierAnimation, the first comprehensive animation generation benchmark tailored t",
+      "publishedAt": "2026-12-20T15:13:28Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Hongsheng Li",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-20T15:13:28Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "Coding agents create editable animations via iterative code-render-inspect loops, yet sustaining coherent structural, causal, and cross-modal relations over time remains challenging. We introduce FrontierAnimation, the first comprehensive animation generation benchmark tailored t",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "Coding agents create editable animations via iterative code-render-inspect loops, yet sustaining coherent structural, causal, and cross-modal relations over time remains challenging. We introduce FrontierAnimation, the first comprehensive animation generation benchmark tailored t"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2612.33372v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
+    },
+    {
+      "id": "bec0accdaa7610e02155",
+      "url": "https://arxiv.org/abs/2612.32502v1",
+      "title": "Caladan: Multimodal 3D World Generation",
+      "excerpt": "Realistic 3D world simulation is essential for scalable, closed-loop robot learning. We present Caladan, a multimodal 3D world generator which unifies 3D generation and native sensor rendering in unbounded environments. Caladan generates a coarse scene representation composed of ",
+      "publishedAt": "2026-12-19T18:55:11Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Felix Heide",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-19T18:55:11Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "Realistic 3D world simulation is essential for scalable, closed-loop robot learning. We present Caladan, a multimodal 3D world generator which unifies 3D generation and native sensor rendering in unbounded environments. Caladan generates a coarse scene representation composed of ",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "Realistic 3D world simulation is essential for scalable, closed-loop robot learning. We present Caladan, a multimodal 3D world generator which unifies 3D generation and native sensor rendering in unbounded environments. Caladan generates a coarse scene representation composed of "
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2612.32502v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
+    },
+    {
+      "id": "62a3793168611b8d185e",
+      "url": "https://arxiv.org/abs/2612.34025v1",
+      "title": "Accurate 3D Affine Transformations via Fourier-Domain Operations",
+      "excerpt": "Affine transformations of three-dimensional volumes, comprising rotations, shears, scalings, and translations, typically require resampling, which introduces interpolation errors and cumulative blurring. We present a method for realizing such transformations with near-perfect acc",
+      "publishedAt": "2026-12-18T14:22:49Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Rainer Heintzmann",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-18T14:22:49Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "Affine transformations of three-dimensional volumes, comprising rotations, shears, scalings, and translations, typically require resampling, which introduces interpolation errors and cumulative blurring. We present a method for realizing such transformations with near-perfect acc",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "Affine transformations of three-dimensional volumes, comprising rotations, shears, scalings, and translations, typically require resampling, which introduces interpolation errors and cumulative blurring. We present a method for realizing such transformations with near-perfect acc"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2612.34025v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
+    },
     {
       "id": "f4cdca9f30ddc1223466",
       "url": "https://arxiv.org/abs/2612.30011v1",
@@ -107,7 +245,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "3b7bac990f3448c6dbb9",
@@ -142,7 +280,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "7286e5fd151652b4d0b7",
@@ -177,7 +315,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "55ed899b6189b6d9274c",
@@ -212,7 +350,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "89cab8ea07e8ada63e8b",
@@ -247,7 +385,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "727514f108609d274dbd",
@@ -282,7 +420,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "1e883a0d84d4cd450369",
@@ -317,7 +455,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "7aeb74d7ae8f37e39c7e",
@@ -352,7 +490,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "331c61c65c2adeed9f6a",
@@ -387,7 +525,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "8bd7b2ad279f5d740a6f",
@@ -422,7 +560,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "5d21173a5c5f8bb64920",
@@ -457,7 +595,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "d8f5880d56727e82af21",
@@ -492,7 +630,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "c69866d40f994e466731",
@@ -527,7 +665,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "e622d97ba40d0dd73f6c",
@@ -562,7 +700,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "674c8379becd185e9f35",
@@ -597,7 +735,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "cb8bfe41ab1d0fa6ff94",
@@ -632,7 +770,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "c5521360810ac502d5c5",
@@ -667,7 +805,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "479157044515aa4c849e",
@@ -702,112 +840,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
-    },
-    {
-      "id": "15b23b398260433a2d4d",
-      "url": "https://arxiv.org/abs/2612.25265v1",
-      "title": "View-Consistent 3D Material Editing with Physically Based Inverse Rendering",
-      "excerpt": "We present a framework for view-consistent 3D material selection and editing from calibrated multi-view images. We reconstruct a UV-parameterised mesh from a signed distance field. We then use differentiable inverse rendering with a learned material-similarity prior to recover sp",
-      "publishedAt": "2026-12-15T01:46:12Z",
-      "sourceId": "arxiv-3d",
-      "sourceName": "arXiv 3D 研究",
-      "lane": "news",
-      "category": "学术研究",
-      "author": "Jonas Unger",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-12-15T01:46:12Z",
-      "status": "来源更新",
-      "type": "原始来源动态",
-      "summary": "We present a framework for view-consistent 3D material selection and editing from calibrated multi-view images. We reconstruct a UV-parameterised mesh from a signed distance field. We then use differentiable inverse rendering with a learned material-similarity prior to recover sp",
-      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
-      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
-      "evidence": [
-        [
-          "来源摘要 · 非全文核验",
-          "We present a framework for view-consistent 3D material selection and editing from calibrated multi-view images. We reconstruct a UV-parameterised mesh from a signed distance field. We then use differentiable inverse rendering with a learned material-similarity prior to recover sp"
-        ]
-      ],
-      "sources": [
-        [
-          "arXiv 3D 研究",
-          "https://arxiv.org/abs/2612.25265v1"
-        ]
-      ],
-      "tags": [
-        "学术研究"
-      ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
-    },
-    {
-      "id": "e6f0fcb636a90e08c069",
-      "url": "https://arxiv.org/abs/2612.22282v1",
-      "title": "CamTrace: Emergent Correspondence in Image-to-3D Generators Reveals the Camera Pose",
-      "excerpt": "Voxel-based image-to-3D generators such as TRELLIS produce complete objects in their own coordinate frames, leaving their placement in the input scene unresolved. We show that their cross-attention already encodes the camera pose needed for placement. This pose emerges from atten",
-      "publishedAt": "2026-12-14T13:52:05Z",
-      "sourceId": "arxiv-3d",
-      "sourceName": "arXiv 3D 研究",
-      "lane": "news",
-      "category": "学术研究",
-      "author": "Ronald Clark",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-12-14T13:52:05Z",
-      "status": "来源更新",
-      "type": "原始来源动态",
-      "summary": "Voxel-based image-to-3D generators such as TRELLIS produce complete objects in their own coordinate frames, leaving their placement in the input scene unresolved. We show that their cross-attention already encodes the camera pose needed for placement. This pose emerges from atten",
-      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
-      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
-      "evidence": [
-        [
-          "来源摘要 · 非全文核验",
-          "Voxel-based image-to-3D generators such as TRELLIS produce complete objects in their own coordinate frames, leaving their placement in the input scene unresolved. We show that their cross-attention already encodes the camera pose needed for placement. This pose emerges from atten"
-        ]
-      ],
-      "sources": [
-        [
-          "arXiv 3D 研究",
-          "https://arxiv.org/abs/2612.22282v1"
-        ]
-      ],
-      "tags": [
-        "学术研究"
-      ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
-    },
-    {
-      "id": "1e32e9cfcb69491f488a",
-      "url": "https://arxiv.org/abs/2612.21639v1",
-      "title": "Survey on Compositional 3D Indoor Scene Generation",
-      "excerpt": "Compositional 3D indoor scene generation is a long-standing problem and a rapidly evolving area of research spanning computer graphics, 3D computer vision, and machine learning. The goal is to model the complex relationships among objects and their spatial and functional arrangem",
-      "publishedAt": "2026-12-14T07:15:31Z",
-      "sourceId": "arxiv-3d",
-      "sourceName": "arXiv 3D 研究",
-      "lane": "news",
-      "category": "学术研究",
-      "author": "Manolis Savva",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-12-14T07:15:31Z",
-      "status": "来源更新",
-      "type": "原始来源动态",
-      "summary": "Compositional 3D indoor scene generation is a long-standing problem and a rapidly evolving area of research spanning computer graphics, 3D computer vision, and machine learning. The goal is to model the complex relationships among objects and their spatial and functional arrangem",
-      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
-      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
-      "evidence": [
-        [
-          "来源摘要 · 非全文核验",
-          "Compositional 3D indoor scene generation is a long-standing problem and a rapidly evolving area of research spanning computer graphics, 3D computer vision, and machine learning. The goal is to model the complex relationships among objects and their spatial and functional arrangem"
-        ]
-      ],
-      "sources": [
-        [
-          "arXiv 3D 研究",
-          "https://arxiv.org/abs/2612.21639v1"
-        ]
-      ],
-      "tags": [
-        "学术研究"
-      ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "4650e7360b60c4ed2474",
@@ -842,7 +875,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "aff64ae4a6503399bd31",
@@ -877,7 +910,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "09b4b7f5d0520c591167",
@@ -912,7 +945,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "ad7f8cf4f7fdb8930d45",
@@ -947,7 +980,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "fa148a47ec38a5e6a30a",
@@ -982,7 +1015,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "ea7e416a6c83ff5e1357",
@@ -1017,7 +1050,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "05c1446a294f5c9cc878",
@@ -1052,7 +1085,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "971548d5cc2cd44645cd",
@@ -1087,7 +1120,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "1bcdbb859ef4c9bd8b5a",
@@ -1122,7 +1155,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "0640542d70a9a4c8bede",
@@ -1157,7 +1190,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "e4cc21e268351b667316",
@@ -1192,7 +1225,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "599edbe928ccf6a6a9b7",
@@ -1227,7 +1260,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "5d0e14d126bffedfb4a5",
@@ -1262,7 +1295,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "a0856d64957a231e0f4f",
@@ -1297,7 +1330,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "022a64022e04ab357d60",
@@ -1332,7 +1365,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "e9c1cd83437be519aaa5",
@@ -1367,7 +1400,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "1b36cad5b271ebc3cd9f",
@@ -1402,7 +1435,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "ff6b07a876c655ba7dad",
@@ -1437,7 +1470,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "095d50b65d0f12d25d1d",
@@ -1472,7 +1505,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "900e199369b6bee06ccd",
@@ -1507,7 +1540,42 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
+    },
+    {
+      "id": "de8c72df8d1a2394b1b2",
+      "url": "https://github.com/mrdoob/three.js/releases/tag/r187",
+      "title": "r187",
+      "excerpt": "https://github.com/mrdoob/three.js/wiki/Migration-Guide#186--187 https://github.com/mrdoob/three.js/milestone/100?closed=1 - Global - Remove code deprecated in r177. #34517 (@linbingquan, @Mugen87) - AnimationUtils - Fix cubic spline additive reference sampling. #34860 (@gjija) -",
+      "publishedAt": "2026-10-30T08:03:18Z",
+      "sourceId": "three",
+      "sourceName": "Three.js Releases",
+      "lane": "news",
+      "category": "引擎与交互",
+      "author": "Three.js Releases",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-10-30T08:03:18Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "https://github.com/mrdoob/three.js/wiki/Migration-Guide#186--187 https://github.com/mrdoob/three.js/milestone/100?closed=1 - Global - Remove code deprecated in r177. #34517 (@linbingquan, @Mugen87) - AnimationUtils - Fix cubic spline additive reference sampling. #34860 (@gjija) -",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "https://github.com/mrdoob/three.js/wiki/Migration-Guide#186--187 https://github.com/mrdoob/three.js/milestone/100?closed=1 - Global - Remove code deprecated in r177. #34517 (@linbingquan, @Mugen87) - AnimationUtils - Fix cubic spline additive reference sampling. #34860 (@gjija) -"
+        ]
+      ],
+      "sources": [
+        [
+          "Three.js Releases",
+          "https://github.com/mrdoob/three.js/releases/tag/r187"
+        ]
+      ],
+      "tags": [
+        "引擎与交互"
+      ],
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "17f447cb198f64a8b9cc",
@@ -1542,7 +1610,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "e0ef7f2a192ef382c6ca",
@@ -1577,7 +1645,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "d1495cb63397f095fd01",
@@ -1612,7 +1680,42 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
+    },
+    {
+      "id": "5a15c2fde973ca63e3a7",
+      "url": "https://github.com/PixarAnimationStudios/OpenUSD/releases/tag/v26.11.1",
+      "title": "Version 26.11.1",
+      "excerpt": "Version 26.11.1",
+      "publishedAt": "2026-10-21T23:36:32Z",
+      "sourceId": "openusd",
+      "sourceName": "OpenUSD Releases",
+      "lane": "news",
+      "category": "行业动态",
+      "author": "OpenUSD Releases",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-10-21T23:36:32Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "Version 26.11.1",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "Version 26.11.1"
+        ]
+      ],
+      "sources": [
+        [
+          "OpenUSD Releases",
+          "https://github.com/PixarAnimationStudios/OpenUSD/releases/tag/v26.11.1"
+        ]
+      ],
+      "tags": [
+        "行业动态"
+      ],
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "7df707fe98d071a3e66a",
@@ -1647,7 +1750,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "a1f3db65653cf6585472",
@@ -1682,7 +1785,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "cf768cf510709068584b",
@@ -1717,7 +1820,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "376e189241fb6aef1b79",
@@ -1752,7 +1855,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "8a085ef017581985d0e1",
@@ -1787,7 +1890,42 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
+    },
+    {
+      "id": "06efcedcb2a9131cd463",
+      "url": "https://github.com/mrdoob/three.js/releases/tag/r186",
+      "title": "r186",
+      "excerpt": "https://github.com/mrdoob/three.js/wiki/Migration-Guide#185--186 https://github.com/mrdoob/three.js/milestone/99?closed=1 - Global - Remove deprecated code. #33886 (@linbingquan) - Improve retroreflection nomenclature. #34079 (@WestLangley) - AnimationObjectGroup - Fix stale inde",
+      "publishedAt": "2026-09-24T14:35:44Z",
+      "sourceId": "three",
+      "sourceName": "Three.js Releases",
+      "lane": "news",
+      "category": "引擎与交互",
+      "author": "Three.js Releases",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-09-24T14:35:44Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "https://github.com/mrdoob/three.js/wiki/Migration-Guide#185--186 https://github.com/mrdoob/three.js/milestone/99?closed=1 - Global - Remove deprecated code. #33886 (@linbingquan) - Improve retroreflection nomenclature. #34079 (@WestLangley) - AnimationObjectGroup - Fix stale inde",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "https://github.com/mrdoob/three.js/wiki/Migration-Guide#185--186 https://github.com/mrdoob/three.js/milestone/99?closed=1 - Global - Remove deprecated code. #33886 (@linbingquan) - Improve retroreflection nomenclature. #34079 (@WestLangley) - AnimationObjectGroup - Fix stale inde"
+        ]
+      ],
+      "sources": [
+        [
+          "Three.js Releases",
+          "https://github.com/mrdoob/three.js/releases/tag/r186"
+        ]
+      ],
+      "tags": [
+        "引擎与交互"
+      ],
+      "firstSeenAt": "2026-09-10T12:53:15.811892Z"
     },
     {
       "id": "b45dc46bb558ab30631d",
@@ -1822,7 +1960,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "a7c1e5fcf9af05021743",
@@ -1892,7 +2030,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "cca8d225a3520ac4af7c",
@@ -2032,42 +2170,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
-    },
-    {
-      "id": "06efcedcb2a9131cd463",
-      "url": "https://github.com/mrdoob/three.js/releases/tag/r186",
-      "title": "r186",
-      "excerpt": "https://github.com/mrdoob/three.js/wiki/Migration-Guide#185--186 https://github.com/mrdoob/three.js/milestone/99?closed=1 - Global - Add linting for tsl/. #34488 (@ycw) - Clean up. #34499 (@Mugen87) - AnimationObjectGroup - Fix stale index bookkeeping in uncache() and unsubscribe",
-      "publishedAt": "2026-09-08T19:16:16Z",
-      "sourceId": "three",
-      "sourceName": "Three.js Releases",
-      "lane": "news",
-      "category": "引擎与交互",
-      "author": "Three.js Releases",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-09-08T19:16:16Z",
-      "status": "来源更新",
-      "type": "原始来源动态",
-      "summary": "https://github.com/mrdoob/three.js/wiki/Migration-Guide#185--186 https://github.com/mrdoob/three.js/milestone/99?closed=1 - Global - Add linting for tsl/. #34488 (@ycw) - Clean up. #34499 (@Mugen87) - AnimationObjectGroup - Fix stale index bookkeeping in uncache() and unsubscribe",
-      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
-      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
-      "evidence": [
-        [
-          "来源摘要 · 非全文核验",
-          "https://github.com/mrdoob/three.js/wiki/Migration-Guide#185--186 https://github.com/mrdoob/three.js/milestone/99?closed=1 - Global - Add linting for tsl/. #34488 (@ycw) - Clean up. #34499 (@Mugen87) - AnimationObjectGroup - Fix stale index bookkeeping in uncache() and unsubscribe"
-        ]
-      ],
-      "sources": [
-        [
-          "Three.js Releases",
-          "https://github.com/mrdoob/three.js/releases/tag/r186"
-        ]
-      ],
-      "tags": [
-        "引擎与交互"
-      ],
-      "firstSeenAt": "2026-09-10T12:53:15.811892Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "347a8c40e3843b25bd72",
@@ -2872,7 +2975,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "1fb98e79b8bb63e33ac0",
@@ -3047,7 +3150,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "e4486c8d915c1568bf3a",
@@ -3152,7 +3255,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "6bc34921968f198708e5",
@@ -3327,7 +3430,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "a62d06c67d0e081e82c0",
@@ -3467,7 +3570,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "4fd1cfc7f027905a5f0d",
@@ -3502,7 +3605,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "ec0ee9eea2fe028cc001",
@@ -3572,7 +3675,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "5b552c73bf5a9f75f2ce",
@@ -3642,7 +3745,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "cf578747dbf24dd9634c",
@@ -3677,7 +3780,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "b7ce352ba9ff4eb0f09d",
@@ -3782,7 +3885,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "c85f6dffe439bc798784",
@@ -3817,7 +3920,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "b288b4a17cb64e3e9174",
@@ -3887,7 +3990,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "1cad412c536faf22fd59",
@@ -3992,7 +4095,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "7e2238449fe00d72b061",
@@ -4347,20 +4450,6 @@
   ],
   "caseCandidates": [
     {
-      "id": "375250b24883ad80b222",
-      "url": "https://www.youtube.com/watch?v=1YVJjL1kBEg",
-      "title": "I Built an AI Assistant for Blender 3D. Is It Any Good? | Ft. Khaos Add-on",
-      "excerpt": "What if you could just tell Blender what kind of explosion you want and have it build the setup for you? KHAOS for Blender: https://superhivemarket.com/products/khaos-ultimate-explosion-simulator I've been experimenting with integrating an AI assistant directly into our KHAOS Ble",
-      "publishedAt": "2026-12-21T03:36:31Z",
-      "sourceId": "lightarchitect",
-      "sourceName": "LightArchitect 原视频",
-      "lane": "cases",
-      "category": "实拍与特效",
-      "author": "LightArchitect",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
-    },
-    {
       "id": "d7da4deb63abe405d424",
       "url": "https://www.youtube.com/watch?v=cnurhHUqxd0",
       "title": "MiniMax H3 Multi-Character Swap in ComfyUI (FREE Tutorial)",
@@ -4372,77 +4461,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
-    },
-    {
-      "id": "f5eaac4bc9a5206eac21",
-      "url": "https://www.youtube.com/shorts/oROrfz_KaCw",
-      "title": "Building a City in Blender from Scratch (Timelapse) | ft. CityBuilder3d Add-on #blender3d #b3d",
-      "excerpt": "What does it take to build an entire city in Blender? Get CityBuilder3D: https://superhivemarket.com/products/citybuilder-3d In this timelapse, we're creating a detailed urban environment using the **CityBuilder3D add-on for Blender. Building convincing cities and environments is",
-      "publishedAt": "2026-12-13T21:25:16Z",
-      "sourceId": "lightarchitect",
-      "sourceName": "LightArchitect 原视频",
-      "lane": "cases",
-      "category": "实拍与特效",
-      "author": "LightArchitect",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
-    },
-    {
-      "id": "a03aca236962afaee4b1",
-      "url": "https://www.youtube.com/watch?v=9fj0sNp9c0c",
-      "title": "Blender Eevee - Real-Time Atmospheric Compositing | ft. CityBuilder3d Add-on",
-      "excerpt": "Did you know you can preview your Blender compositing effects in real time using Eevee? Get CityBuilder3D: https://superhivemarket.com/products/citybuilder-3d In this quick tip, we're using the Mist Pass in Blender to add atmospheric depth to a procedural city built with our City",
-      "publishedAt": "2026-12-11T20:36:09Z",
-      "sourceId": "lightarchitect",
-      "sourceName": "LightArchitect 原视频",
-      "lane": "cases",
-      "category": "实拍与特效",
-      "author": "LightArchitect",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
-    },
-    {
-      "id": "4f2f055fd6c1a0cad46c",
-      "url": "https://www.youtube.com/shorts/g7zCFsPxQ-Y",
-      "title": "I Created a Nuclear Explosion in Blender... Then Put It in Real Footage!",
-      "excerpt": "Creating a realistic nuclear explosion in Blender 3D and compositing it into live-action footage. CGI explosions are one of the most challenging and interesting areas of visual effects. From massive nuclear blasts and mushroom clouds to fireballs, shockwaves, rolling volumetric s",
-      "publishedAt": "2026-12-10T22:28:51Z",
-      "sourceId": "lightarchitect",
-      "sourceName": "LightArchitect 原视频",
-      "lane": "cases",
-      "category": "实拍与特效",
-      "author": "LightArchitect",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
-    },
-    {
-      "id": "495d5ccaba84df601a2d",
-      "url": "https://www.youtube.com/watch?v=6HeEqKp0Q6I",
-      "title": "See FIRE Through SMOKE in Blender! FREE KHAOS Pyro Shader",
-      "excerpt": "FREE KHAOS FireNova + Pyro Shader for Blender: https://superhivemarket.com/products/khaos-fire-shader-fire-shading-simplified KHAOS Explosion & Destruction Add-on: https://superhivemarket.com/products/khaos-ultimate-explosion-simulator Want better-looking fire and smoke in Blende",
-      "publishedAt": "2026-12-10T19:35:40Z",
-      "sourceId": "lightarchitect",
-      "sourceName": "LightArchitect 原视频",
-      "lane": "cases",
-      "category": "实拍与特效",
-      "author": "LightArchitect",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
-    },
-    {
-      "id": "8ab7cfd5c946c2155059",
-      "url": "https://www.youtube.com/watch?v=5QB1_e_xwiY",
-      "title": "How to Make a NUCLEAR EXPLOSION in Blender 3D | Khaos Add-on",
-      "excerpt": "KHAOS Detonator X on Superhive: https://superhivemarket.com/products/khaos-ultimate-explosion-simulator ANATOMY OF A NUKE IN BLENDER 3D How do you build a massive nuclear-style explosion in Blender? In this VFX breakdown, we're taking a closer look at how I create large-scale exp",
-      "publishedAt": "2026-12-09T07:53:55Z",
-      "sourceId": "lightarchitect",
-      "sourceName": "LightArchitect 原视频",
-      "lane": "cases",
-      "category": "实拍与特效",
-      "author": "LightArchitect",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "97df827a4ba8ed17a9a0",
@@ -4456,7 +4475,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "12f608d8469c12954092",
@@ -4470,133 +4489,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
-    },
-    {
-      "id": "34c4c10795b1a4ef12cb",
-      "url": "https://www.youtube.com/shorts/AOllHlRXkC4",
-      "title": "Custom Buildings for Blender 3d | Citybuilder3d Add-on Demo #blender3d #b3d",
-      "excerpt": "CityBuilder3D Reforged is here, and city creation just got a whole lot more powerful. Build entire urban environments procedurally, generate custom city blocks, and take control of everything from building placement to materials and weathering. With over 115+ buildings and urban ",
-      "publishedAt": "2026-12-08T04:43:34Z",
-      "sourceId": "lightarchitect",
-      "sourceName": "LightArchitect 原视频",
-      "lane": "cases",
-      "category": "实拍与特效",
-      "author": "LightArchitect",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
-    },
-    {
-      "id": "40707dde93ef21ebf018",
-      "url": "https://www.youtube.com/shorts/Qjq4rzveNEU",
-      "title": "Blender 3D GPU Explosions Just Got FASTER! | KHAOS Detonator X #blender3d #b3d",
-      "excerpt": "Destroying objects in Blender has never been easier. KHAOS brings powerful destruction and GPU-powered explosion simulations directly into your Blender workflow. With the new KHAOS Detonator X update, you can fracture objects, create realistic rigid body destruction, simulate mas",
-      "publishedAt": "2026-12-07T19:29:16Z",
-      "sourceId": "lightarchitect",
-      "sourceName": "LightArchitect 原视频",
-      "lane": "cases",
-      "category": "实拍与特效",
-      "author": "LightArchitect",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
-    },
-    {
-      "id": "12fdcd39d4ffa283020f",
-      "url": "https://www.youtube.com/watch?v=6l1e7vE5Z7A",
-      "title": "Stop Blender 3d Destruction From Falling Apart Too Early! | KHAOS Add-on Quicktip",
-      "excerpt": "KHAOS Detonator X on Superhive: https://superhivemarket.com/products/khaos-ultimate-explosion-simulator Want more control over rigid body destruction in Blender 3D? In this quick tutorial, we're looking at how to constrain, customize, and control fractured objects using KHAOS Det",
-      "publishedAt": "2026-12-06T22:05:41Z",
-      "sourceId": "lightarchitect",
-      "sourceName": "LightArchitect 原视频",
-      "lane": "cases",
-      "category": "实拍与特效",
-      "author": "LightArchitect",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
-    },
-    {
-      "id": "bc4fd511f1ae8ba7ce66",
-      "url": "https://www.youtube.com/shorts/rO1kjI_Xa0k",
-      "title": "Blender Rigid Body Destruction with Explosion Emitters | Ft. Khaos Add-on #blender3d #b3d",
-      "excerpt": "Destroying 3D objects in Blender has never been easier than it is now with the KHAOS add-on! With the new KHAOS Detonator X update, you can fracture objects, set up rigid body destruction, create explosive impacts, and watch your geometry break apart with realistic physics. New f",
-      "publishedAt": "2026-12-06T19:23:55Z",
-      "sourceId": "lightarchitect",
-      "sourceName": "LightArchitect 原视频",
-      "lane": "cases",
-      "category": "实拍与特效",
-      "author": "LightArchitect",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
-    },
-    {
-      "id": "9ed40998638c7f974b30",
-      "url": "https://www.youtube.com/watch?v=ycdToEvsyNk",
-      "title": "Build Entire Procedural Cities in Blender! | CityBuilder3d installation and Demo!",
-      "excerpt": "Hey everyone! CityBuilder3D has received a massive upgrade, introducing a completely redesigned workflow and powerful new procedural tools! CityBuilder3d on Superhive: https://superhivemarket.com/products/citybuilder-3d Learn how to install CityBuilder3D Reforged for Blender and ",
-      "publishedAt": "2026-12-06T00:56:48Z",
-      "sourceId": "lightarchitect",
-      "sourceName": "LightArchitect 原视频",
-      "lane": "cases",
-      "category": "实拍与特效",
-      "author": "LightArchitect",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
-    },
-    {
-      "id": "0993dabbe7100f963212",
-      "url": "https://www.youtube.com/shorts/sZCd8q7Cl2s",
-      "title": "Build Cities in Blender!? | CityBuilder3d Reforged Add-on! #blender3d #b3d #blender #vfx",
-      "excerpt": "CityBuilder3d on Superhive: https://superhivemarket.com/products/citybuilder-3d WHAT'S NEW IN CITYBUILDER3D REFORGED? CityBuilder3D has received a massive upgrade, introducing a completely redesigned workflow and powerful new procedural tools. PROCEDURAL CITY GENERATION - Generat",
-      "publishedAt": "2026-12-05T20:09:32Z",
-      "sourceId": "lightarchitect",
-      "sourceName": "LightArchitect 原视频",
-      "lane": "cases",
-      "category": "实拍与特效",
-      "author": "LightArchitect",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
-    },
-    {
-      "id": "a16088df47ce1f896d88",
-      "url": "https://www.youtube.com/shorts/R3vtJridtuA",
-      "title": "Procedural Cities in Blender! | ft. CityBuilder3D Add-on! #blender3d #b3d",
-      "excerpt": "Building a believable city in Blender doesn't have to mean placing hundreds of buildings by hand. CityBuilder 3D Reforged is now procedural! Build entire city layouts and blocks from scratch, customize your buildings, and control everything from shaders to weather effects. What's",
-      "publishedAt": "2026-12-04T22:06:11Z",
-      "sourceId": "lightarchitect",
-      "sourceName": "LightArchitect 原视频",
-      "lane": "cases",
-      "category": "实拍与特效",
-      "author": "LightArchitect",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
-    },
-    {
-      "id": "b18970a941e07514c894",
-      "url": "https://www.youtube.com/watch?v=0J2qT_VLbeM",
-      "title": "How to Destroy a Bridge in Blender 3D! | KHAOS Detonator X",
-      "excerpt": "KHAOS Detonator X on Superhive: https://superhivemarket.com/products/khaos-ultimate-explosion-simulator In this Blender 3D tutorial, we're destroying an entire bridge using KHAOS Detonator X, our explosion and destruction add-on for Blender. I'll walk you through the process of c",
-      "publishedAt": "2026-12-04T09:35:04Z",
-      "sourceId": "lightarchitect",
-      "sourceName": "LightArchitect 原视频",
-      "lane": "cases",
-      "category": "实拍与特效",
-      "author": "LightArchitect",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
-    },
-    {
-      "id": "2a2dbbc5952b4b749747",
-      "url": "https://www.youtube.com/shorts/Ut7FpNWNlA4",
-      "title": "Blender Explosion Trail System | ft. Khaos Add-on #b3d #blender3d #vfx",
-      "excerpt": "Control how smoke trails form and follow your effects to add more depth and detail to explosions, impacts, and destruction scenes. KHAOS Detonator X brings a major set of new tools to Blender, including: GPU-powered explosion simulations with improved fluid dynamics New Shockwave",
-      "publishedAt": "2026-12-02T20:14:38Z",
-      "sourceId": "lightarchitect",
-      "sourceName": "LightArchitect 原视频",
-      "lane": "cases",
-      "category": "实拍与特效",
-      "author": "LightArchitect",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "bc3d957c647eb26422bc",
@@ -4610,7 +4503,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "0f69ecb355dda22f9e6c",
@@ -4624,7 +4517,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "61c3a5b0a61c7eb44373",
@@ -4638,7 +4531,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "54df96e23c9a1d1fcd4f",
@@ -4652,7 +4545,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "80f6a584e0073c8bef3b",
@@ -4666,7 +4559,7 @@
       "category": "AI 工作流",
       "author": "MDMZ",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "firstSeenAt": "2026-12-21T05:28:02.502779Z"
+      "firstSeenAt": "2026-12-22T06:38:33.349103Z"
     },
     {
       "id": "143d0040a196fe573687",
