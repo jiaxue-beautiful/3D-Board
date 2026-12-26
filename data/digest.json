@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-25T05:53:10.304800Z",
-  "windowStart": "2026-12-24T05:53:10.304800Z",
-  "windowEnd": "2026-12-25T05:53:10.304800Z",
+  "checkedAt": "2026-12-26T05:45:27.259948Z",
+  "windowStart": "2026-12-25T05:45:27.259948Z",
+  "windowEnd": "2026-12-26T05:45:27.259948Z",
   "news": [
     {
       "id": "a7c1e5fcf9af05021743",
@@ -493,16 +493,16 @@
       "status": "pending_budget"
     },
     {
-      "id": "09b4b7f5d0520c591167",
-      "status": "insufficient_source"
-    },
-    {
       "id": "437d96fc54546cdf37fb",
       "status": "pending_budget"
     },
     {
       "id": "80d6bc93b2860f04a5d4",
       "status": "pending_budget"
+    },
+    {
+      "id": "09b4b7f5d0520c591167",
+      "status": "insufficient_source"
     }
   ],
   "pending": [
@@ -1460,7 +1460,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "3D Gaussian Splatting (3DGS) enables real-time novel view synthesis with high fidelity, but existing methods commit to a single primitive type uniformly across the scene, paying its representational cost everywhere regardless of whether local content warrants it. We introduce Ada",
       "firstSeenAt": "2026-12-25T05:53:10.304800Z",
-      "checkedAt": "2026-12-25T05:53:10.304800Z",
+      "checkedAt": "2026-12-26T05:45:27.259948Z",
       "sourceDigest": "9a1b0a28d3b751622649a046ecce1377f190b4537455bbda149fc50cbd1211dc",
       "contentStatus": "source_only"
     },
@@ -1477,7 +1477,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "Accurate prediction of 3D deformable-object collision dynamics is important for robotic interaction, world model, and a broad range of engineering simulation problems. Numerical methods are accurate but become increasingly inefficient as the number of interacting objects grows. L",
       "firstSeenAt": "2026-12-25T05:53:10.304800Z",
-      "checkedAt": "2026-12-25T05:53:10.304800Z",
+      "checkedAt": "2026-12-26T05:45:27.259948Z",
       "sourceDigest": "6f519af32d6633faba11e34661f1963702eec836b6274fedcd47803ed82c15cf",
       "contentStatus": "source_only"
     },
@@ -1494,7 +1494,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "We present a novel generative model that synthesizes photorealistic, biophysically plausible faces by capturing the intricate relationships between facial geometry and biophysical attributes. Our approach models facial appearance in a biophysically grounded manner, allowing for t",
       "firstSeenAt": "2026-12-25T05:53:10.304800Z",
-      "checkedAt": "2026-12-25T05:53:10.304800Z",
+      "checkedAt": "2026-12-26T05:45:27.259948Z",
       "sourceDigest": "418e203bc3b6e79b0fe0567663006b9cee288d93d581ac1bedb5ace553446a82",
       "contentStatus": "source_only"
     },
@@ -1511,7 +1511,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "Wildlife footage offers diverse examples of natural quadruped movement that can serve as reference for character animation. However, recovering 3D quadruped motion in a gravity-aligned world frame from monocular video remains challenging and underconstrained. Unlike human motion ",
       "firstSeenAt": "2026-12-25T05:53:10.304800Z",
-      "checkedAt": "2026-12-25T05:53:10.304800Z",
+      "checkedAt": "2026-12-26T05:45:27.259948Z",
       "sourceDigest": "d5a1afd3f40509c1def6bf210e2ed6d26c63a3f0d4ba74ab300e091e4cf9b149",
       "contentStatus": "source_only"
     },
@@ -1528,7 +1528,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "Recent advances in 3D generation have enabled high-quality object synthesis, yet most generated assets remain static, limiting their use in physical simulation and embodied learning. A simulation-ready articulated asset must specify not only its geometry and appearance, but also ",
       "firstSeenAt": "2026-12-25T05:53:10.304800Z",
-      "checkedAt": "2026-12-25T05:53:10.304800Z",
+      "checkedAt": "2026-12-26T05:45:27.259948Z",
       "sourceDigest": "5d86814cb181a7608fc02cfd0f9dbc33ae0fe1ef7764e0cf022064a74607d8dd",
       "contentStatus": "source_only"
     },
@@ -1545,7 +1545,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "Densification decides where the primitives of a radiance field are spent, yet 3D Gaussian Splatting (3DGS) still places them by heuristics on existing primitives. Error maps show where a reconstruction is wrong, but not at what depth along the pixel rays. Computed tomography (CT)",
       "firstSeenAt": "2026-12-24T05:57:20.896117Z",
-      "checkedAt": "2026-12-25T05:53:10.304800Z",
+      "checkedAt": "2026-12-26T05:45:27.259948Z",
       "sourceDigest": "c9e8c8febe697115e6d300c930acae417d35cf369d17ec7b4659d5c151dae85f",
       "contentStatus": "source_only"
     },
@@ -1562,7 +1562,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "Reconstructing transparent objects from posed images is challenging because refraction violates straight-line multi-view consistency. Even everyday objects, like a glass of white wine, can be complex, due to strong refraction, multiple transparent materials, and tinting. Here, in",
       "firstSeenAt": "2026-12-24T05:57:20.896117Z",
-      "checkedAt": "2026-12-25T05:53:10.304800Z",
+      "checkedAt": "2026-12-26T05:45:27.259948Z",
       "sourceDigest": "931c318fbac867eeb918e5ce1165c7bc882070d804e6c646e9a51781b569526b",
       "contentStatus": "source_only"
     },
@@ -1579,7 +1579,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "Diffusion transformers enable detailed 3D and video generation, but long token sequences make dense attention a major inference bottleneck. Training-free sparse attention reduces computation by retaining selected interactions, yet existing methods face a tradeoff between selectio",
       "firstSeenAt": "2026-12-24T05:57:20.896117Z",
-      "checkedAt": "2026-12-25T05:53:10.304800Z",
+      "checkedAt": "2026-12-26T05:45:27.259948Z",
       "sourceDigest": "d8647c1ad70b930cdd79a8b166e5fe6a65c37c458126bd3dc0c05490ad9cf49e",
       "contentStatus": "source_only"
     },
@@ -1596,7 +1596,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "It’s been a little over a week since the release of Godot 4.8, and the reception so far has been incredible! Our team has harnessed that energy and pooled it into making sure Godot 4.9 development starts off strong. However, the nature of when 4.8 released put a prospective snaps",
       "firstSeenAt": "2026-12-24T05:57:20.896117Z",
-      "checkedAt": "2026-12-25T05:53:10.304800Z",
+      "checkedAt": "2026-12-26T05:45:27.259948Z",
       "sourceDigest": "ceb65cc0bfa2951576f2a5f13eb67b0d62bd3664ad730d5a037c22c946e13744",
       "contentStatus": "source_only"
     },
@@ -1613,7 +1613,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "3D Gaussian Splatting (3DGS) has become a widely adopted framework for novel view synthesis, offering real-time rendering with high reconstruction quality. However, a single set of Gaussians often leaves residual errors in view-dependent appearance, fine details, and the global b",
       "firstSeenAt": "2026-12-24T05:57:20.896117Z",
-      "checkedAt": "2026-12-25T05:53:10.304800Z",
+      "checkedAt": "2026-12-26T05:45:27.259948Z",
       "sourceDigest": "86fbac4e0ecbde224ce27d42386647cb8f408f5692499b393967a0148d6b0052",
       "contentStatus": "source_only"
     },
@@ -1630,7 +1630,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "Millimeter-wave radar sees through adverse weather that breaks cameras and LiDAR, but forward-facing deployments view a scene from few angles, record sparse specular returns and cannot resolve geometry. Rotating radar apertures instead record hundreds of 360-degree views. Existin",
       "firstSeenAt": "2026-12-23T05:53:40.240933Z",
-      "checkedAt": "2026-12-25T05:53:10.304800Z",
+      "checkedAt": "2026-12-26T05:45:27.259948Z",
       "sourceDigest": "2cb03ea490f554d37cb667a4e69065f0e4c376795b0aefb9ea6efeae595e90c4",
       "contentStatus": "source_only"
     },
@@ -1647,7 +1647,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "Millions of people worldwide have lost an eye and need a prosthesis to participate in society. While the manufacturing of these prostheses is traditionally a manual process, automated digital production processes using additive manufacturing have recently emerged. These processes",
       "firstSeenAt": "2026-12-23T05:53:40.240933Z",
-      "checkedAt": "2026-12-25T05:53:10.304800Z",
+      "checkedAt": "2026-12-26T05:45:27.259948Z",
       "sourceDigest": "2a34f8f95f88852b5ee1eea4828c116a4fcdea4a6dbd67eca0495bcfe7988ce8",
       "contentStatus": "source_only"
     },
@@ -1664,7 +1664,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "We present BioSET, a set-based visual analytics approach for exploring and analyzing terabyte-scale biological multi-volume tissue data at cellular resolution. Advances in 3D immunofluorescence microscopy enable detailed observation of protein biomarkers that reflect cellular fun",
       "firstSeenAt": "2026-12-23T05:53:40.240933Z",
-      "checkedAt": "2026-12-25T05:53:10.304800Z",
+      "checkedAt": "2026-12-26T05:45:27.259948Z",
       "sourceDigest": "5e6a3dba00d9f03cf9e24abc6ee8711a2ad877cf7abc36f01b5daf5b361c4c89",
       "contentStatus": "source_only"
     },
@@ -1681,7 +1681,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "Cutting deformable objects is common in daily life, but the resulting displacement discontinuities pose significant challenges for reduced-order simulation. We introduce NeuralCut, a novel data-free learning framework for reduced-order cut simulation of deformable 3D objects. Neu",
       "firstSeenAt": "2026-12-23T05:53:40.240933Z",
-      "checkedAt": "2026-12-25T05:53:10.304800Z",
+      "checkedAt": "2026-12-26T05:45:27.259948Z",
       "sourceDigest": "092e809824a9fca1b8b2bb1371aaa1dcda8b8d4a144cac1b884daf8943162f2a",
       "contentStatus": "source_only"
     },
@@ -1698,7 +1698,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "https://github.com/mrdoob/three.js/wiki/Migration-Guide#187--188 https://github.com/mrdoob/three.js/milestone/101?closed=1 - AnimationMixer - Improve `setTime()`. #35937 (@Mugen87) - Use Map for internal caches. #36032 (@mrdoob) - AnimationUtils - Fix additive cubic quaternion ta",
       "firstSeenAt": "2026-12-22T06:38:33.349103Z",
-      "checkedAt": "2026-12-25T05:53:10.304800Z",
+      "checkedAt": "2026-12-26T05:45:27.259948Z",
       "sourceDigest": "43c18cc7c07e7ddf76e61f7e182e69af89830ed4819229f913e9e30feeb39c0b",
       "contentStatus": "source_only"
     },
@@ -1715,7 +1715,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "Coding agents create editable animations via iterative code-render-inspect loops, yet sustaining coherent structural, causal, and cross-modal relations over time remains challenging. We introduce FrontierAnimation, the first comprehensive animation generation benchmark tailored t",
       "firstSeenAt": "2026-12-22T06:38:33.349103Z",
-      "checkedAt": "2026-12-25T05:53:10.304800Z",
+      "checkedAt": "2026-12-26T05:45:27.259948Z",
       "sourceDigest": "fac2ca45c4ec70eedcb02b9a428c4bb24d8ecafab8a22dc13e4bbe3ef54540ac",
       "contentStatus": "source_only"
     },
@@ -1732,7 +1732,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "Realistic 3D world simulation is essential for scalable, closed-loop robot learning. We present Caladan, a multimodal 3D world generator which unifies 3D generation and native sensor rendering in unbounded environments. Caladan generates a coarse scene representation composed of ",
       "firstSeenAt": "2026-12-22T06:38:33.349103Z",
-      "checkedAt": "2026-12-25T05:53:10.304800Z",
+      "checkedAt": "2026-12-26T05:45:27.259948Z",
       "sourceDigest": "8f3bf68d9e9e3d3c26af6b772f7464188e48fa4b161d785f6157d62d85ba1645",
       "contentStatus": "source_only"
     },
@@ -1749,7 +1749,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "Affine transformations of three-dimensional volumes, comprising rotations, shears, scalings, and translations, typically require resampling, which introduces interpolation errors and cumulative blurring. We present a method for realizing such transformations with near-perfect acc",
       "firstSeenAt": "2026-12-22T06:38:33.349103Z",
-      "checkedAt": "2026-12-25T05:53:10.304800Z",
+      "checkedAt": "2026-12-26T05:45:27.259948Z",
       "sourceDigest": "9818021677d109835cc23d41c1ec971a0edca06f7501b1a735fda5607f6b42ca",
       "contentStatus": "source_only"
     },
@@ -1766,7 +1766,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "Capturing view- and time-dependent appearance with explicit Gaussian models can be costly when every primitive receives a full angular-temporal basis. Gaussians contribute unequally to rendered images, and their needs for directional and temporal variation differ. Uniform allocat",
       "firstSeenAt": "2026-12-21T05:28:02.502779Z",
-      "checkedAt": "2026-12-25T05:53:10.304800Z",
+      "checkedAt": "2026-12-26T05:45:27.259948Z",
       "sourceDigest": "9af27665dac9956ea2bb1ba1e1628b1e056d72cf1cbaabe3d6b9da6acbca3f6a",
       "contentStatus": "source_only"
     },
@@ -1783,7 +1783,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "Modeling an evolving scene from sparse views is inherently under-constrained: differences across views may arise from changes in viewpoint, geometry, or appearance, while unobserved regions and temporal gaps admit many plausible worlds. The core difficulty is disentangling what c",
       "firstSeenAt": "2026-12-21T05:28:02.502779Z",
-      "checkedAt": "2026-12-25T05:53:10.304800Z",
+      "checkedAt": "2026-12-26T05:45:27.259948Z",
       "sourceDigest": "d6703d3d414b38db3c3fdd30522284a8b66429f27b1f5cc0a42d62f5cd845da3",
       "contentStatus": "source_only"
     },
@@ -1800,7 +1800,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "3D Gaussian Splatting (3DGS) renders photorealistic scenes in real time, yet per-scene training remains a bottleneck for interactive reconstruction. We present InstantGS, a system that enables subsecond training without pretrained reconstruction models through a coordinated redes",
       "firstSeenAt": "2026-12-21T05:28:02.502779Z",
-      "checkedAt": "2026-12-25T05:53:10.304800Z",
+      "checkedAt": "2026-12-26T05:45:27.259948Z",
       "sourceDigest": "5edf05af0a1bde9ccee84729d31a78d0a04435f9f1434da55beeb69cdd2e5743",
       "contentStatus": "source_only"
     },
@@ -1817,7 +1817,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "We propose SceneRoll, a Diffusion Forcing model for unbounded indoor 3D Gaussian scene generation. Existing methods for large-scale 3D scene generation generate scenes by conditioning each new window on previously generated content that remains fixed. Errors in earlier windows th",
       "firstSeenAt": "2026-12-18T05:12:30.288918Z",
-      "checkedAt": "2026-12-25T05:53:10.304800Z",
+      "checkedAt": "2026-12-26T05:45:27.259948Z",
       "sourceDigest": "5affcd83a2c8f8c8281106566a19483c75ba2fd5fa5e2dc65dd7c65c5c1f0824",
       "contentStatus": "source_only"
     },
@@ -1868,7 +1868,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "2D storyboarding relies on how quickly individual drawings can be produced. However, the process soon becomes tedious because so many drawings are needed, for example to show different camera angles even when the background stays the same. 3D storyboarding solves some of these is",
       "firstSeenAt": "2026-12-18T05:12:30.288918Z",
-      "checkedAt": "2026-12-25T05:53:10.304800Z",
+      "checkedAt": "2026-12-26T05:45:27.259948Z",
       "sourceDigest": "d95245d4f55cf6312edb53c3a4269a9706139e2908f93d049dc4a00f687ac94c",
       "contentStatus": "source_only"
     },
@@ -2191,7 +2191,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "For the 100th edition of Godot Wild Jam, the creator of the jam, Kati Baker, gives us insights into the history and the jam itself. Godot Wild Jam began from one small question, “What if there was a game jam for just Godot that happened a lot?” and here we are 8 years later. We a",
       "firstSeenAt": "2026-12-12T14:43:45.598663Z",
-      "checkedAt": "2026-12-25T05:53:10.304800Z",
+      "checkedAt": "2026-12-26T05:45:27.259948Z",
       "sourceDigest": "8e5228cdb7ca42a796a88da702b6cd53381735b4eee205c6a58d99e34711dfbc",
       "contentStatus": "source_only"
     },
@@ -2259,7 +2259,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "The standardization of physically based rendering (PBR) brought big improvements across the whole CG landscape. It’s much easier to achieve photorealistic results, share assets between different renderers, and rely on common concepts and workflows that 3D artists everywhere under",
       "firstSeenAt": "2026-12-11T14:57:31.558530Z",
-      "checkedAt": "2026-12-25T05:53:10.304800Z",
+      "checkedAt": "2026-12-26T05:45:27.259948Z",
       "sourceDigest": "def772f56e0682cd2ce16c5a8dba0c72648276252f9e5ee4c876a77beca7bf3e",
       "contentStatus": "source_only"
     },
@@ -2548,7 +2548,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "To everyone who participated in the Godot 4.8 release candidate stages: thank you! We avoided overlooking a handful of critical regressions due to the amount of testing those builds received. While we’re confident in the state of the engine as it currently stands, we’re providing",
       "firstSeenAt": "2026-12-09T11:11:35.683738Z",
-      "checkedAt": "2026-12-25T05:53:10.304800Z",
+      "checkedAt": "2026-12-26T05:45:27.259948Z",
       "sourceDigest": "90b068f1cd03bd19b1b2540bedd60e5084067d5a61e9c782792a49fc14e3db18",
       "contentStatus": "source_only"
     },
@@ -2939,7 +2939,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "Last Friday saw the release of Godot 4.8’s first Release Candidate build. As a reminder: RC builds are when we believe the engine has stabilized and is ready for release, so it’s the last chance to report critical regressions before the stable version drops. In that time, we were",
       "firstSeenAt": "2026-12-05T07:37:23.518437Z",
-      "checkedAt": "2026-12-25T05:53:10.304800Z",
+      "checkedAt": "2026-12-26T05:45:27.259948Z",
       "sourceDigest": "fce022808a8c89acbae4972213de0c4f56fc68a4c25195fcda06da4c18cab91c",
       "contentStatus": "source_only"
     },
@@ -2956,7 +2956,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "The Godot Foundation and W4 Games are pleased to announce that W4 Games has donated its commercial console porting technology to the Foundation. This major contribution will allow the Godot Foundation to make console porting tools available free of charge to authorized developers",
       "firstSeenAt": "2026-12-05T07:37:23.518437Z",
-      "checkedAt": "2026-12-25T05:53:10.304800Z",
+      "checkedAt": "2026-12-26T05:45:27.259948Z",
       "sourceDigest": "4e4d84e27211da3f9e7c63147913f4f890e95b60f9256e537530bdb0e414bb52",
       "contentStatus": "source_only"
     },
@@ -3160,7 +3160,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "Starting with Godot 4.8, projects built with Godot’s XR platform run natively on Apple Vision Pro (both M2 and M5). Whether you are porting an existing project or starting a new one, you can make the most of Apple Vision Pro with Godot. Immersive games Godot XR projects that use ",
       "firstSeenAt": "2026-12-02T21:35:46.627204Z",
-      "checkedAt": "2026-12-25T05:53:10.304800Z",
+      "checkedAt": "2026-12-26T05:45:27.259948Z",
       "sourceDigest": "c25e9de2b9f2dabafb718c4bb012c7fa768a18c7add82460b1a5671fbbe237f6",
       "contentStatus": "source_only"
     },
@@ -3415,7 +3415,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "To all of our users in the States, we hope everyone had a wonderful Thanksgiving! There’s a lot to be thankful for in our community, and narrowing it down to only a single highlight or area would be a fools errand. Instead, let us express our thanks with something that everyone c",
       "firstSeenAt": "2026-11-28T07:40:27.025369Z",
-      "checkedAt": "2026-12-25T05:53:10.304800Z",
+      "checkedAt": "2026-12-26T05:45:27.259948Z",
       "sourceDigest": "46716104f33e73619bc610919833e71f62fdf2dcf4ecf3e8cfb9f2d172a60fc3",
       "contentStatus": "source_only"
     },
@@ -3568,7 +3568,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "Not even a full week after 4.8 beta 4 , our team has already resolved all remaining release blockers! While there’s a very real temptation on our end to jump straight into the Release Candidate stage, we wanted to play things as safe as possible by getting out one last beta snaps",
       "firstSeenAt": "2026-11-25T08:24:17.182220Z",
-      "checkedAt": "2026-12-25T05:53:10.304800Z",
+      "checkedAt": "2026-12-26T05:45:27.259948Z",
       "sourceDigest": "64910a14cd8011cdb21a1b6671370b28f1e0be4ebeb105fb7d9a357321c262b5",
       "contentStatus": "source_only"
     },
@@ -3840,7 +3840,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "The Godot 2026 showreel is out! We’re so grateful for every submission, vote, and support from our community. This year we had 422 submissions which is a new record. To deal with the increased amount of entries, next year we’ll do a first pass and disqualify the entries that don’",
       "firstSeenAt": "2026-11-20T07:06:46.164040Z",
-      "checkedAt": "2026-12-25T05:53:10.304800Z",
+      "checkedAt": "2026-12-26T05:45:27.259948Z",
       "sourceDigest": "5f1589459e14c50c5e7d5c13f376575b821a9fb27370ac7fea853530fb6ab70d",
       "contentStatus": "source_only"
     },
@@ -3925,7 +3925,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "In 2025, Blender HQ organized a workshop to kick off the tablet project in Blender. Now that the project has reached a new stage, we wanted to revisit the previous discussions and propose a fresh plan of action. To do this, we hosted a week-long workshop in Amsterdam this October",
       "firstSeenAt": "2026-11-19T07:17:40.458642Z",
-      "checkedAt": "2026-12-25T05:53:10.304800Z",
+      "checkedAt": "2026-12-26T05:45:27.259948Z",
       "sourceDigest": "b7b48c301cdc30102a708879e7f958bb697603b88b9732914c7ef70fccf96610",
       "contentStatus": "source_only"
     },
@@ -3942,7 +3942,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "It’s only been a little over a week since our previous development snapshot, 4.8 beta 3 , and in that time we’ve already worked through the majority of remaining release blockers! What that means is that this will be one of the last beta snapshots of the 4.8 cycle—potentially eve",
       "firstSeenAt": "2026-11-19T07:17:40.458642Z",
-      "checkedAt": "2026-12-25T05:53:10.304800Z",
+      "checkedAt": "2026-12-26T05:45:27.259948Z",
       "sourceDigest": "d96623da51a3d5d6062204645d088625f4e7e07601ff8bd354ba4eb752664863",
       "contentStatus": "source_only"
     },
@@ -3993,7 +3993,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "We’d like to welcome Manus as a Platinum Sponsor of the Godot Foundation. Their contribution helps keep Godot free, open, and in constant development for everyone, and we truly appreciate it. Here is a message from them: A message from Manus: AI is lowering the technical barriers",
       "firstSeenAt": "2026-11-18T07:20:08.362809Z",
-      "checkedAt": "2026-12-25T05:53:10.304800Z",
+      "checkedAt": "2026-12-26T05:45:27.259948Z",
       "sourceDigest": "249e71d87cd2cec0a3a144e831632fe9d619a0645bcd735d929b3af7780b13b3",
       "contentStatus": "source_only"
     },
@@ -4231,7 +4231,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "Blender’s preferences used to be shared across all projects, and it was up to users and teams to keep related files and resources tidy and organized. Blender 5.3 introduces Project Setup, an opt-in system that lets users define settings, asset libraries and shared variables uniqu",
       "firstSeenAt": "2026-11-14T06:13:50.722158Z",
-      "checkedAt": "2026-12-25T05:53:10.304800Z",
+      "checkedAt": "2026-12-26T05:45:27.259948Z",
       "sourceDigest": "840fac004b10d4d214d9424e62d18f976baa328423f276fb2f3de13e2cc1e2b6",
       "contentStatus": "source_only"
     },
@@ -4299,7 +4299,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "We’re happy to share that JetBrains has renewed its Platinum sponsorship of the Godot Foundation for 2027. JetBrains first joined as a Platinum sponsor in August 2025. Alongside the sponsorship, JetBrains has kept expanding Godot support in JetBrains Rider. Over the past year, Ri",
       "firstSeenAt": "2026-11-11T06:07:10.220116Z",
-      "checkedAt": "2026-12-25T05:53:10.304800Z",
+      "checkedAt": "2026-12-26T05:45:27.259948Z",
       "sourceDigest": "adcb8dc134c5ac013dd3e834ec32116fbd250bafe54e418838bc3e425253e784",
       "contentStatus": "source_only"
     },
@@ -4367,7 +4367,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "Despite much of our team being at GodotFest this past week , there was still a healthy amount of progress made on our handful of remaining release blockers. It’s looking like it won’t be too much longer before we’re ready to transition to the release candidate phase, so now’s the",
       "firstSeenAt": "2026-11-10T07:11:16.219661Z",
-      "checkedAt": "2026-12-25T05:53:10.304800Z",
+      "checkedAt": "2026-12-26T05:45:27.259948Z",
       "sourceDigest": "09c508b59fba14b5a7ea492f572ab8c031c30bc5958e4e509aded9adc8033c3d",
       "contentStatus": "source_only"
     },
@@ -4452,7 +4452,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": ".paul { color: #aa77e2; } .lisa { color: #40b99f; } Today, Paul Mozet (Lead Programmer on Sovereign Tower) and Lisa Garnier (Narrative Design and Technical Artist on Sovereign Tower) from Wild Wits Games tell us about their experience developing their latest Godot game: Sovereign",
       "firstSeenAt": "2026-11-07T05:53:20.673201Z",
-      "checkedAt": "2026-12-25T05:53:10.304800Z",
+      "checkedAt": "2026-12-26T05:45:27.259948Z",
       "sourceDigest": "9b03e5091252b497d84eaa66cb7ed216300095de7946bb5f0f020038bbea11d3",
       "contentStatus": "source_only"
     },
@@ -4588,7 +4588,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "As is tradition by now, on the day before Blender Conference 2026, the Animation & Rigging module held a day-long workshop to discuss how Layered Actions should work in Blender. In this post, we’ll share the outcomes of that workshop. For more context on this topic, visit Animati",
       "firstSeenAt": "2026-11-04T06:10:27.238997Z",
-      "checkedAt": "2026-12-25T05:53:10.304800Z",
+      "checkedAt": "2026-12-26T05:45:27.259948Z",
       "sourceDigest": "95751329ffbe9f41c53679657e760f1354743148957df67c4fef7703787f940d",
       "contentStatus": "source_only"
     },
@@ -4792,7 +4792,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "In Blender 5.3, we are introducing initial support for 3D Gaussian splats! This enables importing, editing, and rendering of fast, high-quality scene captures. A lot of groundwork has been done to integrate 3D Gaussian splats (gsplats) into Blender natively, and we’ll continue to",
       "firstSeenAt": "2026-10-31T05:33:48.516149Z",
-      "checkedAt": "2026-12-25T05:53:10.304800Z",
+      "checkedAt": "2026-12-26T05:45:27.259948Z",
       "sourceDigest": "62ef6192cf32241a9c6f4853070460879e4e5389654315e32aa0d4d7fa7d2c83",
       "contentStatus": "source_only"
     },
@@ -4809,7 +4809,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "https://github.com/mrdoob/three.js/wiki/Migration-Guide#186--187 https://github.com/mrdoob/three.js/milestone/100?closed=1 - Global - Remove code deprecated in r177. #34517 (@linbingquan, @Mugen87) - AnimationUtils - Fix cubic spline additive reference sampling. #34860 (@gjija) -",
       "firstSeenAt": "2026-10-31T05:33:48.516149Z",
-      "checkedAt": "2026-12-25T05:53:10.304800Z",
+      "checkedAt": "2026-12-26T05:45:27.259948Z",
       "sourceDigest": "96aa92903aadc0192b2dbdda05336816705fae950c176d0f441c88ee639a027e",
       "contentStatus": "source_only"
     },
@@ -5234,7 +5234,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "Version 26.11.1",
       "firstSeenAt": "2026-10-22T04:38:02.224965Z",
-      "checkedAt": "2026-12-25T05:53:10.304800Z",
+      "checkedAt": "2026-12-26T05:45:27.259948Z",
       "sourceDigest": "7ba1f7a9d14396cee25a6a943ab0e2e6783a8d997876d64aa7071d019a188f20",
       "contentStatus": "source_only"
     },
@@ -5710,7 +5710,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "What an eventful edition of the Blender Conference we had earlier this September! Over three days, 700+ attendees from more than 50 countries gathered at the Felix Meritis venue to share their passion for creating with Blender, connect and learn from each other. This year, the kn",
       "firstSeenAt": "2026-10-15T04:32:45.408058Z",
-      "checkedAt": "2026-12-25T05:53:10.304800Z",
+      "checkedAt": "2026-12-26T05:45:27.259948Z",
       "sourceDigest": "6554ac9fecab8748770a2ae66c11e1e1ea79dc59c1eabe115075b0af9e488124",
       "contentStatus": "source_only"
     },
@@ -6169,7 +6169,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "As in previous years, we had a Geometry Nodes workshop during the week after the Blender Conference. This post gives a general overview of the topics we discussed. You can also read all the notes we took during the meetings. Also check out the blog posts about previous workshops:",
       "firstSeenAt": "2026-10-06T06:15:36.020525Z",
-      "checkedAt": "2026-12-25T05:53:10.304800Z",
+      "checkedAt": "2026-12-26T05:45:27.259948Z",
       "sourceDigest": "486726307b41f5213c2b4f27d501ccaed3fef25c8dfb808f43d51902a3c1f7c8",
       "contentStatus": "source_only"
     },
@@ -6696,7 +6696,7 @@
       "dateEvidence": "原始订阅条目的发布时间字段",
       "excerpt": "https://github.com/mrdoob/three.js/wiki/Migration-Guide#185--186 https://github.com/mrdoob/three.js/milestone/99?closed=1 - Global - Remove deprecated code. #33886 (@linbingquan) - Improve retroreflection nomenclature. #34079 (@WestLangley) - AnimationObjectGroup - Fix stale inde",
       "firstSeenAt": "2026-09-25T00:32:20.317079Z",
-      "checkedAt": "2026-12-25T05:53:10.304800Z",
+      "checkedAt": "2026-12-26T05:45:27.259948Z",
       "sourceDigest": "ff44554b307d4bbebd31a6b9adc1cf51d602c892191cb51d3e9c9c3ad3ee358d",
       "contentStatus": "source_only"
     },
@@ -7048,16 +7048,10 @@
     }
   ],
   "sourceProcessing": {
-    "checkedAt": "2026-12-25T05:53:10.304800Z",
+    "checkedAt": "2026-12-26T05:45:27.259948Z",
     "status": "updated",
-    "newCount": 5,
-    "newIds": [
-      "80d6bc93b2860f04a5d4",
-      "437d96fc54546cdf37fb",
-      "70888a9ae4a846abfac5",
-      "822ed561d6886f211df9",
-      "f45159d0602cf9ffd73f"
-    ],
+    "newCount": 0,
+    "newIds": [],
     "invalidCount": 1,
     "successfulSources": 7
   },
