@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-31T06:09:26.710818Z",
-  "windowStart": "2026-12-30T06:09:26.710818Z",
-  "windowEnd": "2026-12-31T06:09:26.710818Z",
+  "checkedAt": "2027-01-01T06:44:12.538130Z",
+  "windowStart": "2026-12-31T06:44:12.538130Z",
+  "windowEnd": "2027-01-01T06:44:12.538130Z",
   "mode": "source_metadata",
   "checks": [
     {
@@ -73,78 +73,288 @@
   ],
   "events": [
     {
-      "id": "0cd5eea80123147260d9",
-      "url": "https://arxiv.org/abs/2612.48892v1",
-      "title": "City-Mesh3R-v2: Efficient and High-Quality City-Scale 3D Mesh Reconstruction",
-      "excerpt": "High-fidelity, simulation-ready city-scale 3D mesh reconstruction from multi-view RGB images remains an open challenge due to the scale and geometric complexity of recovering fine-grained urban surfaces solely from 2D image cues. Existing scalable approaches typically adopt hiera",
-      "publishedAt": "2026-12-30T17:12:33Z",
+      "id": "dde405ad1d82508db8b0",
+      "url": "https://arxiv.org/abs/2612.51139v1",
+      "title": "LEGO SAM: Segment Any LEGO Model through Chain of Disassembly",
+      "excerpt": "This paper introduces LEGO SAM, the first 3D segmentation framework for partitioning LEGO models into semantic parts. To start, we formulate LEGO segmentation at atom level with our generalized LEGO-Atomizer to bypass ambiguities in brick-level semantics. We then design a trainin",
+      "publishedAt": "2026-12-31T18:49:35Z",
       "sourceId": "arxiv-3d",
       "sourceName": "arXiv 3D 研究",
       "lane": "news",
       "category": "学术研究",
-      "author": "Sanjana Sinha",
+      "author": "Chi-Wing Fu",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-12-30T17:12:33Z",
+      "date": "2026-12-31T18:49:35Z",
       "status": "来源更新",
       "type": "原始来源动态",
-      "summary": "High-fidelity, simulation-ready city-scale 3D mesh reconstruction from multi-view RGB images remains an open challenge due to the scale and geometric complexity of recovering fine-grained urban surfaces solely from 2D image cues. Existing scalable approaches typically adopt hiera",
+      "summary": "This paper introduces LEGO SAM, the first 3D segmentation framework for partitioning LEGO models into semantic parts. To start, we formulate LEGO segmentation at atom level with our generalized LEGO-Atomizer to bypass ambiguities in brick-level semantics. We then design a trainin",
       "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
       "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
       "evidence": [
         [
           "来源摘要 · 非全文核验",
-          "High-fidelity, simulation-ready city-scale 3D mesh reconstruction from multi-view RGB images remains an open challenge due to the scale and geometric complexity of recovering fine-grained urban surfaces solely from 2D image cues. Existing scalable approaches typically adopt hiera"
+          "This paper introduces LEGO SAM, the first 3D segmentation framework for partitioning LEGO models into semantic parts. To start, we formulate LEGO segmentation at atom level with our generalized LEGO-Atomizer to bypass ambiguities in brick-level semantics. We then design a trainin"
         ]
       ],
       "sources": [
         [
           "arXiv 3D 研究",
-          "https://arxiv.org/abs/2612.48892v1"
+          "https://arxiv.org/abs/2612.51139v1"
         ]
       ],
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
-      "id": "d95fe7c1a81739161ddc",
-      "url": "https://arxiv.org/abs/2612.47900v1",
-      "title": "HighVisc-GS: Physics-Aware Simulation of Highly Viscous Materials with 3D Gaussian Splatting",
-      "excerpt": "3D Gaussian Splatting (3DGS) is moving from static reconstruction toward interactive physical simulation, yet visually realistic results are not physically correct. This gap is particularly evident for high-viscosity materials such as honey and dough, which are common in daily li",
-      "publishedAt": "2026-12-30T07:15:14Z",
+      "id": "178926eacc9c4fe8249f",
+      "url": "https://arxiv.org/abs/2612.51075v1",
+      "title": "CATCH: Conservative Analytic Tile Coverage Hierarchy for Nonlinear 3D Gaussian Splatting",
+      "excerpt": "CATCH (Conservative Analytic Tile Coverage Hierarchy) is a training-free method for deciding which image tiles a 3D Gaussian can reach through nonlinear and rolling-shutter cameras. It replaces 3DGUT's 7-point Unscented Transform (UT) so wide-angle fisheye, telephoto, and moving ",
+      "publishedAt": "2026-12-31T18:24:31Z",
       "sourceId": "arxiv-3d",
       "sourceName": "arXiv 3D 研究",
       "lane": "news",
       "category": "学术研究",
-      "author": "Chenyang Zhu",
+      "author": "Cosmin Bararu",
       "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-12-30T07:15:14Z",
+      "date": "2026-12-31T18:24:31Z",
       "status": "来源更新",
       "type": "原始来源动态",
-      "summary": "3D Gaussian Splatting (3DGS) is moving from static reconstruction toward interactive physical simulation, yet visually realistic results are not physically correct. This gap is particularly evident for high-viscosity materials such as honey and dough, which are common in daily li",
+      "summary": "CATCH (Conservative Analytic Tile Coverage Hierarchy) is a training-free method for deciding which image tiles a 3D Gaussian can reach through nonlinear and rolling-shutter cameras. It replaces 3DGUT's 7-point Unscented Transform (UT) so wide-angle fisheye, telephoto, and moving ",
       "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
       "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
       "evidence": [
         [
           "来源摘要 · 非全文核验",
-          "3D Gaussian Splatting (3DGS) is moving from static reconstruction toward interactive physical simulation, yet visually realistic results are not physically correct. This gap is particularly evident for high-viscosity materials such as honey and dough, which are common in daily li"
+          "CATCH (Conservative Analytic Tile Coverage Hierarchy) is a training-free method for deciding which image tiles a 3D Gaussian can reach through nonlinear and rolling-shutter cameras. It replaces 3DGUT's 7-point Unscented Transform (UT) so wide-angle fisheye, telephoto, and moving "
         ]
       ],
       "sources": [
         [
           "arXiv 3D 研究",
-          "https://arxiv.org/abs/2612.47900v1"
+          "https://arxiv.org/abs/2612.51075v1"
         ]
       ],
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
+    },
+    {
+      "id": "4ed445e2e1cec5dc5fed",
+      "url": "https://arxiv.org/abs/2612.51054v1",
+      "title": "PrefixSplat: Shared Level of Detail for Multi-Camera Gaussian Splatting",
+      "excerpt": "PrefixSplat is a training-free level-of-detail algorithm for 3D Gaussian splatting. Its goal is to preserve more visible detail at the same rendering budget, using a single scene shared by many cameras, as in autonomous vehicles and drones. Sensor simulation for driving, aerial a",
+      "publishedAt": "2026-12-31T18:15:19Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Cosmin Bararu",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-31T18:15:19Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "PrefixSplat is a training-free level-of-detail algorithm for 3D Gaussian splatting. Its goal is to preserve more visible detail at the same rendering budget, using a single scene shared by many cameras, as in autonomous vehicles and drones. Sensor simulation for driving, aerial a",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "PrefixSplat is a training-free level-of-detail algorithm for 3D Gaussian splatting. Its goal is to preserve more visible detail at the same rendering budget, using a single scene shared by many cameras, as in autonomous vehicles and drones. Sensor simulation for driving, aerial a"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2612.51054v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
+    },
+    {
+      "id": "e370fb4869def5c6fb89",
+      "url": "https://arxiv.org/abs/2612.50153v1",
+      "title": "The Next Step in 3D Generation Post-Training",
+      "excerpt": "Post-training has become an effective approach for aligning generative models with human preferences and task-specific objectives, yet its application to 3D generation remains limited. Existing methods primarily target text-to-3D generation, support only specific model architectu",
+      "publishedAt": "2026-12-31T09:54:52Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Phong Nguyen",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-31T09:54:52Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "Post-training has become an effective approach for aligning generative models with human preferences and task-specific objectives, yet its application to 3D generation remains limited. Existing methods primarily target text-to-3D generation, support only specific model architectu",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "Post-training has become an effective approach for aligning generative models with human preferences and task-specific objectives, yet its application to 3D generation remains limited. Existing methods primarily target text-to-3D generation, support only specific model architectu"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2612.50153v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     }
   ],
   "archive": [
     {
+      "id": "dde405ad1d82508db8b0",
+      "url": "https://arxiv.org/abs/2612.51139v1",
+      "title": "LEGO SAM: Segment Any LEGO Model through Chain of Disassembly",
+      "excerpt": "This paper introduces LEGO SAM, the first 3D segmentation framework for partitioning LEGO models into semantic parts. To start, we formulate LEGO segmentation at atom level with our generalized LEGO-Atomizer to bypass ambiguities in brick-level semantics. We then design a trainin",
+      "publishedAt": "2026-12-31T18:49:35Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Chi-Wing Fu",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-31T18:49:35Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "This paper introduces LEGO SAM, the first 3D segmentation framework for partitioning LEGO models into semantic parts. To start, we formulate LEGO segmentation at atom level with our generalized LEGO-Atomizer to bypass ambiguities in brick-level semantics. We then design a trainin",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "This paper introduces LEGO SAM, the first 3D segmentation framework for partitioning LEGO models into semantic parts. To start, we formulate LEGO segmentation at atom level with our generalized LEGO-Atomizer to bypass ambiguities in brick-level semantics. We then design a trainin"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2612.51139v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
+    },
+    {
+      "id": "178926eacc9c4fe8249f",
+      "url": "https://arxiv.org/abs/2612.51075v1",
+      "title": "CATCH: Conservative Analytic Tile Coverage Hierarchy for Nonlinear 3D Gaussian Splatting",
+      "excerpt": "CATCH (Conservative Analytic Tile Coverage Hierarchy) is a training-free method for deciding which image tiles a 3D Gaussian can reach through nonlinear and rolling-shutter cameras. It replaces 3DGUT's 7-point Unscented Transform (UT) so wide-angle fisheye, telephoto, and moving ",
+      "publishedAt": "2026-12-31T18:24:31Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Cosmin Bararu",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-31T18:24:31Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "CATCH (Conservative Analytic Tile Coverage Hierarchy) is a training-free method for deciding which image tiles a 3D Gaussian can reach through nonlinear and rolling-shutter cameras. It replaces 3DGUT's 7-point Unscented Transform (UT) so wide-angle fisheye, telephoto, and moving ",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "CATCH (Conservative Analytic Tile Coverage Hierarchy) is a training-free method for deciding which image tiles a 3D Gaussian can reach through nonlinear and rolling-shutter cameras. It replaces 3DGUT's 7-point Unscented Transform (UT) so wide-angle fisheye, telephoto, and moving "
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2612.51075v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
+    },
+    {
+      "id": "4ed445e2e1cec5dc5fed",
+      "url": "https://arxiv.org/abs/2612.51054v1",
+      "title": "PrefixSplat: Shared Level of Detail for Multi-Camera Gaussian Splatting",
+      "excerpt": "PrefixSplat is a training-free level-of-detail algorithm for 3D Gaussian splatting. Its goal is to preserve more visible detail at the same rendering budget, using a single scene shared by many cameras, as in autonomous vehicles and drones. Sensor simulation for driving, aerial a",
+      "publishedAt": "2026-12-31T18:15:19Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Cosmin Bararu",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-31T18:15:19Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "PrefixSplat is a training-free level-of-detail algorithm for 3D Gaussian splatting. Its goal is to preserve more visible detail at the same rendering budget, using a single scene shared by many cameras, as in autonomous vehicles and drones. Sensor simulation for driving, aerial a",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "PrefixSplat is a training-free level-of-detail algorithm for 3D Gaussian splatting. Its goal is to preserve more visible detail at the same rendering budget, using a single scene shared by many cameras, as in autonomous vehicles and drones. Sensor simulation for driving, aerial a"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2612.51054v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
+    },
+    {
+      "id": "e370fb4869def5c6fb89",
+      "url": "https://arxiv.org/abs/2612.50153v1",
+      "title": "The Next Step in 3D Generation Post-Training",
+      "excerpt": "Post-training has become an effective approach for aligning generative models with human preferences and task-specific objectives, yet its application to 3D generation remains limited. Existing methods primarily target text-to-3D generation, support only specific model architectu",
+      "publishedAt": "2026-12-31T09:54:52Z",
+      "sourceId": "arxiv-3d",
+      "sourceName": "arXiv 3D 研究",
+      "lane": "news",
+      "category": "学术研究",
+      "author": "Phong Nguyen",
+      "dateEvidence": "原始订阅条目的发布时间字段",
+      "date": "2026-12-31T09:54:52Z",
+      "status": "来源更新",
+      "type": "原始来源动态",
+      "summary": "Post-training has become an effective approach for aligning generative models with human preferences and task-specific objectives, yet its application to 3D generation remains limited. Existing methods primarily target text-to-3D generation, support only specific model architectu",
+      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
+      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
+      "evidence": [
+        [
+          "来源摘要 · 非全文核验",
+          "Post-training has become an effective approach for aligning generative models with human preferences and task-specific objectives, yet its application to 3D generation remains limited. Existing methods primarily target text-to-3D generation, support only specific model architectu"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv 3D 研究",
+          "https://arxiv.org/abs/2612.50153v1"
+        ]
+      ],
+      "tags": [
+        "学术研究"
+      ],
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
+    },
+    {
       "id": "0cd5eea80123147260d9",
       "url": "https://arxiv.org/abs/2612.48892v1",
       "title": "City-Mesh3R-v2: Efficient and High-Quality City-Scale 3D Mesh Reconstruction",
@@ -177,7 +387,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "d95fe7c1a81739161ddc",
@@ -212,7 +422,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "f0a76f098b823d320233",
@@ -247,7 +457,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "10cb4b81365ad449aed1",
@@ -282,7 +492,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "34891c4910fb3b938465",
@@ -317,7 +527,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "e8fb01fd282266bb9bdb",
@@ -352,7 +562,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "fe89222823956a6d848a",
@@ -387,7 +597,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "2940581090a932fdcfa7",
@@ -422,7 +632,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "2c33f5aaed045705ad0e",
@@ -457,11 +667,11 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
-      "id": "b835fb0ce92cea527951",
-      "url": "https://arxiv.org/abs/2612.43412v1",
+      "id": "998b44052546ff95d3cf",
+      "url": "https://arxiv.org/abs/2612.43412v2",
       "title": "Structure-Constrained Low-Rank Temporal Modeling for Efficient 4D Reconstruction",
       "excerpt": "Feed-forward 4D reconstruction models infer scene geometry and motion from video in a single pass, yet evaluating trajectory fields densely across pixels and timestamps remains computationally expensive. We present SCLR, a training-free, plug-and-play framework for Structure-Cons",
       "publishedAt": "2026-12-27T09:56:57Z",
@@ -486,13 +696,13 @@
       "sources": [
         [
           "arXiv 3D 研究",
-          "https://arxiv.org/abs/2612.43412v1"
+          "https://arxiv.org/abs/2612.43412v2"
         ]
       ],
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "9e18775bc68c171cda16",
@@ -527,7 +737,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "ed1225c46c167f43531e",
@@ -562,7 +772,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "99eecb233c556209f18a",
@@ -597,7 +807,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "392def05311b6995ed8a",
@@ -632,7 +842,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "bd94089ba07a47e299b1",
@@ -667,7 +877,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "da0ec46c82e6c02bfbad",
@@ -702,147 +912,7 @@
       "tags": [
         "学术研究"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
-    },
-    {
-      "id": "c6aeca72c86e9330ebf6",
-      "url": "https://arxiv.org/abs/2612.41651v1",
-      "title": "GaussTrace: Persistent 3D Trajectories for Dynamic Gaussian Reconstruction from Monocular Video",
-      "excerpt": "Reconstructing dynamic 3D scenes from casually captured monocular video requires temporally coherent motion under sparse, ambiguous observations, yet existing 4D Gaussian Splatting (4DGS) pipelines rely on fragmented preprocessing or expensive scene-specific optimization. We pres",
-      "publishedAt": "2026-12-25T01:56:44Z",
-      "sourceId": "arxiv-3d",
-      "sourceName": "arXiv 3D 研究",
-      "lane": "news",
-      "category": "学术研究",
-      "author": "Youcheng Cai",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-12-25T01:56:44Z",
-      "status": "来源更新",
-      "type": "原始来源动态",
-      "summary": "Reconstructing dynamic 3D scenes from casually captured monocular video requires temporally coherent motion under sparse, ambiguous observations, yet existing 4D Gaussian Splatting (4DGS) pipelines rely on fragmented preprocessing or expensive scene-specific optimization. We pres",
-      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
-      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
-      "evidence": [
-        [
-          "来源摘要 · 非全文核验",
-          "Reconstructing dynamic 3D scenes from casually captured monocular video requires temporally coherent motion under sparse, ambiguous observations, yet existing 4D Gaussian Splatting (4DGS) pipelines rely on fragmented preprocessing or expensive scene-specific optimization. We pres"
-        ]
-      ],
-      "sources": [
-        [
-          "arXiv 3D 研究",
-          "https://arxiv.org/abs/2612.41651v1"
-        ]
-      ],
-      "tags": [
-        "学术研究"
-      ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
-    },
-    {
-      "id": "6ed9fc73a23e8389a9bd",
-      "url": "https://arxiv.org/abs/2612.40857v2",
-      "title": "Adaptive Multi-Primitive Splatting for 3D Scene Reconstruction",
-      "excerpt": "3D Gaussian Splatting (3DGS) enables real-time novel view synthesis with high fidelity, but existing methods commit to a single primitive type uniformly across the scene, paying its representational cost everywhere regardless of whether local content warrants it. We introduce Ada",
-      "publishedAt": "2026-12-24T11:58:35Z",
-      "sourceId": "arxiv-3d",
-      "sourceName": "arXiv 3D 研究",
-      "lane": "news",
-      "category": "学术研究",
-      "author": "Fernando De la Torre",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-12-24T11:58:35Z",
-      "status": "来源更新",
-      "type": "原始来源动态",
-      "summary": "3D Gaussian Splatting (3DGS) enables real-time novel view synthesis with high fidelity, but existing methods commit to a single primitive type uniformly across the scene, paying its representational cost everywhere regardless of whether local content warrants it. We introduce Ada",
-      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
-      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
-      "evidence": [
-        [
-          "来源摘要 · 非全文核验",
-          "3D Gaussian Splatting (3DGS) enables real-time novel view synthesis with high fidelity, but existing methods commit to a single primitive type uniformly across the scene, paying its representational cost everywhere regardless of whether local content warrants it. We introduce Ada"
-        ]
-      ],
-      "sources": [
-        [
-          "arXiv 3D 研究",
-          "https://arxiv.org/abs/2612.40857v2"
-        ]
-      ],
-      "tags": [
-        "学术研究"
-      ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
-    },
-    {
-      "id": "437d96fc54546cdf37fb",
-      "url": "https://arxiv.org/abs/2612.40383v1",
-      "title": "PNEO: Pairwise Neural Energy Operators for Scalable Collision Dynamics of 3D Deformable Objects",
-      "excerpt": "Accurate prediction of 3D deformable-object collision dynamics is important for robotic interaction, world model, and a broad range of engineering simulation problems. Numerical methods are accurate but become increasingly inefficient as the number of interacting objects grows. L",
-      "publishedAt": "2026-12-24T05:57:22Z",
-      "sourceId": "arxiv-3d",
-      "sourceName": "arXiv 3D 研究",
-      "lane": "news",
-      "category": "学术研究",
-      "author": "Brian Sheil",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-12-24T05:57:22Z",
-      "status": "来源更新",
-      "type": "原始来源动态",
-      "summary": "Accurate prediction of 3D deformable-object collision dynamics is important for robotic interaction, world model, and a broad range of engineering simulation problems. Numerical methods are accurate but become increasingly inefficient as the number of interacting objects grows. L",
-      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
-      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
-      "evidence": [
-        [
-          "来源摘要 · 非全文核验",
-          "Accurate prediction of 3D deformable-object collision dynamics is important for robotic interaction, world model, and a broad range of engineering simulation problems. Numerical methods are accurate but become increasingly inefficient as the number of interacting objects grows. L"
-        ]
-      ],
-      "sources": [
-        [
-          "arXiv 3D 研究",
-          "https://arxiv.org/abs/2612.40383v1"
-        ]
-      ],
-      "tags": [
-        "学术研究"
-      ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
-    },
-    {
-      "id": "70888a9ae4a846abfac5",
-      "url": "https://arxiv.org/abs/2612.40133v1",
-      "title": "Controllable Biophysical Human Faces",
-      "excerpt": "We present a novel generative model that synthesizes photorealistic, biophysically plausible faces by capturing the intricate relationships between facial geometry and biophysical attributes. Our approach models facial appearance in a biophysically grounded manner, allowing for t",
-      "publishedAt": "2026-12-24T01:01:23Z",
-      "sourceId": "arxiv-3d",
-      "sourceName": "arXiv 3D 研究",
-      "lane": "news",
-      "category": "学术研究",
-      "author": "Carlos Aliaga",
-      "dateEvidence": "原始订阅条目的发布时间字段",
-      "date": "2026-12-24T01:01:23Z",
-      "status": "来源更新",
-      "type": "原始来源动态",
-      "summary": "We present a novel generative model that synthesizes photorealistic, biophysically plausible faces by capturing the intricate relationships between facial geometry and biophysical attributes. Our approach models facial appearance in a biophysically grounded manner, allowing for t",
-      "background": "当前仅采集来源标题、发布时间与订阅摘要，尚未完成全文核对和中文分析。",
-      "signal": "按原始发布时间排序；没有持续互动采样，不判断爆款或升温。",
-      "evidence": [
-        [
-          "来源摘要 · 非全文核验",
-          "We present a novel generative model that synthesizes photorealistic, biophysically plausible faces by capturing the intricate relationships between facial geometry and biophysical attributes. Our approach models facial appearance in a biophysically grounded manner, allowing for t"
-        ]
-      ],
-      "sources": [
-        [
-          "arXiv 3D 研究",
-          "https://arxiv.org/abs/2612.40133v1"
-        ]
-      ],
-      "tags": [
-        "学术研究"
-      ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "e6de5ca79221bd0703bd",
@@ -877,7 +947,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "3c081a80c8b9580db636",
@@ -912,7 +982,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "1e883a0d84d4cd450369",
@@ -947,7 +1017,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "4650e7360b60c4ed2474",
@@ -982,7 +1052,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "aff64ae4a6503399bd31",
@@ -1017,7 +1087,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "09b4b7f5d0520c591167",
@@ -1052,7 +1122,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "ad7f8cf4f7fdb8930d45",
@@ -1087,7 +1157,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "fa148a47ec38a5e6a30a",
@@ -1122,7 +1192,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "ea7e416a6c83ff5e1357",
@@ -1157,7 +1227,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "05c1446a294f5c9cc878",
@@ -1192,7 +1262,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "971548d5cc2cd44645cd",
@@ -1227,7 +1297,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "1bcdbb859ef4c9bd8b5a",
@@ -1262,7 +1332,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "0640542d70a9a4c8bede",
@@ -1297,7 +1367,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "e4cc21e268351b667316",
@@ -1332,7 +1402,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "599edbe928ccf6a6a9b7",
@@ -1367,7 +1437,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "5d0e14d126bffedfb4a5",
@@ -1402,7 +1472,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "a0856d64957a231e0f4f",
@@ -1437,7 +1507,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "022a64022e04ab357d60",
@@ -1472,7 +1542,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "e9c1cd83437be519aaa5",
@@ -1507,7 +1577,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "1b36cad5b271ebc3cd9f",
@@ -1542,7 +1612,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "ff6b07a876c655ba7dad",
@@ -1577,7 +1647,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "095d50b65d0f12d25d1d",
@@ -1612,7 +1682,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "900e199369b6bee06ccd",
@@ -1647,7 +1717,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "de8c72df8d1a2394b1b2",
@@ -1682,7 +1752,7 @@
       "tags": [
         "引擎与交互"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "e0ef7f2a192ef382c6ca",
@@ -1717,7 +1787,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "d1495cb63397f095fd01",
@@ -1752,7 +1822,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "5a15c2fde973ca63e3a7",
@@ -1787,7 +1857,7 @@
       "tags": [
         "行业动态"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "7df707fe98d071a3e66a",
@@ -1822,7 +1892,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "a1f3db65653cf6585472",
@@ -1857,7 +1927,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "cf768cf510709068584b",
@@ -1892,7 +1962,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "376e189241fb6aef1b79",
@@ -1927,7 +1997,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "8a085ef017581985d0e1",
@@ -1962,7 +2032,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "06efcedcb2a9131cd463",
@@ -2032,7 +2102,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "a7c1e5fcf9af05021743",
@@ -2102,7 +2172,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "cca8d225a3520ac4af7c",
@@ -2242,7 +2312,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "347a8c40e3843b25bd72",
@@ -3047,7 +3117,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "1fb98e79b8bb63e33ac0",
@@ -3222,7 +3292,7 @@
       "tags": [
         "传统建模"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "e4486c8d915c1568bf3a",
@@ -3327,7 +3397,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "6bc34921968f198708e5",
@@ -3502,7 +3572,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "a62d06c67d0e081e82c0",
@@ -3642,7 +3712,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "4fd1cfc7f027905a5f0d",
@@ -3677,7 +3747,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "ec0ee9eea2fe028cc001",
@@ -3747,7 +3817,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "5b552c73bf5a9f75f2ce",
@@ -3817,7 +3887,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "cf578747dbf24dd9634c",
@@ -3852,7 +3922,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "b7ce352ba9ff4eb0f09d",
@@ -3957,7 +4027,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "c85f6dffe439bc798784",
@@ -3992,7 +4062,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "b288b4a17cb64e3e9174",
@@ -4062,7 +4132,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "1cad412c536faf22fd59",
@@ -4167,7 +4237,7 @@
       "tags": [
         "图形与渲染"
       ],
-      "firstSeenAt": "2026-12-31T06:09:26.710818Z"
+      "firstSeenAt": "2027-01-01T06:44:12.538130Z"
     },
     {
       "id": "7e2238449fe00d72b061",
